@@ -1,0 +1,203 @@
+{
+  "schema_version": "nba-analyst-independent-first-view-v1",
+  "status": "IMMUTABLE_BEFORE_MODEL_PRETIP_SHADOW_FIRST_VIEW",
+  "nba_local_date": "2026-11-28",
+  "created_at_utc": "2026-11-28T21:40:02Z",
+  "model_outputs_not_consulted": true,
+  "historical_table_already_visible_not_used_for_selection": true,
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+  "injury_caveat": "16:00 ET official report extracted text, screenshot cache misses; continuation rows treated cautiously. No verified DARKO or replacement minutes.",
+  "stats_as_of": "2026-11-25 accepted snapshot for dated comparison only, not model runtime; Nov27 final results used separately",
+  "schedule_source_urls": [
+    "https://basketball.realgm.com/schedules/2026-11-28/NBA",
+    "https://www.cbssports.com/nba/schedule/20261128/",
+    "https://readthegame.com/today?date=2026-11-28&ratings=adjusted"
+  ],
+  "games": [
+    {
+      "away": "ORL",
+      "home": "WAS",
+      "tipoff_utc": "2026-11-28T22:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": null,
+      "confidence": "LOW",
+      "reason": "Both rested since Nov24. Banchero and Black OUT remove Orlando creation, Anthony Davis OUT weakens Washington interior. Nov25 accepted snapshot ORL net -4.94 vs WAS -6.45; no clear lean given absences and home.",
+      "counterargument": "Washington beat Orlando 116–96 Nov22; not a repeat guarantee.",
+      "injuries": [
+        [
+          "ORL",
+          "Paolo Banchero",
+          "OUT"
+        ],
+        [
+          "ORL",
+          "Anthony Black",
+          "OUT"
+        ],
+        [
+          "ORL",
+          "Jonathan Isaac",
+          "OUT"
+        ],
+        [
+          "WAS",
+          "Anthony Davis",
+          "OUT"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+        "https://fantasyhoopshq.com/nights/2026-11-28/",
+        "https://www.covers.com/nba/top-picks-nov-28-2026"
+      ]
+    },
+    {
+      "away": "BKN",
+      "home": "CHA",
+      "tipoff_utc": "2026-11-28T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": null,
+      "confidence": "LOW",
+      "reason": "Nov25 net BKN -7.85 vs CHA -9.48; Brooklyn played Friday (100–124 Toronto), Charlotte rested, but Knueppel and Schroder OUT. No clear side.",
+      "counterargument": "Nets road fatigue vs Charlotte creator losses.",
+      "injuries": [
+        [
+          "CHA",
+          "Kon Knueppel",
+          "OUT"
+        ],
+        [
+          "CHA",
+          "Dennis Schroder",
+          "OUT"
+        ],
+        [
+          "CHA",
+          "Grayson Allen",
+          "PROBABLE"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+        "https://fantasyhoopshq.com/nights/2026-11-28/",
+        "https://www.covers.com/nba/top-picks-nov-28-2026"
+      ]
+    },
+    {
+      "away": "OKC",
+      "home": "MIL",
+      "tipoff_utc": "2026-11-29T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "OKC",
+      "confidence": "MEDIUM",
+      "reason": "Nov25 net OKC +2.35 vs MIL -11.09; Milwaukee back-to-back and Herro/Jaquez OUT; rested OKC stronger ball security per Covers preview.",
+      "counterargument": "Holmgren, Jalen Williams, Wallace OUT reduce rim/creation depth; away.",
+      "injuries": [
+        [
+          "OKC",
+          "Chet Holmgren",
+          "OUT"
+        ],
+        [
+          "OKC",
+          "Jalen Williams",
+          "OUT"
+        ],
+        [
+          "OKC",
+          "Cason Wallace",
+          "OUT"
+        ],
+        [
+          "MIL",
+          "Tyler Herro",
+          "OUT"
+        ],
+        [
+          "MIL",
+          "Jaime Jaquez Jr.",
+          "OUT"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+        "https://fantasyhoopshq.com/nights/2026-11-28/",
+        "https://www.covers.com/nba/top-picks-nov-28-2026"
+      ]
+    },
+    {
+      "away": "IND",
+      "home": "CHI",
+      "tipoff_utc": "2026-11-29T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "CHI",
+      "confidence": "LOW",
+      "reason": "Indiana lost 87–111 Friday, Haliburton OUT, McConnell Q; Chicago rested and home. Indiana Nov25 net -3.28 vs Chicago -5.62, not clear season strength advantage.",
+      "counterargument": "Giddey Q / Powell OUT in Chicago continuation section; attribution from sequence, screenshot unavailable; Indiana better pre-Nov27 defense.",
+      "injuries": [
+        [
+          "IND",
+          "Tyrese Haliburton",
+          "OUT"
+        ],
+        [
+          "IND",
+          "T.J. McConnell",
+          "QUESTIONABLE"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+        "https://fantasyhoopshq.com/nights/2026-11-28/",
+        "https://www.covers.com/nba/top-picks-nov-28-2026"
+      ]
+    },
+    {
+      "away": "PHI",
+      "home": "HOU",
+      "tipoff_utc": "2026-11-29T01:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "HOU",
+      "confidence": "MEDIUM",
+      "reason": "Houston rested, Nov25 ORtg118.20 DRtg110.05; PHI back-to-back and Brown/Embiid/James all explicitly OUT. Home and creation depth favor Houston.",
+      "counterargument": "PHI beat Indiana by 24 Friday; still capable of collective production. Adams OUT Houston.",
+      "injuries": [
+        [
+          "PHI",
+          "Jaylen Brown",
+          "OUT"
+        ],
+        [
+          "PHI",
+          "Joel Embiid",
+          "OUT"
+        ],
+        [
+          "PHI",
+          "LeBron James",
+          "OUT"
+        ],
+        [
+          "HOU",
+          "Steven Adams",
+          "OUT"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+        "https://fantasyhoopshq.com/nights/2026-11-28/",
+        "https://www.covers.com/nba/top-picks-nov-28-2026"
+      ]
+    }
+  ]
+}
