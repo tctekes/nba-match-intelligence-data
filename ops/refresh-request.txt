@@ -39,3 +39,5 @@ Recovery request: 2026-11-23 daily NBA SHADOW, 2026-11-23T20:32:57Z UTC (23:32 T
 Recovery request: 2026-11-24 daily SHADOW at 23:32 TSİ. Index through Nov22, required fully closed NBA-local Nov23; both schedule windows elapsed, no active run. Single controlled path-triggered retry, all existing Task08 gates, whole-game exclusions, independent source checks, 30 teams, GP and raw SHA. No frozen model, production pointer or prior locks changes. No second retry.
 
 Recovery request: 2026-11-25 daily SHADOW after scheduled windows, index through Nov23, target fully closed NBA-local Nov24 (three final games). One controlled retry only, all existing gates, whole-game exclusions, independent fields, raw SHA and GP checks. Preserve frozen model, production pointer, previous locks. No second retry.
+
+Recovery request: NBA-local 2026-11-28 at 2026-11-28T21:39:19Z; index stale through Nov25, target fully closed Nov27 (11 finals). Both scheduled windows elapsed. One controlled retry via this file only; all gates, whole-game exclusion, 30 teams, raw SHA and GP parity mandatory. No frozen model or production pointer changes; no second retry.
