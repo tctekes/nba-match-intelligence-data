@@ -1,0 +1,294 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-11-28",
+  "generated_at_utc": "2026-11-28T21:41:43.414014+00:00",
+  "first_analyst_path": "published/forecast_locks/2026-11-28-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "693a15cc059ed759a14098d1540e0f2a2d35b7b2",
+  "first_view_changed_count": 0,
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "current_snapshot_path": "published/accepted_candidates/2026-11-27-accepted-9678da5ec992.json",
+  "current_snapshot_sha256": "9678da5ec992bc53564127ac07daa03659b04ed499dbaaacbf137200f0656312",
+  "data_through_nba_date": "2026-11-27",
+  "raw_completed_games": 281,
+  "accepted_games": 280,
+  "excluded_games": 1,
+  "verified_team_count": 30,
+  "accepted_gp_sum": 560,
+  "independent_box_team_rows_checked": 562,
+  "core_fields_verified_per_team": 8,
+  "fallback_completed_games": 0,
+  "independent_eight_box_fields": "PASS_WITH_WHOLE_GAME_EXCLUSIONS",
+  "daily_recovery_run_id": 46192701044,
+  "daily_recovery_commit": "2989dc873ffe9f44792fb6e014f67ba30e57ca91",
+  "daily_recovery_status": "SUCCESS",
+  "production_pointer_advanced": false,
+  "model_execution": "Actual container Python predict_html with SHA-verified original files and 8/8 tests; exact 30-team rates transcribed from raw-SHA-verified accepted JSON; no market input.",
+  "official_nba_schedule_url": "https://www.nba.com/schedule/2026",
+  "cup_source_url": "https://www.nba.com/news/2026-nba-cup-group-play-schedule-announced",
+  "injury_caveat": "16:00 ET official report extracted text, screenshot cache misses; continuation rows treated cautiously. No verified DARKO or replacement minutes.",
+  "games": [
+    {
+      "away": "ORL",
+      "home": "WAS",
+      "tipoff_utc": "2026-11-28T22:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/2026-nba-cup-group-play-schedule-announced",
+      "home_win_probability": 0.41603363140821076,
+      "predicted_winner": "ORL",
+      "win_probability": 0.5839663685917893,
+      "expected_home_margin": -2.6348121688220605,
+      "expected_full_game_total": 226.4452275444983,
+      "analyst_lean": {
+        "team": null,
+        "confidence": "LOW",
+        "rationale": "Both rested since Nov24. Banchero and Black OUT remove Orlando creation, Anthony Davis OUT weakens Washington interior. Nov25 accepted snapshot ORL net -4.94 vs WAS -6.45; no clear lean given absences and home.",
+        "counterargument": "Washington beat Orlando 116–96 Nov22; not a repeat guarantee.",
+        "injury_statuses": [
+          [
+            "ORL",
+            "Paolo Banchero",
+            "OUT"
+          ],
+          [
+            "ORL",
+            "Anthony Black",
+            "OUT"
+          ],
+          [
+            "ORL",
+            "Jonathan Isaac",
+            "OUT"
+          ],
+          [
+            "WAS",
+            "Anthony Davis",
+            "OUT"
+          ]
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+          "https://fantasyhoopshq.com/nights/2026-11-28/",
+          "https://www.covers.com/nba/top-picks-nov-28-2026"
+        ],
+        "reviewed_at_utc": "2026-11-28T21:40:02Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "BKN",
+      "home": "CHA",
+      "tipoff_utc": "2026-11-28T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/2026-nba-cup-group-play-schedule-announced",
+      "home_win_probability": 0.6967748509982068,
+      "predicted_winner": "CHA",
+      "win_probability": 0.6967748509982068,
+      "expected_home_margin": 6.464982571419836,
+      "expected_full_game_total": 221.37510139215934,
+      "analyst_lean": {
+        "team": null,
+        "confidence": "LOW",
+        "rationale": "Nov25 net BKN -7.85 vs CHA -9.48; Brooklyn played Friday (100–124 Toronto), Charlotte rested, but Knueppel and Schroder OUT. No clear side.",
+        "counterargument": "Nets road fatigue vs Charlotte creator losses.",
+        "injury_statuses": [
+          [
+            "CHA",
+            "Kon Knueppel",
+            "OUT"
+          ],
+          [
+            "CHA",
+            "Dennis Schroder",
+            "OUT"
+          ],
+          [
+            "CHA",
+            "Grayson Allen",
+            "PROBABLE"
+          ]
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+          "https://fantasyhoopshq.com/nights/2026-11-28/",
+          "https://www.covers.com/nba/top-picks-nov-28-2026"
+        ],
+        "reviewed_at_utc": "2026-11-28T21:40:02Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "OKC",
+      "home": "MIL",
+      "tipoff_utc": "2026-11-29T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/2026-nba-cup-group-play-schedule-announced",
+      "home_win_probability": 0.1936512229002496,
+      "predicted_winner": "OKC",
+      "win_probability": 0.8063487770997504,
+      "expected_home_margin": -11.084340001300173,
+      "expected_full_game_total": 225.26657122728616,
+      "analyst_lean": {
+        "team": "OKC",
+        "confidence": "MEDIUM",
+        "rationale": "Nov25 net OKC +2.35 vs MIL -11.09; Milwaukee back-to-back and Herro/Jaquez OUT; rested OKC stronger ball security per Covers preview.",
+        "counterargument": "Holmgren, Jalen Williams, Wallace OUT reduce rim/creation depth; away.",
+        "injury_statuses": [
+          [
+            "OKC",
+            "Chet Holmgren",
+            "OUT"
+          ],
+          [
+            "OKC",
+            "Jalen Williams",
+            "OUT"
+          ],
+          [
+            "OKC",
+            "Cason Wallace",
+            "OUT"
+          ],
+          [
+            "MIL",
+            "Tyler Herro",
+            "OUT"
+          ],
+          [
+            "MIL",
+            "Jaime Jaquez Jr.",
+            "OUT"
+          ]
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+          "https://fantasyhoopshq.com/nights/2026-11-28/",
+          "https://www.covers.com/nba/top-picks-nov-28-2026"
+        ],
+        "reviewed_at_utc": "2026-11-28T21:40:02Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "IND",
+      "home": "CHI",
+      "tipoff_utc": "2026-11-29T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/2026-nba-cup-group-play-schedule-announced",
+      "home_win_probability": 0.5643637424736755,
+      "predicted_winner": "CHI",
+      "win_probability": 0.5643637424736755,
+      "expected_home_margin": 2.011724483742234,
+      "expected_full_game_total": 234.41190724195368,
+      "analyst_lean": {
+        "team": "CHI",
+        "confidence": "LOW",
+        "rationale": "Indiana lost 87–111 Friday, Haliburton OUT, McConnell Q; Chicago rested and home. Indiana Nov25 net -3.28 vs Chicago -5.62, not clear season strength advantage.",
+        "counterargument": "Giddey Q / Powell OUT in Chicago continuation section; attribution from sequence, screenshot unavailable; Indiana better pre-Nov27 defense.",
+        "injury_statuses": [
+          [
+            "IND",
+            "Tyrese Haliburton",
+            "OUT"
+          ],
+          [
+            "IND",
+            "T.J. McConnell",
+            "QUESTIONABLE"
+          ]
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+          "https://fantasyhoopshq.com/nights/2026-11-28/",
+          "https://www.covers.com/nba/top-picks-nov-28-2026"
+        ],
+        "reviewed_at_utc": "2026-11-28T21:40:02Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "PHI",
+      "home": "HOU",
+      "tipoff_utc": "2026-11-29T01:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/2026-nba-cup-group-play-schedule-announced",
+      "home_win_probability": 0.6935155512799552,
+      "predicted_winner": "HOU",
+      "win_probability": 0.6935155512799552,
+      "expected_home_margin": 6.345471041023753,
+      "expected_full_game_total": 228.80936050464638,
+      "analyst_lean": {
+        "team": "HOU",
+        "confidence": "MEDIUM",
+        "rationale": "Houston rested, Nov25 ORtg118.20 DRtg110.05; PHI back-to-back and Brown/Embiid/James all explicitly OUT. Home and creation depth favor Houston.",
+        "counterargument": "PHI beat Indiana by 24 Friday; still capable of collective production. Adams OUT Houston.",
+        "injury_statuses": [
+          [
+            "PHI",
+            "Jaylen Brown",
+            "OUT"
+          ],
+          [
+            "PHI",
+            "Joel Embiid",
+            "OUT"
+          ],
+          [
+            "PHI",
+            "LeBron James",
+            "OUT"
+          ],
+          [
+            "HOU",
+            "Steven Adams",
+            "OUT"
+          ]
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+          "https://fantasyhoopshq.com/nights/2026-11-28/",
+          "https://www.covers.com/nba/top-picks-nov-28-2026"
+        ],
+        "reviewed_at_utc": "2026-11-28T21:40:02Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    }
+  ]
+}
