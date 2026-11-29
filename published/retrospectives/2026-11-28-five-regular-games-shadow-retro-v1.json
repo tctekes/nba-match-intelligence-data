@@ -1,0 +1,494 @@
+{
+  "schema_version": "nba-shadow-postgame-retrospective-v1",
+  "status": "APPEND_ONLY_POSTGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-11-28",
+  "created_at_utc": "2026-11-29T06:00:00Z",
+  "original_forecast": "published/forecast_locks/2026-11-28-five-regular-games-frozen-model-c-shadow-v1.json",
+  "original_first_view": "published/forecast_locks/2026-11-28-pre-model-independent-analyst-first-view-v1.json",
+  "historical_lock": "published/forecast_locks/2026-11-28-historical-performance-refinement-v1.json",
+  "original_forecast_commit": "d4132a255586a638d61f30c9ef8f5c84789488f0",
+  "original_first_view_commit": "693a15cc059ed759a14098d1540e0f2a2d35b7b2",
+  "historical_commit": "e0034b7f401ac0fa4fc36170a33dfddf9d3d282c",
+  "original_snapshot_sha256": "9678da5ec992bc53564127ac07daa03659b04ed499dbaaacbf137200f0656312",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "regular": 5,
+    "cup": 0
+  },
+  "source_urls": [
+    "https://caelsports.com/nba?date=2026-11-28",
+    "https://www.landofbasketball.com/results/2026_2027_nov_scores.htm",
+    "https://www.cbssports.com/nba/scoreboard/",
+    "https://www.nba.com/game/okc-vs-mil-0022600300/blueprint",
+    "https://www.reuters.com/sports/basketball/kelel-ware-bucks-add-thunders-losing-streak--flm-2026-11-29/",
+    "https://www.houstonchronicle.com/sports/rockets/article/philadelphia-76ers-blowout-game-recap-lebron-james-22553754.php"
+  ],
+  "source_verification": "Independent indexed final score lists and four-quarter scoreboards/recaps; direct pages sometimes cache miss. Grades use recorded locked values, not a re-execution or an independent audit of original Python provenance. Full availability audit incomplete.",
+  "metrics": {
+    "model_c": {
+      "n": 5,
+      "correct": 3,
+      "accuracy": 0.6,
+      "home_win_brier": 0.31849783839106227,
+      "margin_mae": 16.516152769323288,
+      "total_mae": 12.204964534330571,
+      "signed_total_actual_minus_expected": -5.261633582108772
+    },
+    "analyst": {
+      "n": 3,
+      "model_correct": 2,
+      "analyst_selected": 3,
+      "analyst_correct": 2,
+      "coverage": 0.6,
+      "by_confidence": {
+        "LOW": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 1
+        },
+        "MEDIUM": {
+          "n": 2,
+          "model_correct": 1,
+          "analyst_selected": 2,
+          "analyst_correct": 1
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 3,
+          "model_correct": 2,
+          "analyst_selected": 3,
+          "analyst_correct": 2
+        },
+        "OPPOSE": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        },
+        "ABSTAIN": {
+          "n": 2,
+          "model_correct": 1,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "historical": {
+      "top1": {
+        "n": 1,
+        "model_correct": 0,
+        "analyst_selected": 1,
+        "analyst_correct": 0
+      },
+      "top3": {
+        "n": 3,
+        "model_correct": 2,
+        "analyst_selected": 3,
+        "analyst_correct": 2
+      },
+      "all_ranked": {
+        "n": 3,
+        "model_correct": 2,
+        "analyst_selected": 3,
+        "analyst_correct": 2
+      }
+    },
+    "market": {
+      "n": 0,
+      "grade": "N/A"
+    }
+  },
+  "games": [
+    {
+      "fixture": "ORL@WAS",
+      "away": "ORL",
+      "home": "WAS",
+      "tipoff_utc": "2026-11-28T22:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 116,
+      "home_score": 91,
+      "overtime_periods": 0,
+      "actual_winner": "ORL",
+      "actual_home_margin": -25,
+      "actual_full_game_total": 207,
+      "model_c": {
+        "predicted_winner": "ORL",
+        "win_probability": 0.5839663685917893,
+        "home_win_probability": 0.41603363140821076,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": -2.6348121688220605,
+        "expected_full_game_total": 226.4452275444983,
+        "winner_correct": true,
+        "home_win_brier": 0.17308398246270296,
+        "margin_absolute_error": 22.36518783117794,
+        "total_absolute_error": 19.445227544498294,
+        "signed_total_actual_minus_expected": -19.445227544498294
+      },
+      "analyst": {
+        "locked_lean": null,
+        "confidence": "LOW",
+        "relationship": "ABSTAIN",
+        "correct": null,
+        "pretip_rationale": "Both rested since Nov24. Banchero and Black OUT remove Orlando creation, Anthony Davis OUT weakens Washington interior. Nov25 accepted snapshot ORL net -4.94 vs WAS -6.45; no clear lean given absences and home.",
+        "pretip_counterargument": "Washington beat Orlando 116–96 Nov22; not a repeat guarantee.",
+        "pretip_injuries": [
+          [
+            "ORL",
+            "Paolo Banchero",
+            "OUT"
+          ],
+          [
+            "ORL",
+            "Anthony Black",
+            "OUT"
+          ],
+          [
+            "ORL",
+            "Jonathan Isaac",
+            "OUT"
+          ],
+          [
+            "WAS",
+            "Anthony Davis",
+            "OUT"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "BKN@CHA",
+      "away": "BKN",
+      "home": "CHA",
+      "tipoff_utc": "2026-11-28T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 118,
+      "home_score": 116,
+      "overtime_periods": 0,
+      "actual_winner": "BKN",
+      "actual_home_margin": -2,
+      "actual_full_game_total": 234,
+      "model_c": {
+        "predicted_winner": "CHA",
+        "win_probability": 0.6967748509982068,
+        "home_win_probability": 0.6967748509982068,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 6.464982571419836,
+        "expected_full_game_total": 221.37510139215934,
+        "winner_correct": false,
+        "home_win_brier": 0.4854951929835733,
+        "margin_absolute_error": 8.464982571419835,
+        "total_absolute_error": 12.624898607840663,
+        "signed_total_actual_minus_expected": 12.624898607840663
+      },
+      "analyst": {
+        "locked_lean": null,
+        "confidence": "LOW",
+        "relationship": "ABSTAIN",
+        "correct": null,
+        "pretip_rationale": "Nov25 net BKN -7.85 vs CHA -9.48; Brooklyn played Friday (100–124 Toronto), Charlotte rested, but Knueppel and Schroder OUT. No clear side.",
+        "pretip_counterargument": "Nets road fatigue vs Charlotte creator losses.",
+        "pretip_injuries": [
+          [
+            "CHA",
+            "Kon Knueppel",
+            "OUT"
+          ],
+          [
+            "CHA",
+            "Dennis Schroder",
+            "OUT"
+          ],
+          [
+            "CHA",
+            "Grayson Allen",
+            "PROBABLE"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "OKC@MIL",
+      "away": "OKC",
+      "home": "MIL",
+      "tipoff_utc": "2026-11-29T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 111,
+      "home_score": 119,
+      "overtime_periods": 0,
+      "actual_winner": "MIL",
+      "actual_home_margin": 8,
+      "actual_full_game_total": 230,
+      "model_c": {
+        "predicted_winner": "OKC",
+        "win_probability": 0.8063487770997504,
+        "home_win_probability": 0.1936512229002496,
+        "probability_bin_lower_pct": 80,
+        "expected_home_margin": -11.084340001300173,
+        "expected_full_game_total": 225.26657122728616,
+        "winner_correct": false,
+        "home_win_brier": 0.650198350330263,
+        "margin_absolute_error": 19.084340001300173,
+        "total_absolute_error": 4.733428772713836,
+        "signed_total_actual_minus_expected": 4.733428772713836
+      },
+      "analyst": {
+        "locked_lean": "OKC",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Nov25 net OKC +2.35 vs MIL -11.09; Milwaukee back-to-back and Herro/Jaquez OUT; rested OKC stronger ball security per Covers preview.",
+        "pretip_counterargument": "Holmgren, Jalen Williams, Wallace OUT reduce rim/creation depth; away.",
+        "pretip_injuries": [
+          [
+            "OKC",
+            "Chet Holmgren",
+            "OUT"
+          ],
+          [
+            "OKC",
+            "Jalen Williams",
+            "OUT"
+          ],
+          [
+            "OKC",
+            "Cason Wallace",
+            "OUT"
+          ],
+          [
+            "MIL",
+            "Tyler Herro",
+            "OUT"
+          ],
+          [
+            "MIL",
+            "Jaime Jaquez Jr.",
+            "OUT"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": 1,
+        "exact_combination": {
+          "correct": 6,
+          "n": 9,
+          "historical_accuracy": 0.6666666666666666
+        },
+        "correct": false
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "IND@CHI",
+      "away": "IND",
+      "home": "CHI",
+      "tipoff_utc": "2026-11-29T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 107,
+      "home_score": 108,
+      "overtime_periods": 0,
+      "actual_winner": "CHI",
+      "actual_home_margin": 1,
+      "actual_full_game_total": 215,
+      "model_c": {
+        "predicted_winner": "CHI",
+        "win_probability": 0.5643637424736755,
+        "home_win_probability": 0.5643637424736755,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": 2.011724483742234,
+        "expected_full_game_total": 234.41190724195368,
+        "winner_correct": true,
+        "home_win_brier": 0.18977894887154212,
+        "margin_absolute_error": 1.011724483742234,
+        "total_absolute_error": 19.411907241953685,
+        "signed_total_actual_minus_expected": -19.411907241953685
+      },
+      "analyst": {
+        "locked_lean": "CHI",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Indiana lost 87–111 Friday, Haliburton OUT, McConnell Q; Chicago rested and home. Indiana Nov25 net -3.28 vs Chicago -5.62, not clear season strength advantage.",
+        "pretip_counterargument": "Giddey Q / Powell OUT in Chicago continuation section; attribution from sequence, screenshot unavailable; Indiana better pre-Nov27 defense.",
+        "pretip_injuries": [
+          [
+            "IND",
+            "Tyrese Haliburton",
+            "OUT"
+          ],
+          [
+            "IND",
+            "T.J. McConnell",
+            "QUESTIONABLE"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": 3,
+        "exact_combination": {
+          "correct": 0,
+          "n": 2,
+          "historical_accuracy": 0
+        },
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "PHI@HOU",
+      "away": "PHI",
+      "home": "HOU",
+      "tipoff_utc": "2026-11-29T01:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 93,
+      "home_score": 131,
+      "overtime_periods": 0,
+      "actual_winner": "HOU",
+      "actual_home_margin": 38,
+      "actual_full_game_total": 224,
+      "model_c": {
+        "predicted_winner": "HOU",
+        "win_probability": 0.6935155512799552,
+        "home_win_probability": 0.6935155512799552,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 6.345471041023753,
+        "expected_full_game_total": 228.80936050464638,
+        "winner_correct": true,
+        "home_win_brier": 0.09393271730722975,
+        "margin_absolute_error": 31.654528958976247,
+        "total_absolute_error": 4.809360504646378,
+        "signed_total_actual_minus_expected": -4.809360504646378
+      },
+      "analyst": {
+        "locked_lean": "HOU",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Houston rested, Nov25 ORtg118.20 DRtg110.05; PHI back-to-back and Brown/Embiid/James all explicitly OUT. Home and creation depth favor Houston.",
+        "pretip_counterargument": "PHI beat Indiana by 24 Friday; still capable of collective production. Adams OUT Houston.",
+        "pretip_injuries": [
+          [
+            "PHI",
+            "Jaylen Brown",
+            "OUT"
+          ],
+          [
+            "PHI",
+            "Joel Embiid",
+            "OUT"
+          ],
+          [
+            "PHI",
+            "LeBron James",
+            "OUT"
+          ],
+          [
+            "HOU",
+            "Steven Adams",
+            "OUT"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": 2,
+        "exact_combination": {
+          "correct": 4,
+          "n": 6,
+          "historical_accuracy": 0.6666666666666666
+        },
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    }
+  ],
+  "rank_audit": {
+    "scope": "First two recorded historical rankings Nov27 Cup and Nov28 regular, exploratory, not evidence to skip rank1",
+    "by_rank": [
+      {
+        "rank": 1,
+        "n": 2,
+        "correct": 0,
+        "fixtures": [
+          "ATL@BOS",
+          "OKC@MIL"
+        ]
+      },
+      {
+        "rank": 2,
+        "n": 2,
+        "correct": 2,
+        "fixtures": [
+          "BKN@TOR",
+          "PHI@HOU"
+        ]
+      },
+      {
+        "rank": 3,
+        "n": 2,
+        "correct": 2,
+        "fixtures": [
+          "PHI@IND",
+          "IND@CHI"
+        ]
+      }
+    ]
+  },
+  "review": [
+    "OKC: Ware 30/13, Rollins 28 with 7/12 3PT, Burries 20; OKC frontcourt availability risk identified pretip, Milwaukee third-quarter 34–18. No evidence of match manipulation.",
+    "HOU: Houston 131–93; rested team, three PHI stars out, Sengun 21/7, six Rockets in double figures. Margin substantially exceeded locked expectation.",
+    "CHA: Nets led 73–50 at halftime, final 118–116. Abstention was uncertainty, not correct winner prediction."
+  ],
+  "guardrails": {
+    "model_unchanged": true,
+    "old_locks_unchanged": true,
+    "production_pointer_untouched": true,
+    "market_backfill": false,
+    "cup_regular_separate": true,
+    "historical_rates_not_probabilities": true
+  }
+}
