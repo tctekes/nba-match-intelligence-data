@@ -1,0 +1,508 @@
+{
+  "schema_version": "nba-historical-performance-refinement-v1",
+  "status": "PRETIP_DESCRIPTIVE_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-11-29",
+  "created_at_utc": "2026-11-29T18:14:03Z",
+  "source_path": "published/historical_performance/2026-11-28-competition-split-v1.json",
+  "source_blob_sha": "0201e243fded5ef3fed465b3c356744ad8938570",
+  "source_cutoff": "2026-11-28",
+  "source_cohort": "REGULAR_NON_CUP",
+  "source_cohort_totals": [
+    [
+      40,
+      61
+    ],
+    [
+      28,
+      40
+    ],
+    [
+      9,
+      15
+    ],
+    [
+      19,
+      25
+    ]
+  ],
+  "source_bins": {
+    "50": [
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "55": [
+      [
+        5,
+        9
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "60": [
+      [
+        7,
+        10
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "65": [
+      [
+        6,
+        11
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "70": [
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "75": [
+      [
+        4,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "80": [
+      [
+        8,
+        13
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        6,
+        10
+      ]
+    ],
+    "85": [
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "90": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "95": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "baseline_lock": "published/forecast_locks/2026-11-29-ten-regular-games-frozen-model-c-shadow-v1.json",
+  "baseline_commit": "aa87cbe96c76a4638ed3f530b1e36419ab1df892",
+  "ranking_rule": "Observed exact combination accuracy descending then n then model p; descriptive only. Labels: n<3 very small, otherwise >=80% high, >=70% positive, <50% weak, otherwise below lower bin edge or mixed; exploratory display convention not calibrated or validated.",
+  "ranking": [
+    "BOS@SAS",
+    "ORL@DET",
+    "PHX@UTA",
+    "NOP@POR",
+    "MIN@SAC",
+    "ATL@NYK"
+  ],
+  "games": [
+    {
+      "fixture": "MIA@CLE",
+      "tipoff_utc": "2026-11-29T20:30:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "CLE",
+      "win_probability": 0.5666116853483459,
+      "analyst_lean": "MIA",
+      "analyst_confidence": "LOW",
+      "relationship": "OPPOSE",
+      "bin": [
+        55,
+        60
+      ],
+      "historical_model_bin": {
+        "correct": 5,
+        "n": 9,
+        "historical_accuracy": 0.5555555555555556
+      },
+      "historical_agree_bin": null,
+      "historical_exact_combination": null,
+      "category": "INSUFFICIENT_OR_NOT_APPLICABLE"
+    },
+    {
+      "fixture": "BOS@SAS",
+      "tipoff_utc": "2026-11-29T21:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "SAS",
+      "win_probability": 0.6009700942292776,
+      "analyst_lean": "SAS",
+      "analyst_confidence": "LOW",
+      "relationship": "AGREE",
+      "bin": [
+        60,
+        65
+      ],
+      "historical_model_bin": {
+        "correct": 7,
+        "n": 10,
+        "historical_accuracy": 0.7
+      },
+      "historical_agree_bin": {
+        "correct": 4,
+        "n": 4,
+        "historical_accuracy": 1
+      },
+      "historical_exact_combination": {
+        "correct": 3,
+        "n": 3,
+        "historical_accuracy": 1
+      },
+      "category": "HIGH_OBSERVED_ACCURACY"
+    },
+    {
+      "fixture": "LAL@MEM",
+      "tipoff_utc": "2026-11-29T21:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "MEM",
+      "win_probability": 0.5525973045886026,
+      "analyst_lean": "LAL",
+      "analyst_confidence": "LOW",
+      "relationship": "OPPOSE",
+      "bin": [
+        55,
+        60
+      ],
+      "historical_model_bin": {
+        "correct": 5,
+        "n": 9,
+        "historical_accuracy": 0.5555555555555556
+      },
+      "historical_agree_bin": null,
+      "historical_exact_combination": null,
+      "category": "INSUFFICIENT_OR_NOT_APPLICABLE"
+    },
+    {
+      "fixture": "PHX@UTA",
+      "tipoff_utc": "2026-11-29T22:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "PHX",
+      "win_probability": 0.6386409040717483,
+      "analyst_lean": "PHX",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "AGREE",
+      "bin": [
+        60,
+        65
+      ],
+      "historical_model_bin": {
+        "correct": 7,
+        "n": 10,
+        "historical_accuracy": 0.7
+      },
+      "historical_agree_bin": {
+        "correct": 4,
+        "n": 4,
+        "historical_accuracy": 1
+      },
+      "historical_exact_combination": {
+        "correct": 1,
+        "n": 1,
+        "historical_accuracy": 1
+      },
+      "category": "VERY_SMALL_SAMPLE"
+    },
+    {
+      "fixture": "ATL@NYK",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "NYK",
+      "win_probability": 0.6583917210049749,
+      "analyst_lean": "NYK",
+      "analyst_confidence": "LOW",
+      "relationship": "AGREE",
+      "bin": [
+        65,
+        70
+      ],
+      "historical_model_bin": {
+        "correct": 6,
+        "n": 11,
+        "historical_accuracy": 0.5454545454545454
+      },
+      "historical_agree_bin": {
+        "correct": 4,
+        "n": 7,
+        "historical_accuracy": 0.5714285714285714
+      },
+      "historical_exact_combination": {
+        "correct": 1,
+        "n": 3,
+        "historical_accuracy": 0.3333333333333333
+      },
+      "category": "WEAK_OBSERVED_ACCURACY"
+    },
+    {
+      "fixture": "DEN@TOR",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "TOR",
+      "win_probability": 0.5332413599647715,
+      "analyst_lean": "DEN",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "OPPOSE",
+      "bin": [
+        50,
+        55
+      ],
+      "historical_model_bin": {
+        "correct": 2,
+        "n": 3,
+        "historical_accuracy": 0.6666666666666666
+      },
+      "historical_agree_bin": null,
+      "historical_exact_combination": null,
+      "category": "INSUFFICIENT_OR_NOT_APPLICABLE"
+    },
+    {
+      "fixture": "NOP@POR",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "POR",
+      "win_probability": 0.8231270837096858,
+      "analyst_lean": "POR",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "AGREE",
+      "bin": [
+        80,
+        85
+      ],
+      "historical_model_bin": {
+        "correct": 8,
+        "n": 13,
+        "historical_accuracy": 0.6153846153846154
+      },
+      "historical_agree_bin": {
+        "correct": 7,
+        "n": 12,
+        "historical_accuracy": 0.5833333333333334
+      },
+      "historical_exact_combination": {
+        "correct": 6,
+        "n": 10,
+        "historical_accuracy": 0.6
+      },
+      "category": "BELOW_MODEL_BIN"
+    },
+    {
+      "fixture": "ORL@DET",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "DET",
+      "win_probability": 0.7696669417820348,
+      "analyst_lean": "DET",
+      "analyst_confidence": "LOW",
+      "relationship": "AGREE",
+      "bin": [
+        75,
+        80
+      ],
+      "historical_model_bin": {
+        "correct": 4,
+        "n": 4,
+        "historical_accuracy": 1
+      },
+      "historical_agree_bin": {
+        "correct": 3,
+        "n": 3,
+        "historical_accuracy": 1
+      },
+      "historical_exact_combination": {
+        "correct": 1,
+        "n": 1,
+        "historical_accuracy": 1
+      },
+      "category": "VERY_SMALL_SAMPLE"
+    },
+    {
+      "fixture": "LAC@GSW",
+      "tipoff_utc": "2026-11-30T01:30:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "GSW",
+      "win_probability": 0.6508421308478762,
+      "analyst_lean": null,
+      "analyst_confidence": "LOW",
+      "relationship": "ABSTAIN",
+      "bin": [
+        65,
+        70
+      ],
+      "historical_model_bin": {
+        "correct": 6,
+        "n": 11,
+        "historical_accuracy": 0.5454545454545454
+      },
+      "historical_agree_bin": null,
+      "historical_exact_combination": null,
+      "category": "INSUFFICIENT_OR_NOT_APPLICABLE"
+    },
+    {
+      "fixture": "MIN@SAC",
+      "tipoff_utc": "2026-11-30T02:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "MIN",
+      "win_probability": 0.8661651777104289,
+      "analyst_lean": "MIN",
+      "analyst_confidence": "LOW",
+      "relationship": "AGREE",
+      "bin": [
+        85,
+        90
+      ],
+      "historical_model_bin": {
+        "correct": 4,
+        "n": 6,
+        "historical_accuracy": 0.6666666666666666
+      },
+      "historical_agree_bin": {
+        "correct": 4,
+        "n": 6,
+        "historical_accuracy": 0.6666666666666666
+      },
+      "historical_exact_combination": {
+        "correct": 1,
+        "n": 2,
+        "historical_accuracy": 0.5
+      },
+      "category": "VERY_SMALL_SAMPLE"
+    }
+  ],
+  "market_audit": {
+    "status": "MARKET_NOT_VERIFIED",
+    "source_urls": [
+      "https://oddsbunch.com/en/sports/basketball?date=all&league=17&market=totals&view=grid",
+      "https://www.lunosport.com/nba/odds"
+    ],
+    "reason": "Indexed odds present, direct grid access cache miss; no verified main line paired decimal full-game OT quote retained.",
+    "graded_eligible": 0
+  },
+  "guardrails": {
+    "model_unchanged": true,
+    "analyst_unchanged": true,
+    "cup_excluded": true,
+    "applied_after_baseline_lock": true,
+    "no_recalibration": true,
+    "small_sample_caveat": true
+  }
+}
