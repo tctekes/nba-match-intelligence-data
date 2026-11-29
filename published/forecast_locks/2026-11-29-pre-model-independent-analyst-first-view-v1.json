@@ -1,0 +1,388 @@
+{
+  "schema_version": "nba-analyst-independent-first-view-v1",
+  "status": "IMMUTABLE_BEFORE_MODEL_PRETIP_SHADOW_FIRST_VIEW",
+  "nba_local_date": "2026-11-29",
+  "created_at_utc": "2026-11-29T18:11:47Z",
+  "model_outputs_not_consulted": true,
+  "historical_table_already_visible_not_used_for_selection": true,
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf",
+  "injury_caveat": "12:15 ET official extracted report; screenshot cache misses. Orlando not submitted. No DARKO or minutes replacement independently verified. Rates as of Nov27, latest published at research time; no invented Four Factors.",
+  "stats_as_of": "2026-11-27",
+  "schedule_source_urls": [
+    "https://www.nba.com/games?date=2026-11-29",
+    "https://nbacalendar.com/schedule/2026-11-29/",
+    "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
+  ],
+  "games": [
+    {
+      "away": "MIA",
+      "home": "CLE",
+      "tipoff_utc": "2026-11-29T20:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "MIA",
+      "confidence": "LOW",
+      "reason": "Giannis and Wiggins available, Mobley out removes Cleveland rim defense; Miami's downhill creation. Nov27 snapshot MIA +0.98 net vs CLE +0.15, close; Cleveland home.",
+      "counterargument": "Cleveland home and capable offense; no verified shot-zone or lineup samples.",
+      "injuries": [
+        [
+          "MIA",
+          "Giannis Antetokounmpo",
+          "AVAILABLE"
+        ],
+        [
+          "MIA",
+          "Andrew Wiggins",
+          "AVAILABLE"
+        ],
+        [
+          "CLE",
+          "Evan Mobley",
+          "OUT"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    },
+    {
+      "away": "BOS",
+      "home": "SAS",
+      "tipoff_utc": "2026-11-29T21:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "SAS",
+      "confidence": "LOW",
+      "reason": "SAS +10.75 net over 20 GP vs BOS +8.86 over 19 through Nov27; home, Boston center Robinson Q, SAS Harris OUT.",
+      "counterargument": "Boston DRtg103.24 vs SAS104.31, both excellent; close strength.",
+      "injuries": [
+        [
+          "BOS",
+          "Mitchell Robinson",
+          "QUESTIONABLE"
+        ],
+        [
+          "SAS",
+          "Tobias Harris",
+          "OUT"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    },
+    {
+      "away": "LAL",
+      "home": "MEM",
+      "tipoff_utc": "2026-11-29T21:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "LAL",
+      "confidence": "LOW",
+      "reason": "Memphis Edey, Grant, Boozer, Pippen OUT, Stewart Q; interior and bench depth risk. Lakers strong 115.31 ORtg through Nov27.",
+      "counterargument": "MEM 117.82 ORtg, +8.98 net vs LAL +6.00, home; not a clear mismatch.",
+      "injuries": [
+        [
+          "MEM",
+          "Zach Edey",
+          "OUT"
+        ],
+        [
+          "MEM",
+          "Jerami Grant",
+          "OUT"
+        ],
+        [
+          "MEM",
+          "Cameron Boozer",
+          "OUT"
+        ],
+        [
+          "MEM",
+          "Scotty Pippen Jr.",
+          "OUT"
+        ],
+        [
+          "MEM",
+          "Isaiah Stewart",
+          "QUESTIONABLE"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    },
+    {
+      "away": "PHX",
+      "home": "UTA",
+      "tipoff_utc": "2026-11-29T22:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "PHX",
+      "confidence": "MEDIUM",
+      "reason": "UTA Markkanen and Jaren Jackson Jr OUT remove scoring/defense; PHX ORtg111.72 vs UTA105.46 through Nov27 (18/20 GP).",
+      "counterargument": "Phoenix Mark Williams OUT, defense113.21 and away.",
+      "injuries": [
+        [
+          "PHX",
+          "Mark Williams",
+          "OUT"
+        ],
+        [
+          "UTA",
+          "Lauri Markkanen",
+          "OUT"
+        ],
+        [
+          "UTA",
+          "Jaren Jackson Jr.",
+          "OUT"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    },
+    {
+      "away": "ATL",
+      "home": "NYK",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "NYK",
+      "confidence": "LOW",
+      "reason": "NYK +6.21 net, ATL +3.06 through Nov27 (19/18 GP), slower tempo and home; ATL McCollum/Landale OUT.",
+      "counterargument": "ATL beat Boston, NYK Drummond OUT, Anunoby/Hart/McBride Q.",
+      "injuries": [
+        [
+          "ATL",
+          "CJ McCollum",
+          "OUT"
+        ],
+        [
+          "ATL",
+          "Jock Landale",
+          "OUT"
+        ],
+        [
+          "NYK",
+          "Andre Drummond",
+          "OUT"
+        ],
+        [
+          "NYK",
+          "OG Anunoby",
+          "QUESTIONABLE"
+        ],
+        [
+          "NYK",
+          "Josh Hart",
+          "QUESTIONABLE"
+        ],
+        [
+          "NYK",
+          "Miles McBride",
+          "QUESTIONABLE"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    },
+    {
+      "away": "DEN",
+      "home": "TOR",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "DEN",
+      "confidence": "MEDIUM",
+      "reason": "Toronto Barrett and Kawhi OUT, Quickley Q; Denver ORtg114.17 vs TOR112.19 through Nov27 (17/18 GP), creation advantage.",
+      "counterargument": "Toronto home, better season defense 111.44 vs DEN113.14, narrow net difference.",
+      "injuries": [
+        [
+          "TOR",
+          "RJ Barrett",
+          "OUT"
+        ],
+        [
+          "TOR",
+          "Kawhi Leonard",
+          "OUT"
+        ],
+        [
+          "TOR",
+          "Immanuel Quickley",
+          "QUESTIONABLE"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    },
+    {
+      "away": "NOP",
+      "home": "POR",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "POR",
+      "confidence": "MEDIUM",
+      "reason": "POR +7.20 net vs NOP -7.55 through Nov27 (19/20 GP); home and NOP Mathurin/Murray OUT.",
+      "counterargument": "Portland Lillard/Sharpe OUT, Morant Q; creator depletion limits confidence.",
+      "injuries": [
+        [
+          "NOP",
+          "Bennedict Mathurin",
+          "OUT"
+        ],
+        [
+          "NOP",
+          "Dejounte Murray",
+          "OUT"
+        ],
+        [
+          "POR",
+          "Damian Lillard",
+          "OUT"
+        ],
+        [
+          "POR",
+          "Shaedon Sharpe",
+          "OUT"
+        ],
+        [
+          "POR",
+          "Ja Morant",
+          "QUESTIONABLE"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    },
+    {
+      "away": "ORL",
+      "home": "DET",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "DET",
+      "confidence": "LOW",
+      "reason": "DET defense105.77 vs ORL112.41 through Nov27 (18/17 GP); Orlando played yesterday, Detroit rested and home.",
+      "counterargument": "Cade/Duren OUT, Duncan Robinson doubtful, Orlando report not yet submitted; cannot carry yesterday's injury status forward.",
+      "injuries": [
+        [
+          "DET",
+          "Cade Cunningham",
+          "OUT"
+        ],
+        [
+          "DET",
+          "Jalen Duren",
+          "OUT"
+        ],
+        [
+          "DET",
+          "Duncan Robinson",
+          "DOUBTFUL"
+        ],
+        [
+          "ORL",
+          "TEAM_REPORT",
+          "NOT_YET_SUBMITTED"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    },
+    {
+      "away": "LAC",
+      "home": "GSW",
+      "tipoff_utc": "2026-11-30T01:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": null,
+      "confidence": "LOW",
+      "reason": "GSW net -0.81 vs LAC -7.08 through Nov27 (19/18 GP) but Curry/Butler/Moody OUT; Clippers Beal OUT. No clear side.",
+      "counterargument": "Home and better season performance favor GSW, depleted creators counter.",
+      "injuries": [
+        [
+          "GSW",
+          "Stephen Curry",
+          "OUT"
+        ],
+        [
+          "GSW",
+          "Jimmy Butler III",
+          "OUT"
+        ],
+        [
+          "GSW",
+          "Moses Moody",
+          "OUT"
+        ],
+        [
+          "LAC",
+          "Bradley Beal",
+          "OUT"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    },
+    {
+      "away": "MIN",
+      "home": "SAC",
+      "tipoff_utc": "2026-11-30T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "MIN",
+      "confidence": "LOW",
+      "reason": "MIN DRtg103.08 vs SAC117.70 through Nov27 (20/18 GP), substantial season defense advantage.",
+      "counterargument": "Edwards, LaMelo, DiVincenzo OUT and Gobert Q; away, LaVine Q SAC.",
+      "injuries": [
+        [
+          "MIN",
+          "Anthony Edwards",
+          "OUT"
+        ],
+        [
+          "MIN",
+          "LaMelo Ball",
+          "OUT"
+        ],
+        [
+          "MIN",
+          "Donte DiVincenzo",
+          "OUT"
+        ],
+        [
+          "MIN",
+          "Rudy Gobert",
+          "QUESTIONABLE"
+        ],
+        [
+          "SAC",
+          "Zach LaVine",
+          "QUESTIONABLE"
+        ]
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf"
+      ]
+    }
+  ]
+}
