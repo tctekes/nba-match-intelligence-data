@@ -1,0 +1,839 @@
+{
+  "schema_version": "nba-shadow-postgame-retrospective-v1",
+  "status": "APPEND_ONLY_POSTGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-11-29",
+  "created_at_utc": "2026-11-30T06:04:00Z",
+  "timestamp_note": "User turn local time 09:04 TSİ; commit timestamp is authoritative for actual persistence.",
+  "original_forecast": "published/forecast_locks/2026-11-29-ten-regular-games-frozen-model-c-shadow-v1.json",
+  "original_first_view": "published/forecast_locks/2026-11-29-pre-model-independent-analyst-first-view-v1.json",
+  "historical_lock": "published/forecast_locks/2026-11-29-historical-performance-refinement-v1.json",
+  "original_forecast_commit": "aa87cbe96c76a4638ed3f530b1e36419ab1df892",
+  "original_first_view_commit": "f008c3964b52326b4e2bf8a2dc3d99e671a9b9ef",
+  "historical_commit": "a9dc67724245f07e33cbd5539e9fc9a64182d2a6",
+  "original_snapshot_sha256": "2d85ed1d87b0e7e70f8bab64578f328c0d49f7b512d4969483d15c634be2ab0d",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "regular": 10,
+    "cup": 0
+  },
+  "source_urls": [
+    "https://basketball-daily.com/nba/games/2026-11-29",
+    "https://statspads.com/fixtures",
+    "https://bai8.app/results/basketball/nba/2026-11/",
+    "https://www.nba.com/game/min-vs-sac-0022600311/blueprint",
+    "https://www.nba.com/game/lac-vs-gsw-0022600310/play-by-play",
+    "https://www.nba.com/pelicans/news/trail-blazers-112-pelicans-109-trey-murphy-30-points-postgame-wrap",
+    "https://www.reuters.com/sports/basketball/ayo-dosunmu-erupts-34-points-timberwolves-roll-over-kings--flm-2026-11-30/",
+    "https://www.reuters.com/sports/basketball/victor-wembanyama-scores-40-pts-spurs-win-over-celtics--flm-2026-11-29/",
+    "https://www.reuters.com/sports/basketball/franz-wagner-excels-while-leading-magic-over-pistons--flm-2026-11-30/",
+    "https://www.nba.com/jazz/news/utah-jazz-112-phoenix-suns-105-key-takeaways",
+    "https://www.nba.com/game/0022600307",
+    "https://www.reuters.com/sports/basketball/scottie-barnes-41-raptors-pull-away-nuggets-fourth--flm-2026-11-30/",
+    "https://www.reuters.com/sports/basketball/luka-doncic-38-points-lakers-fend-off-grizzlies-latest-win--flm-2026-11-29/",
+    "https://www.nba.com/game/mia-vs-cle-0022600305"
+  ],
+  "source_verification": "Final scores cross-checked via independent indexed score lists and individual NBA/AP/Reuters recaps; regulation outcomes supported by period scores or fourth-quarter recaps. Some direct scoreboard opens failed. Original locked numeric forecasts graded as recorded; original model execution provenance not independently re-audited; injury report timing read from lock, individual availability not fully re-audited.",
+  "metrics": {
+    "model_c": {
+      "n": 10,
+      "correct": 5,
+      "accuracy": 0.5,
+      "home_win_brier": 0.2608337146437566,
+      "margin_mae": 11.868151159832335,
+      "total_mae": 13.988704360895577,
+      "signed_total_actual_minus_expected": -6.402232949069702
+    },
+    "analyst": {
+      "n": 9,
+      "model_correct": 4,
+      "analyst_selected": 9,
+      "analyst_correct": 5,
+      "coverage": 0.9,
+      "by_confidence": {
+        "LOW": {
+          "n": 6,
+          "model_correct": 2,
+          "analyst_selected": 6,
+          "analyst_correct": 4
+        },
+        "MEDIUM": {
+          "n": 3,
+          "model_correct": 2,
+          "analyst_selected": 3,
+          "analyst_correct": 1
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 6,
+          "model_correct": 3,
+          "analyst_selected": 6,
+          "analyst_correct": 3
+        },
+        "OPPOSE": {
+          "n": 3,
+          "model_correct": 1,
+          "analyst_selected": 3,
+          "analyst_correct": 2
+        },
+        "ABSTAIN": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "historical": {
+      "top1": {
+        "n": 1,
+        "model_correct": 1,
+        "analyst_selected": 1,
+        "analyst_correct": 1
+      },
+      "top3": {
+        "n": 3,
+        "model_correct": 1,
+        "analyst_selected": 3,
+        "analyst_correct": 1
+      },
+      "all_ranked": {
+        "n": 6,
+        "model_correct": 3,
+        "analyst_selected": 6,
+        "analyst_correct": 3
+      }
+    },
+    "market": {
+      "n": 0,
+      "grade": "N/A"
+    }
+  },
+  "games": [
+    {
+      "fixture": "MIA@CLE",
+      "away": "MIA",
+      "home": "CLE",
+      "tipoff_utc": "2026-11-29T20:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 124,
+      "home_score": 119,
+      "overtime_periods": 0,
+      "actual_winner": "MIA",
+      "actual_home_margin": -5,
+      "actual_full_game_total": 243,
+      "model_c": {
+        "predicted_winner": "CLE",
+        "win_probability": 0.5666116853483459,
+        "home_win_probability": 0.5666116853483459,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": 2.0828150195648094,
+        "expected_full_game_total": 240.13694785144187,
+        "winner_correct": false,
+        "home_win_brier": 0.321048801973293,
+        "margin_absolute_error": 7.082815019564809,
+        "total_absolute_error": 2.8630521485581255,
+        "signed_total_actual_minus_expected": 2.8630521485581255
+      },
+      "analyst": {
+        "locked_lean": "MIA",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": true,
+        "pretip_rationale": "Giannis and Wiggins available, Mobley out removes Cleveland rim defense; Miami's downhill creation. Nov27 snapshot MIA +0.98 net vs CLE +0.15, close; Cleveland home.",
+        "pretip_counterargument": "Cleveland home and capable offense; no verified shot-zone or lineup samples.",
+        "pretip_injuries": [
+          [
+            "MIA",
+            "Giannis Antetokounmpo",
+            "AVAILABLE"
+          ],
+          [
+            "MIA",
+            "Andrew Wiggins",
+            "AVAILABLE"
+          ],
+          [
+            "CLE",
+            "Evan Mobley",
+            "OUT"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "BOS@SAS",
+      "away": "BOS",
+      "home": "SAS",
+      "tipoff_utc": "2026-11-29T21:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 105,
+      "home_score": 126,
+      "overtime_periods": 0,
+      "actual_winner": "SAS",
+      "actual_home_margin": 21,
+      "actual_full_game_total": 231,
+      "model_c": {
+        "predicted_winner": "SAS",
+        "win_probability": 0.6009700942292776,
+        "home_win_probability": 0.6009700942292776,
+        "probability_bin_lower_pct": 60,
+        "expected_home_margin": 3.182102772041887,
+        "expected_full_game_total": 216.51465852432372,
+        "winner_correct": true,
+        "home_win_brier": 0.1592248656993916,
+        "margin_absolute_error": 17.817897227958113,
+        "total_absolute_error": 14.485341475676279,
+        "signed_total_actual_minus_expected": 14.485341475676279
+      },
+      "analyst": {
+        "locked_lean": "SAS",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "SAS +10.75 net over 20 GP vs BOS +8.86 over 19 through Nov27; home, Boston center Robinson Q, SAS Harris OUT.",
+        "pretip_counterargument": "Boston DRtg103.24 vs SAS104.31, both excellent; close strength.",
+        "pretip_injuries": [
+          [
+            "BOS",
+            "Mitchell Robinson",
+            "QUESTIONABLE"
+          ],
+          [
+            "SAS",
+            "Tobias Harris",
+            "OUT"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": 1,
+        "exact_combination": {
+          "correct": 3,
+          "n": 3,
+          "historical_accuracy": 1
+        },
+        "category": "HIGH_OBSERVED_ACCURACY",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "LAL@MEM",
+      "away": "LAL",
+      "home": "MEM",
+      "tipoff_utc": "2026-11-29T21:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 103,
+      "home_score": 95,
+      "overtime_periods": 0,
+      "actual_winner": "LAL",
+      "actual_home_margin": -8,
+      "actual_full_game_total": 198,
+      "model_c": {
+        "predicted_winner": "MEM",
+        "win_probability": 0.5525973045886026,
+        "home_win_probability": 0.5525973045886026,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": 1.6409075888733264,
+        "expected_full_game_total": 233.27861788647633,
+        "winner_correct": false,
+        "home_win_brier": 0.3053637810385888,
+        "margin_absolute_error": 9.640907588873326,
+        "total_absolute_error": 35.278617886476326,
+        "signed_total_actual_minus_expected": -35.278617886476326
+      },
+      "analyst": {
+        "locked_lean": "LAL",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": true,
+        "pretip_rationale": "Memphis Edey, Grant, Boozer, Pippen OUT, Stewart Q; interior and bench depth risk. Lakers strong 115.31 ORtg through Nov27.",
+        "pretip_counterargument": "MEM 117.82 ORtg, +8.98 net vs LAL +6.00, home; not a clear mismatch.",
+        "pretip_injuries": [
+          [
+            "MEM",
+            "Zach Edey",
+            "OUT"
+          ],
+          [
+            "MEM",
+            "Jerami Grant",
+            "OUT"
+          ],
+          [
+            "MEM",
+            "Cameron Boozer",
+            "OUT"
+          ],
+          [
+            "MEM",
+            "Scotty Pippen Jr.",
+            "OUT"
+          ],
+          [
+            "MEM",
+            "Isaiah Stewart",
+            "QUESTIONABLE"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "PHX@UTA",
+      "away": "PHX",
+      "home": "UTA",
+      "tipoff_utc": "2026-11-29T22:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 105,
+      "home_score": 112,
+      "overtime_periods": 0,
+      "actual_winner": "UTA",
+      "actual_home_margin": 7,
+      "actual_full_game_total": 217,
+      "model_c": {
+        "predicted_winner": "PHX",
+        "win_probability": 0.6386409040717483,
+        "home_win_probability": 0.36135909592825166,
+        "probability_bin_lower_pct": 60,
+        "expected_home_margin": -4.425088015362119,
+        "expected_full_game_total": 227.62008174567885,
+        "winner_correct": false,
+        "home_win_brier": 0.40786220435358006,
+        "margin_absolute_error": 11.42508801536212,
+        "total_absolute_error": 10.620081745678846,
+        "signed_total_actual_minus_expected": -10.620081745678846
+      },
+      "analyst": {
+        "locked_lean": "PHX",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "UTA Markkanen and Jaren Jackson Jr OUT remove scoring/defense; PHX ORtg111.72 vs UTA105.46 through Nov27 (18/20 GP).",
+        "pretip_counterargument": "Phoenix Mark Williams OUT, defense113.21 and away.",
+        "pretip_injuries": [
+          [
+            "PHX",
+            "Mark Williams",
+            "OUT"
+          ],
+          [
+            "UTA",
+            "Lauri Markkanen",
+            "OUT"
+          ],
+          [
+            "UTA",
+            "Jaren Jackson Jr.",
+            "OUT"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": 3,
+        "exact_combination": {
+          "correct": 1,
+          "n": 1,
+          "historical_accuracy": 1
+        },
+        "category": "VERY_SMALL_SAMPLE",
+        "correct": false
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "ATL@NYK",
+      "away": "ATL",
+      "home": "NYK",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 132,
+      "home_score": 108,
+      "overtime_periods": 0,
+      "actual_winner": "ATL",
+      "actual_home_margin": -24,
+      "actual_full_game_total": 240,
+      "model_c": {
+        "predicted_winner": "NYK",
+        "win_probability": 0.6583917210049749,
+        "home_win_probability": 0.6583917210049749,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 5.0985233169535356,
+        "expected_full_game_total": 219.41603656510503,
+        "winner_correct": false,
+        "home_win_brier": 0.4334796582878927,
+        "margin_absolute_error": 29.098523316953536,
+        "total_absolute_error": 20.58396343489497,
+        "signed_total_actual_minus_expected": 20.58396343489497
+      },
+      "analyst": {
+        "locked_lean": "NYK",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "NYK +6.21 net, ATL +3.06 through Nov27 (19/18 GP), slower tempo and home; ATL McCollum/Landale OUT.",
+        "pretip_counterargument": "ATL beat Boston, NYK Drummond OUT, Anunoby/Hart/McBride Q.",
+        "pretip_injuries": [
+          [
+            "ATL",
+            "CJ McCollum",
+            "OUT"
+          ],
+          [
+            "ATL",
+            "Jock Landale",
+            "OUT"
+          ],
+          [
+            "NYK",
+            "Andre Drummond",
+            "OUT"
+          ],
+          [
+            "NYK",
+            "OG Anunoby",
+            "QUESTIONABLE"
+          ],
+          [
+            "NYK",
+            "Josh Hart",
+            "QUESTIONABLE"
+          ],
+          [
+            "NYK",
+            "Miles McBride",
+            "QUESTIONABLE"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": 6,
+        "exact_combination": {
+          "correct": 1,
+          "n": 3,
+          "historical_accuracy": 0.3333333333333333
+        },
+        "category": "WEAK_OBSERVED_ACCURACY",
+        "correct": false
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "DEN@TOR",
+      "away": "DEN",
+      "home": "TOR",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 105,
+      "home_score": 118,
+      "overtime_periods": 0,
+      "actual_winner": "TOR",
+      "actual_home_margin": 13,
+      "actual_full_game_total": 223,
+      "model_c": {
+        "predicted_winner": "TOR",
+        "win_probability": 0.5332413599647715,
+        "home_win_probability": 0.5332413599647715,
+        "probability_bin_lower_pct": 50,
+        "expected_home_margin": 1.034738985770979,
+        "expected_full_game_total": 230.98912591500286,
+        "winner_correct": true,
+        "home_win_brier": 0.217863628047536,
+        "margin_absolute_error": 11.965261014229021,
+        "total_absolute_error": 7.989125915002859,
+        "signed_total_actual_minus_expected": -7.989125915002859
+      },
+      "analyst": {
+        "locked_lean": "DEN",
+        "confidence": "MEDIUM",
+        "relationship": "OPPOSE",
+        "correct": false,
+        "pretip_rationale": "Toronto Barrett and Kawhi OUT, Quickley Q; Denver ORtg114.17 vs TOR112.19 through Nov27 (17/18 GP), creation advantage.",
+        "pretip_counterargument": "Toronto home, better season defense 111.44 vs DEN113.14, narrow net difference.",
+        "pretip_injuries": [
+          [
+            "TOR",
+            "RJ Barrett",
+            "OUT"
+          ],
+          [
+            "TOR",
+            "Kawhi Leonard",
+            "OUT"
+          ],
+          [
+            "TOR",
+            "Immanuel Quickley",
+            "QUESTIONABLE"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "NOP@POR",
+      "away": "NOP",
+      "home": "POR",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 109,
+      "home_score": 112,
+      "overtime_periods": 0,
+      "actual_winner": "POR",
+      "actual_home_margin": 3,
+      "actual_full_game_total": 221,
+      "model_c": {
+        "predicted_winner": "POR",
+        "win_probability": 0.8231270837096858,
+        "home_win_probability": 0.8231270837096858,
+        "probability_bin_lower_pct": 80,
+        "expected_home_margin": 11.94859033609914,
+        "expected_full_game_total": 232.15142969241933,
+        "winner_correct": true,
+        "home_win_brier": 0.0312840285170405,
+        "margin_absolute_error": 8.94859033609914,
+        "total_absolute_error": 11.151429692419327,
+        "signed_total_actual_minus_expected": -11.151429692419327
+      },
+      "analyst": {
+        "locked_lean": "POR",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "POR +7.20 net vs NOP -7.55 through Nov27 (19/20 GP); home and NOP Mathurin/Murray OUT.",
+        "pretip_counterargument": "Portland Lillard/Sharpe OUT, Morant Q; creator depletion limits confidence.",
+        "pretip_injuries": [
+          [
+            "NOP",
+            "Bennedict Mathurin",
+            "OUT"
+          ],
+          [
+            "NOP",
+            "Dejounte Murray",
+            "OUT"
+          ],
+          [
+            "POR",
+            "Damian Lillard",
+            "OUT"
+          ],
+          [
+            "POR",
+            "Shaedon Sharpe",
+            "OUT"
+          ],
+          [
+            "POR",
+            "Ja Morant",
+            "QUESTIONABLE"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": 4,
+        "exact_combination": {
+          "correct": 6,
+          "n": 10,
+          "historical_accuracy": 0.6
+        },
+        "category": "BELOW_MODEL_BIN",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "ORL@DET",
+      "away": "ORL",
+      "home": "DET",
+      "tipoff_utc": "2026-11-29T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 108,
+      "home_score": 101,
+      "overtime_periods": 0,
+      "actual_winner": "ORL",
+      "actual_home_margin": -7,
+      "actual_full_game_total": 209,
+      "model_c": {
+        "predicted_winner": "DET",
+        "win_probability": 0.7696669417820348,
+        "home_win_probability": 0.7696669417820348,
+        "probability_bin_lower_pct": 75,
+        "expected_home_margin": 9.37461922753998,
+        "expected_full_game_total": 217.48757129478267,
+        "winner_correct": false,
+        "home_win_brier": 0.5923872012721101,
+        "margin_absolute_error": 16.37461922753998,
+        "total_absolute_error": 8.487571294782668,
+        "signed_total_actual_minus_expected": -8.487571294782668
+      },
+      "analyst": {
+        "locked_lean": "DET",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "DET defense105.77 vs ORL112.41 through Nov27 (18/17 GP); Orlando played yesterday, Detroit rested and home.",
+        "pretip_counterargument": "Cade/Duren OUT, Duncan Robinson doubtful, Orlando report not yet submitted; cannot carry yesterday's injury status forward.",
+        "pretip_injuries": [
+          [
+            "DET",
+            "Cade Cunningham",
+            "OUT"
+          ],
+          [
+            "DET",
+            "Jalen Duren",
+            "OUT"
+          ],
+          [
+            "DET",
+            "Duncan Robinson",
+            "DOUBTFUL"
+          ],
+          [
+            "ORL",
+            "TEAM_REPORT",
+            "NOT_YET_SUBMITTED"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": 2,
+        "exact_combination": {
+          "correct": 1,
+          "n": 1,
+          "historical_accuracy": 1
+        },
+        "category": "VERY_SMALL_SAMPLE",
+        "correct": false
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "LAC@GSW",
+      "away": "LAC",
+      "home": "GSW",
+      "tipoff_utc": "2026-11-30T01:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 103,
+      "home_score": 105,
+      "overtime_periods": 0,
+      "actual_winner": "GSW",
+      "actual_home_margin": 2,
+      "actual_full_game_total": 208,
+      "model_c": {
+        "predicted_winner": "GSW",
+        "win_probability": 0.6508421308478762,
+        "home_win_probability": 0.6508421308478762,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 4.8390462184152625,
+        "expected_full_game_total": 225.55757301227138,
+        "winner_correct": true,
+        "home_win_brier": 0.12191121759085158,
+        "margin_absolute_error": 2.8390462184152625,
+        "total_absolute_error": 17.557573012271376,
+        "signed_total_actual_minus_expected": -17.557573012271376
+      },
+      "analyst": {
+        "locked_lean": null,
+        "confidence": "LOW",
+        "relationship": "ABSTAIN",
+        "correct": null,
+        "pretip_rationale": "GSW net -0.81 vs LAC -7.08 through Nov27 (19/18 GP) but Curry/Butler/Moody OUT; Clippers Beal OUT. No clear side.",
+        "pretip_counterargument": "Home and better season performance favor GSW, depleted creators counter.",
+        "pretip_injuries": [
+          [
+            "GSW",
+            "Stephen Curry",
+            "OUT"
+          ],
+          [
+            "GSW",
+            "Jimmy Butler III",
+            "OUT"
+          ],
+          [
+            "GSW",
+            "Moses Moody",
+            "OUT"
+          ],
+          [
+            "LAC",
+            "Bradley Beal",
+            "OUT"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "MIN@SAC",
+      "away": "MIN",
+      "home": "SAC",
+      "tipoff_utc": "2026-11-30T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 116,
+      "home_score": 98,
+      "overtime_periods": 0,
+      "actual_winner": "MIN",
+      "actual_home_margin": -18,
+      "actual_full_game_total": 214,
+      "model_c": {
+        "predicted_winner": "MIN",
+        "win_probability": 0.8661651777104289,
+        "home_win_probability": 0.13383482228957116,
+        "probability_bin_lower_pct": 85,
+        "expected_home_margin": -14.511236366671948,
+        "expected_full_game_total": 224.870287003195,
+        "winner_correct": true,
+        "home_win_brier": 0.017911759657281093,
+        "margin_absolute_error": 3.488763633328052,
+        "total_absolute_error": 10.870287003194989,
+        "signed_total_actual_minus_expected": -10.870287003194989
+      },
+      "analyst": {
+        "locked_lean": "MIN",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "MIN DRtg103.08 vs SAC117.70 through Nov27 (20/18 GP), substantial season defense advantage.",
+        "pretip_counterargument": "Edwards, LaMelo, DiVincenzo OUT and Gobert Q; away, LaVine Q SAC.",
+        "pretip_injuries": [
+          [
+            "MIN",
+            "Anthony Edwards",
+            "OUT"
+          ],
+          [
+            "MIN",
+            "LaMelo Ball",
+            "OUT"
+          ],
+          [
+            "MIN",
+            "Donte DiVincenzo",
+            "OUT"
+          ],
+          [
+            "MIN",
+            "Rudy Gobert",
+            "QUESTIONABLE"
+          ],
+          [
+            "SAC",
+            "Zach LaVine",
+            "QUESTIONABLE"
+          ]
+        ]
+      },
+      "historical": {
+        "rank": 5,
+        "exact_combination": {
+          "correct": 1,
+          "n": 2,
+          "historical_accuracy": 0.5
+        },
+        "category": "VERY_SMALL_SAMPLE",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    }
+  ],
+  "review": [
+    "NYK: Atlanta led throughout and won 132–108; pretip risk identified but home advantage overweighted in analyst view. Margin error 29.10.",
+    "MEM: Lakers won 103–95, Doncic 38 points; analyst oppose correct; total 198 vs 233.28. Memphis rallied to tie at 88 in fourth; not an easy mismatch.",
+    "POR: overcame 90–75 fourth-quarter deficit, Morant returned with 24 points/10 assists. Won by 3 vs expected 11.95; risk warning not a predicted loss.",
+    "PHX: Utah shot 19/35 from three per team recap; Nurkic triple-double. Detroit: Wagner 31 and Bane 27, Detroit bench outscored starters 55–46. SAS Wembanyama 40/10/7 blocks; MIN Dosunmu 34."
+  ],
+  "guardrails": {
+    "model_unchanged": true,
+    "old_locks_unchanged": true,
+    "production_pointer_untouched": true,
+    "market_backfill": false,
+    "cup_regular_separate": true,
+    "historical_rates_not_probabilities": true
+  }
+}
