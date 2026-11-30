@@ -1,0 +1,110 @@
+{
+  "schema_version": "nba-analyst-independent-first-view-v1",
+  "status": "PRETIP_SHADOW_FIRST_VIEW",
+  "nba_local_date": "2026-11-30",
+  "created_at_utc": "2026-11-30T20:00:03.985Z",
+  "model_outputs_not_consulted": true,
+  "historical_table_previously_visible_not_used": true,
+  "injury_caveat": "Indexed official report and dated independent previews; full PDF fetch and screenshots failed, statuses not exhaustive; no verified DARKO or replacement minutes.",
+  "schedule_source_urls": [
+    "https://nbacalendar.com/schedule/2026-11-30/",
+    "https://www.nba-schedule.net/nba-games-today/2026-11-30"
+  ],
+  "games": [
+    {
+      "away": "DEN",
+      "home": "DET",
+      "tipoff_utc": "2026-12-01T00:00:00Z",
+      "is_nba_cup": false,
+      "lean": "DEN",
+      "confidence": "LOW",
+      "reason": "Detroit missing Cade and Duren per indexed injury coverage; Jokic can exploit weakened interior. Both on back-to-back.",
+      "counterargument": "Detroit stronger season defense and home; Denver also played yesterday.",
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/undermanned-pistons-face-tall-task-vs-nikola-jokic-nuggets--flm-2026-11-30/",
+        "https://statsniper.com/tr/injury-report/nba/nba-injury-report/"
+      ]
+    },
+    {
+      "away": "WAS",
+      "home": "CHA",
+      "tipoff_utc": "2026-12-01T00:00:00Z",
+      "is_nba_cup": false,
+      "lean": null,
+      "confidence": "LOW",
+      "reason": "Both weak season net ratings; Knueppel OUT, Davis day-to-day in indexed reports.",
+      "counterargument": "Davis availability not resolved; no confident side.",
+      "source_urls": [
+        "https://www.teamrankings.com/nba/matchup/wizards-hornets-2026-11-30/injuries"
+      ]
+    },
+    {
+      "away": "OKC",
+      "home": "BKN",
+      "tipoff_utc": "2026-12-01T00:30:00Z",
+      "is_nba_cup": false,
+      "lean": "OKC",
+      "confidence": "LOW",
+      "reason": "Brooklyn weaker season net rating; OKC has Shai-led creation.",
+      "counterargument": "OKC four straight losses and Holmgren/Jalen Williams injuries, Brooklyn won last game.",
+      "source_urls": [
+        "https://www.netsdaily.com/nets-game-previews/116844/brooklyn-nets-oklahoma-city-thunder-preview-shai-gilgeous-alexander-julius-randle"
+      ]
+    },
+    {
+      "away": "LAL",
+      "home": "HOU",
+      "tipoff_utc": "2026-12-01T00:30:00Z",
+      "is_nba_cup": false,
+      "lean": "HOU",
+      "confidence": "MEDIUM",
+      "reason": "Houston rested after Saturday blowout, strong season net rating, Lakers played Sunday.",
+      "counterargument": "Lakers won at Memphis and have high-end shot creation; Adams absent per secondary source.",
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/fresh-off-lopsided-win-rockets-take-aim-lakers-in-battle-surging-teams--flm-2026-11-30/",
+        "https://readthegame.com/today"
+      ]
+    },
+    {
+      "away": "BOS",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-01T01:00:00Z",
+      "is_nba_cup": false,
+      "lean": "BOS",
+      "confidence": "LOW",
+      "reason": "Boston season defensive edge; Dallas Lively OUT in indexed official injury report.",
+      "counterargument": "Boston lost Sunday at Spurs and travel back-to-back, Dallas rested and home.",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_01_15PM.pdf#page=3"
+      ]
+    },
+    {
+      "away": "SAS",
+      "home": "MIL",
+      "tipoff_utc": "2026-12-01T01:00:00Z",
+      "is_nba_cup": false,
+      "lean": "SAS",
+      "confidence": "MEDIUM",
+      "reason": "17–4 versus 3–18; Wembanyama interior impact; Turner OUT according to pregame report.",
+      "counterargument": "Spurs back-to-back; Bucks just beat OKC and Ware productive.",
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/bucks-face-uphill-battle-against-victor-wembanyama-spurs--flm-2026-11-30/",
+        "https://www.poundingtherock.com/spurs-game-previews/111020/game-preview-san-antonio-spurs-vs-milwaukee-bucks"
+      ]
+    },
+    {
+      "away": "NOP",
+      "home": "SAC",
+      "tipoff_utc": "2026-12-01T03:00:00Z",
+      "is_nba_cup": false,
+      "lean": null,
+      "confidence": "LOW",
+      "reason": "Both back-to-back and weak defenses; conflicting Williamson/LaVine availability reports; Murray/Mathurin out per indexed sources.",
+      "counterargument": "New Orleans better record but Sacramento home, availability unclear.",
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/pelicans-expect-receive-boost-encounter-vs-kings--flm-2026-11-30/",
+        "https://www.fsroundup.com/nba/game/new-orleans-pelicans-at-sacramento-kings-2026-11-30"
+      ]
+    }
+  ]
+}
