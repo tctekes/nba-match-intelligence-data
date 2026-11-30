@@ -1,0 +1,242 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-11-30",
+  "generated_at_utc": "2026-11-30T20:01:29.829657+00:00",
+  "first_analyst_path": "published/forecast_locks/2026-11-30-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "01281c3ddf6f0e363174b7a66ceaf5a5486ced42",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "current_snapshot_path": "published/accepted_candidates/2026-11-29-accepted-00d10364f272.json",
+  "current_snapshot_sha256": "00d10364f2723ab4fe0d81d2afc6e0b93e7f4e2fbe6002e05f8db05e1da5af69",
+  "rates_transfer_sha256": "46c020d92f8bc8c58fa790e8edf5681cc63a0850aacdb75e5e76cb0b7f109f70",
+  "data_through_nba_date": "2026-11-29",
+  "raw_completed_games": 296,
+  "accepted_games": 295,
+  "excluded_games": 1,
+  "verified_team_count": 30,
+  "accepted_gp_sum": 590,
+  "independent_box_team_rows_checked": 592,
+  "core_fields_verified_per_team": 8,
+  "fallback_completed_games": 0,
+  "daily_recovery_run_id": 46501104295,
+  "daily_recovery_status": "SUCCESS",
+  "production_pointer_advanced": false,
+  "model_execution": "Python predict_html executed in container after exact source and transfer hash verification; self_test passed 8 checks. First transfer assertion failed due transcription, corrected before any computation.",
+  "schedule_source_urls": [
+    "https://nbacalendar.com/schedule/2026-11-30/",
+    "https://www.nba-schedule.net/nba-games-today/2026-11-30"
+  ],
+  "injury_caveat": "Indexed official report and dated independent previews; full PDF fetch and screenshots failed, statuses not exhaustive; no verified DARKO or replacement minutes.",
+  "market_note": "User handles market prices; no paired main full-game decimal quote or direction recorded. Indexed previews exposed some incidental market numbers, not used as model inputs.",
+  "games": [
+    {
+      "away": "DEN",
+      "home": "DET",
+      "tipoff_utc": "2026-12-01T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "home_win_probability": 0.6771375881032947,
+      "predicted_winner": "DET",
+      "win_probability": 0.6771375881032947,
+      "expected_home_margin": 5.7552333802767235,
+      "expected_full_game_total": 226.99690222879175,
+      "analyst_lean": {
+        "team": "DEN",
+        "confidence": "LOW",
+        "rationale": "Detroit missing Cade and Duren per indexed injury coverage; Jokic can exploit weakened interior. Both on back-to-back.",
+        "counterargument": "Detroit stronger season defense and home; Denver also played yesterday.",
+        "source_urls": [
+          "https://www.reuters.com/sports/basketball/undermanned-pistons-face-tall-task-vs-nikola-jokic-nuggets--flm-2026-11-30/",
+          "https://statsniper.com/tr/injury-report/nba/nba-injury-report/"
+        ],
+        "reviewed_at_utc": "2026-11-30T20:00:03.985Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "WAS",
+      "home": "CHA",
+      "tipoff_utc": "2026-12-01T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "home_win_probability": 0.6915589092131839,
+      "predicted_winner": "CHA",
+      "win_probability": 0.6915589092131839,
+      "expected_home_margin": 6.274066178942931,
+      "expected_full_game_total": 223.91280408442978,
+      "analyst_lean": {
+        "team": null,
+        "confidence": "LOW",
+        "rationale": "Both weak season net ratings; Knueppel OUT, Davis day-to-day in indexed reports.",
+        "counterargument": "Davis availability not resolved; no confident side.",
+        "source_urls": [
+          "https://www.teamrankings.com/nba/matchup/wizards-hornets-2026-11-30/injuries"
+        ],
+        "reviewed_at_utc": "2026-11-30T20:00:03.985Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "OKC",
+      "home": "BKN",
+      "tipoff_utc": "2026-12-01T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "home_win_probability": 0.21756417485406018,
+      "predicted_winner": "OKC",
+      "win_probability": 0.7824358251459398,
+      "expected_home_margin": -9.945648733275824,
+      "expected_full_game_total": 224.80749488715642,
+      "analyst_lean": {
+        "team": "OKC",
+        "confidence": "LOW",
+        "rationale": "Brooklyn weaker season net rating; OKC has Shai-led creation.",
+        "counterargument": "OKC four straight losses and Holmgren/Jalen Williams injuries, Brooklyn won last game.",
+        "source_urls": [
+          "https://www.netsdaily.com/nets-game-previews/116844/brooklyn-nets-oklahoma-city-thunder-preview-shai-gilgeous-alexander-julius-randle"
+        ],
+        "reviewed_at_utc": "2026-11-30T20:00:03.985Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "LAL",
+      "home": "HOU",
+      "tipoff_utc": "2026-12-01T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "home_win_probability": 0.6591508704204356,
+      "predicted_winner": "HOU",
+      "win_probability": 0.6591508704204356,
+      "expected_home_margin": 5.124765389207591,
+      "expected_full_game_total": 230.40946009573807,
+      "analyst_lean": {
+        "team": "HOU",
+        "confidence": "MEDIUM",
+        "rationale": "Houston rested after Saturday blowout, strong season net rating, Lakers played Sunday.",
+        "counterargument": "Lakers won at Memphis and have high-end shot creation; Adams absent per secondary source.",
+        "source_urls": [
+          "https://www.reuters.com/sports/basketball/fresh-off-lopsided-win-rockets-take-aim-lakers-in-battle-surging-teams--flm-2026-11-30/",
+          "https://readthegame.com/today"
+        ],
+        "reviewed_at_utc": "2026-11-30T20:00:03.985Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "BOS",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-01T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "home_win_probability": 0.32934322508296743,
+      "predicted_winner": "BOS",
+      "win_probability": 0.6706567749170326,
+      "expected_home_margin": -5.526071176383765,
+      "expected_full_game_total": 217.90247719088697,
+      "analyst_lean": {
+        "team": "BOS",
+        "confidence": "LOW",
+        "rationale": "Boston season defensive edge; Dallas Lively OUT in indexed official injury report.",
+        "counterargument": "Boston lost Sunday at Spurs and travel back-to-back, Dallas rested and home.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_01_15PM.pdf#page=3"
+        ],
+        "reviewed_at_utc": "2026-11-30T20:00:03.985Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "SAS",
+      "home": "MIL",
+      "tipoff_utc": "2026-12-01T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "home_win_probability": 0.1260366813540376,
+      "predicted_winner": "SAS",
+      "win_probability": 0.8739633186459624,
+      "expected_home_margin": -15.04737350202361,
+      "expected_full_game_total": 226.06661429143864,
+      "analyst_lean": {
+        "team": "SAS",
+        "confidence": "MEDIUM",
+        "rationale": "17–4 versus 3–18; Wembanyama interior impact; Turner OUT according to pregame report.",
+        "counterargument": "Spurs back-to-back; Bucks just beat OKC and Ware productive.",
+        "source_urls": [
+          "https://www.reuters.com/sports/basketball/bucks-face-uphill-battle-against-victor-wembanyama-spurs--flm-2026-11-30/",
+          "https://www.poundingtherock.com/spurs-game-previews/111020/game-preview-san-antonio-spurs-vs-milwaukee-bucks"
+        ],
+        "reviewed_at_utc": "2026-11-30T20:00:03.985Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "NOP",
+      "home": "SAC",
+      "tipoff_utc": "2026-12-01T03:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "home_win_probability": 0.41598531923287546,
+      "predicted_winner": "NOP",
+      "win_probability": 0.5840146807671245,
+      "expected_home_margin": -2.6363574180140166,
+      "expected_full_game_total": 233.08517125478173,
+      "analyst_lean": {
+        "team": null,
+        "confidence": "LOW",
+        "rationale": "Both back-to-back and weak defenses; conflicting Williamson/LaVine availability reports; Murray/Mathurin out per indexed sources.",
+        "counterargument": "New Orleans better record but Sacramento home, availability unclear.",
+        "source_urls": [
+          "https://www.reuters.com/sports/basketball/pelicans-expect-receive-boost-encounter-vs-kings--flm-2026-11-30/",
+          "https://www.fsroundup.com/nba/game/new-orleans-pelicans-at-sacramento-kings-2026-11-30"
+        ],
+        "reviewed_at_utc": "2026-11-30T20:00:03.985Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    }
+  ]
+}
