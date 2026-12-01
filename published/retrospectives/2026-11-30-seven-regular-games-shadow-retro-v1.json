@@ -1,0 +1,486 @@
+{
+  "schema_version": "nba-shadow-postgame-retrospective-v1",
+  "status": "APPEND_ONLY_POSTGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-11-30",
+  "created_at_utc": "2026-12-01T08:40:00Z",
+  "timestamp_note": "User request timestamp; GitHub commit authoritative for persistence.",
+  "original_forecast": "published/forecast_locks/2026-11-30-seven-regular-games-frozen-model-c-shadow-v1.json",
+  "original_first_view": "published/forecast_locks/2026-11-30-pre-model-independent-analyst-first-view-v1.json",
+  "historical_lock": "published/forecast_locks/2026-11-30-historical-performance-refinement-v1.json",
+  "original_forecast_commit": "5c5b70cbdd5d1f2f209d7017cce380e34e75bbb2",
+  "original_first_view_commit": "01281c3ddf6f0e363174b7a66ceaf5a5486ced42",
+  "historical_commit": "2a2086b9e74445ec6bfffe61fd731717737fc36f",
+  "original_snapshot_sha256": "00d10364f2723ab4fe0d81d2afc6e0b93e7f4e2fbe6002e05f8db05e1da5af69",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "regular": 7,
+    "cup": 0
+  },
+  "source_urls": [
+    "https://as.com/baloncesto/mas_baloncesto/el-perdon-de-doncic-f202612-n/",
+    "https://www.reuters.com/sports/nba-roundup-shai-gilgeous-alexander-thunder-rally-20-down-vs-nets--flm-2026-12-01/",
+    "https://www.nba.com/game/bos-vs-dal-0022600316",
+    "https://www.nba.com/kings/game/0022600318-pelicans-vs-kings-sacramento-ca-11-30-2026/box-score",
+    "https://www.landofbasketball.com/box_scores/2026/1130DENDET.htm",
+    "https://www.landofbasketball.com/box_scores/2026/1130WASCHA.htm",
+    "https://www.landofbasketball.com/box_scores/2026/1130OKCBKN.htm",
+    "https://www.landofbasketball.com/box_scores/2026/1130LALHOU.htm",
+    "https://www.reddit.com/r/NBASpurs/comments/1y9s99j/postgame_thread_milwaukee_bucks_418_defeat_san/",
+    "https://www.reddit.com/r/kings/comments/1y9v2wd/postgame_thread_new_orleans_pelicans_715_defeat/",
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_00PM.pdf",
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_45PM.pdf",
+    "https://www.cbssports.com/fantasy/basketball/news/spurs-victor-wembanyama-ruled-out-monday/",
+    "https://www.expressnews.com/sports/spurs/article/spurs-rule-victor-wembanyama-dylan-harper-22557112.php"
+  ],
+  "source_verification": "Final scores cross-checked against indexed dated media scoreboard, Reuters roundup and NBA recaps; regulation supported by period box-score sources and regulation recaps. Some direct pages failed. Official 14:00 and 14:45 ET injury report text accessible; PDF screenshots failed. Grade recorded forecasts only; no independent reexecution or original provenance audit.",
+  "metrics": {
+    "model_c": {
+      "n": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571,
+      "home_win_brier": 0.20117299584008358,
+      "margin_mae": 8.703722781555657,
+      "total_mae": 15.177534438367449,
+      "signed_total_actual_minus_expected": -4.02584629046048
+    },
+    "analyst": {
+      "n": 5,
+      "model_correct": 4,
+      "analyst_selected": 5,
+      "analyst_correct": 3,
+      "coverage": 0.7142857142857143,
+      "by_confidence": {
+        "LOW": {
+          "n": 3,
+          "model_correct": 3,
+          "analyst_selected": 3,
+          "analyst_correct": 2
+        },
+        "MEDIUM": {
+          "n": 2,
+          "model_correct": 1,
+          "analyst_selected": 2,
+          "analyst_correct": 1
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 4,
+          "model_correct": 3,
+          "analyst_selected": 4,
+          "analyst_correct": 3
+        },
+        "OPPOSE": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 0
+        },
+        "ABSTAIN": {
+          "n": 2,
+          "model_correct": 2,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "historical": {
+      "top1": {
+        "n": 1,
+        "model_correct": 0,
+        "analyst_selected": 1,
+        "analyst_correct": 0
+      },
+      "top2": {
+        "n": 2,
+        "model_correct": 1,
+        "analyst_selected": 2,
+        "analyst_correct": 1
+      },
+      "top3": {
+        "n": 3,
+        "model_correct": 2,
+        "analyst_selected": 3,
+        "analyst_correct": 2
+      },
+      "all_ranked": {
+        "n": 3,
+        "model_correct": 2,
+        "analyst_selected": 3,
+        "analyst_correct": 2
+      }
+    },
+    "market": {
+      "n": 0,
+      "grade": "N/A"
+    }
+  },
+  "games": [
+    {
+      "fixture": "DEN@DET",
+      "away": "DEN",
+      "home": "DET",
+      "tipoff_utc": "2026-12-01T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 99,
+      "home_score": 112,
+      "overtime_periods": 0,
+      "actual_winner": "DET",
+      "actual_home_margin": 13,
+      "actual_full_game_total": 211,
+      "model_c": {
+        "predicted_winner": "DET",
+        "win_probability": 0.6771375881032947,
+        "home_win_probability": 0.6771375881032947,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 5.7552333802767235,
+        "expected_full_game_total": 226.99690222879175,
+        "winner_correct": true,
+        "home_win_brier": 0.10424013701575778,
+        "margin_absolute_error": 7.2447666197232765,
+        "total_absolute_error": 15.996902228791754,
+        "signed_total_actual_minus_expected": -15.996902228791754
+      },
+      "analyst": {
+        "locked_lean": "DEN",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": false,
+        "pretip_rationale": "Detroit missing Cade and Duren per indexed injury coverage; Jokic can exploit weakened interior. Both on back-to-back.",
+        "pretip_counterargument": "Detroit stronger season defense and home; Denver also played yesterday."
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": null,
+        "sample_assessment": "N/A",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "WAS@CHA",
+      "away": "WAS",
+      "home": "CHA",
+      "tipoff_utc": "2026-12-01T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 103,
+      "home_score": 115,
+      "overtime_periods": 0,
+      "actual_winner": "CHA",
+      "actual_home_margin": 12,
+      "actual_full_game_total": 218,
+      "model_c": {
+        "predicted_winner": "CHA",
+        "win_probability": 0.6915589092131839,
+        "home_win_probability": 0.6915589092131839,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 6.274066178942931,
+        "expected_full_game_total": 223.91280408442978,
+        "winner_correct": true,
+        "home_win_brier": 0.09513590648576095,
+        "margin_absolute_error": 5.725933821057069,
+        "total_absolute_error": 5.91280408442978,
+        "signed_total_actual_minus_expected": -5.91280408442978
+      },
+      "analyst": {
+        "locked_lean": null,
+        "confidence": "LOW",
+        "relationship": "ABSTAIN",
+        "correct": null,
+        "pretip_rationale": "Both weak season net ratings; Knueppel OUT, Davis day-to-day in indexed reports.",
+        "pretip_counterargument": "Davis availability not resolved; no confident side."
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": null,
+        "sample_assessment": "N/A",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "OKC@BKN",
+      "away": "OKC",
+      "home": "BKN",
+      "tipoff_utc": "2026-12-01T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 109,
+      "home_score": 101,
+      "overtime_periods": 0,
+      "actual_winner": "OKC",
+      "actual_home_margin": -8,
+      "actual_full_game_total": 210,
+      "model_c": {
+        "predicted_winner": "OKC",
+        "win_probability": 0.7824358251459398,
+        "home_win_probability": 0.21756417485406018,
+        "probability_bin_lower_pct": 75,
+        "expected_home_margin": -9.945648733275824,
+        "expected_full_game_total": 224.80749488715642,
+        "winner_correct": true,
+        "home_win_brier": 0.047334170179928074,
+        "margin_absolute_error": 1.9456487332758243,
+        "total_absolute_error": 14.807494887156423,
+        "signed_total_actual_minus_expected": -14.807494887156423
+      },
+      "analyst": {
+        "locked_lean": "OKC",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Brooklyn weaker season net rating; OKC has Shai-led creation.",
+        "pretip_counterargument": "OKC four straight losses and Holmgren/Jalen Williams injuries, Brooklyn won last game."
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": {
+          "correct": 1,
+          "n": 2,
+          "historical_accuracy": 0.5
+        },
+        "category": null,
+        "sample_assessment": "INSUFFICIENT",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "LAL@HOU",
+      "away": "LAL",
+      "home": "HOU",
+      "tipoff_utc": "2026-12-01T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 105,
+      "home_score": 110,
+      "overtime_periods": 0,
+      "actual_winner": "HOU",
+      "actual_home_margin": 5,
+      "actual_full_game_total": 215,
+      "model_c": {
+        "predicted_winner": "HOU",
+        "win_probability": 0.6591508704204356,
+        "home_win_probability": 0.6591508704204356,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 5.124765389207591,
+        "expected_full_game_total": 230.40946009573807,
+        "winner_correct": true,
+        "home_win_brier": 0.11617812913514666,
+        "margin_absolute_error": 0.12476538920759062,
+        "total_absolute_error": 15.40946009573807,
+        "signed_total_actual_minus_expected": -15.40946009573807
+      },
+      "analyst": {
+        "locked_lean": "HOU",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Houston rested after Saturday blowout, strong season net rating, Lakers played Sunday.",
+        "pretip_counterargument": "Lakers won at Memphis and have high-end shot creation; Adams absent per secondary source."
+      },
+      "historical": {
+        "rank": 2,
+        "exact_combination": {
+          "correct": 3,
+          "n": 4,
+          "historical_accuracy": 0.75
+        },
+        "category": null,
+        "sample_assessment": "PRELIMINARY",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "BOS@DAL",
+      "away": "BOS",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-01T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 125,
+      "home_score": 101,
+      "overtime_periods": 0,
+      "actual_winner": "BOS",
+      "actual_home_margin": -24,
+      "actual_full_game_total": 226,
+      "model_c": {
+        "predicted_winner": "BOS",
+        "win_probability": 0.6706567749170326,
+        "home_win_probability": 0.32934322508296743,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": -5.526071176383765,
+        "expected_full_game_total": 217.90247719088697,
+        "winner_correct": true,
+        "home_win_brier": 0.10846695990805015,
+        "margin_absolute_error": 18.473928823616234,
+        "total_absolute_error": 8.09752280911303,
+        "signed_total_actual_minus_expected": 8.09752280911303
+      },
+      "analyst": {
+        "locked_lean": "BOS",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Boston season defensive edge; Dallas Lively OUT in indexed official injury report.",
+        "pretip_counterargument": "Boston lost Sunday at Spurs and travel back-to-back, Dallas rested and home."
+      },
+      "historical": {
+        "rank": 3,
+        "exact_combination": {
+          "correct": 1,
+          "n": 4,
+          "historical_accuracy": 0.25
+        },
+        "category": "CAUTION_ZONE",
+        "sample_assessment": "PRELIMINARY",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "SAS@MIL",
+      "away": "SAS",
+      "home": "MIL",
+      "tipoff_utc": "2026-12-01T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 125,
+      "home_score": 132,
+      "overtime_periods": 0,
+      "actual_winner": "MIL",
+      "actual_home_margin": 7,
+      "actual_full_game_total": 257,
+      "model_c": {
+        "predicted_winner": "SAS",
+        "win_probability": 0.8739633186459624,
+        "home_win_probability": 0.1260366813540376,
+        "probability_bin_lower_pct": 85,
+        "expected_home_margin": -15.04737350202361,
+        "expected_full_game_total": 226.06661429143864,
+        "winner_correct": false,
+        "home_win_brier": 0.763811882338664,
+        "margin_absolute_error": 22.04737350202361,
+        "total_absolute_error": 30.93338570856136,
+        "signed_total_actual_minus_expected": 30.93338570856136
+      },
+      "analyst": {
+        "locked_lean": "SAS",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "17–4 versus 3–18; Wembanyama interior impact; Turner OUT according to pregame report.",
+        "pretip_counterargument": "Spurs back-to-back; Bucks just beat OKC and Ware productive."
+      },
+      "historical": {
+        "rank": 1,
+        "exact_combination": {
+          "correct": 3,
+          "n": 4,
+          "historical_accuracy": 0.75
+        },
+        "category": null,
+        "sample_assessment": "PRELIMINARY",
+        "correct": false
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "NOP@SAC",
+      "away": "NOP",
+      "home": "SAC",
+      "tipoff_utc": "2026-12-01T03:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 113,
+      "home_score": 105,
+      "overtime_periods": 0,
+      "actual_winner": "NOP",
+      "actual_home_margin": -8,
+      "actual_full_game_total": 218,
+      "model_c": {
+        "predicted_winner": "NOP",
+        "win_probability": 0.5840146807671245,
+        "home_win_probability": 0.41598531923287546,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": -2.6363574180140166,
+        "expected_full_game_total": 233.08517125478173,
+        "winner_correct": true,
+        "home_win_brier": 0.1730437858172773,
+        "margin_absolute_error": 5.363642581985983,
+        "total_absolute_error": 15.085171254781727,
+        "signed_total_actual_minus_expected": -15.085171254781727
+      },
+      "analyst": {
+        "locked_lean": null,
+        "confidence": "LOW",
+        "relationship": "ABSTAIN",
+        "correct": null,
+        "pretip_rationale": "Both back-to-back and weak defenses; conflicting Williamson/LaVine availability reports; Murray/Mathurin out per indexed sources.",
+        "pretip_counterargument": "New Orleans better record but Sacramento home, availability unclear."
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": null,
+        "sample_assessment": "N/A",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    }
+  ],
+  "review": [
+    "SAS: largest margin and total error. 14:00 ET report Spurs NOT YET SUBMITTED, analyst locked 14:00 ET, model 14:01 ET, history 14:02 ET. CBS report at 14:27 ET and official 14:45 ET report Wembanyama OUT (back management), Harper OUT; pretip, after lock. No later forecast lock identified in supplied three records. Original loss stays. Milwaukee led 43–29 after Q1. Recommend checking latest report for unsubmitted teams/late star news before relying on analyst confidence; not an automatic numeric adjustment.",
+    "DEN: Detroit won 112–99; Collins 33, Joe 18. Denver only Jokic and Cameron Johnson regular starters per Reuters; 14:00 ET report Braun, DeRozan, Gordon, Murray QUESTIONABLE, not sufficiently reflected in analyst first view. Model correct, opposition wrong.",
+    "BOS: won 125–101, Tatum 22/7/10. Actual 24-point margin exceeded predicted 5.53; Caution Zone does not predict loss.",
+    "HOU: won 110–105, Sengun 27 and Thompson 22; expected home margin 5.12 close to actual 5. Official 14:00 ET Adams AVAILABLE, contrary to secondary-source absence in original rationale. OKC rallied from 20 down, SGA 31; win not evidence of low risk."
+  ],
+  "guardrails": {
+    "model_unchanged": true,
+    "old_locks_unchanged": true,
+    "production_pointer_untouched": true,
+    "market_backfill": false,
+    "cup_regular_separate": true,
+    "historical_rates_not_probabilities": true
+  }
+}
