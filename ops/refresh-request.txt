@@ -45,3 +45,5 @@ Recovery request: NBA-local 2026-11-28 at 2026-11-28T21:39:19Z; index stale thro
 Recovery request: NBA-local 2026-11-29 after 20:23/20:53 TSİ windows (21:10 TSİ), index stale through Nov27; target fully closed Nov28 (5 finals). One controlled retry via this file only; all existing source validation, full-game exclusions, 30 teams, raw SHA and GP parity mandatory. No frozen model/params or production pointer changes, no second retry.
 
 Recovery request: NBA-local 2026-11-30, 22:58 TSİ, both scheduled windows elapsed, index stale through Nov28. Target fully closed Nov29 (10 finals). One controlled retry, all existing independent source checks, whole-game exclusions, raw SHA, 30 teams and GP parity. SHADOW only; no production pointer or model changes.
+
+Recovery request: NBA-local 2026-12-01, 22:56 TSİ. Index through Nov29, target fully closed Nov30. Both scheduled windows elapsed, two earlier failed runs, no active run. One controlled retry via this file only. Preserve all eight-field checks, whole-game exclusions, completeness, 30 teams, SHA and GP parity. No frozen model, prior locks or production pointer changes; no second retry.
