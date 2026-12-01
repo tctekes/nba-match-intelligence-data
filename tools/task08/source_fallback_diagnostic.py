@@ -31,4 +31,19 @@ def main():
     filters=[r for r in rows if any("0022600245" in str(v) or "401909994" in str(v) or (("2026-11-16" in str(v) or "2026-11-17" in str(v)) and ("BOS" in str(r) or "ORL" in str(r))) for v in r.values())]
     print(json.dumps({"source":key,"matching_orl_bos_or_nov16":filters[:3]},default=str)[:7500])
   except Exception as e:print(json.dumps({"source":key,"fetch_error":str(e)}))
-if __name__=="__main__":main()
+
+def probe_official_pdf():
+ import subprocess
+ for pair in ("OKCBKN","WASCHA","DENDET","LALHOU","BOSDAL","SASMIL","NOPSAC"):
+  url="https://statsdmz.nba.com/pdfs/20261130/20261130_"+pair+".pdf"
+  try:
+   body=fetch(url)
+   if not body.startswith(b"%PDF"):raise ValueError("Not PDF")
+   out=subprocess.run(["pdftotext","-f","1","-l","1","-layout","-","-"],input=body,stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True).stdout.decode()
+   print("OFFICIAL_PDF "+pair+" "+str(len(body))+" "+hashlib.sha256(body).hexdigest())
+   print(out[:16000] if pair=="OKCBKN" else "\n".join(x for x in out.splitlines() if any(y in x.lower() for y in ("total","turnover","visitor","home:","november"))))
+  except Exception as e:print("OFFICIAL_PDF_FAIL",pair,type(e).__name__,str(e))
+
+if __name__=="__main__":
+ main()
+ probe_official_pdf()
