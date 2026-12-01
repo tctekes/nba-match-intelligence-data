@@ -26,6 +26,8 @@ def main():
     columns=list(rows[0])
     dates=[k for k in columns if "date" in k.lower()]
     print(json.dumps({"source":key,"date_columns":dates,"last_five": [{k:r.get(k) for k in dates[:3]} for r in rows[-5:]]}))
+    latest=[r for r in rows if any(str(r.get(k,"")).startswith("2026-11-30") or str(r.get(k,"")).startswith("2026-12-01") for k in dates)]
+    print(json.dumps({"source":key,"recent_rows":len(latest),"recent_game_fields":[{k:r.get(k) for k in ["game_id","game_date","game_date_time_utc","game_date_est","team","opponent","team_abbreviation","team_tricode","side","team_home_away","points","team_score","opponent_points","season_type","season_type_id"] if k in r} for r in latest[:40]],"last_rows_game_fields":[{k:r.get(k) for k in ["game_id","game_date","game_date_time_utc","game_date_est","team","opponent","team_abbreviation","team_tricode","side","team_home_away","points","team_score","opponent_points","season_type","season_type_id"] if k in r} for r in rows[-20:]]}))
     filters=[r for r in rows if any("0022600245" in str(v) or "401909994" in str(v) or (("2026-11-16" in str(v) or "2026-11-17" in str(v)) and ("BOS" in str(r) or "ORL" in str(r))) for v in r.values())]
     print(json.dumps({"source":key,"matching_orl_bos_or_nov16":filters[:3]},default=str)[:7500])
   except Exception as e:print(json.dumps({"source":key,"fetch_error":str(e)}))
