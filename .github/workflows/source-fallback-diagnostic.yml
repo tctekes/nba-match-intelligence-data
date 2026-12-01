@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install PDF text extractor
+        run: python -m pip install pypdf==5.9.0
       - name: Probe source freshness and independent NBA Stats fields (read-only)
         run: |
           python -B tools/task08/source_fallback_diagnostic.py
