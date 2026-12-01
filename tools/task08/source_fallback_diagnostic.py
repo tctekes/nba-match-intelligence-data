@@ -33,13 +33,13 @@ def main():
   except Exception as e:print(json.dumps({"source":key,"fetch_error":str(e)}))
 
 def probe_official_pdf():
- import subprocess
+ from pypdf import PdfReader
  for pair in ("OKCBKN","WASCHA","DENDET","LALHOU","BOSDAL","SASMIL","NOPSAC"):
   url="https://statsdmz.nba.com/pdfs/20261130/20261130_"+pair+".pdf"
   try:
    body=fetch(url)
    if not body.startswith(b"%PDF"):raise ValueError("Not PDF")
-   out=subprocess.run(["pdftotext","-f","1","-l","1","-layout","-","-"],input=body,stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True).stdout.decode()
+   out=PdfReader(io.BytesIO(body)).pages[0].extract_text(extraction_mode="layout")
    print("OFFICIAL_PDF "+pair+" "+str(len(body))+" "+hashlib.sha256(body).hexdigest())
    print(out[:16000] if pair=="OKCBKN" else "\n".join(x for x in out.splitlines() if any(y in x.lower() for y in ("total","turnover","visitor","home:","november"))))
   except Exception as e:print("OFFICIAL_PDF_FAIL",pair,type(e).__name__,str(e))
