@@ -1,0 +1,727 @@
+{
+  "accepted_games": 308,
+  "acquisition_counts": {
+    "ESPN_CSV": 303,
+    "ESPN_LIVE": 8
+  },
+  "baseline_snapshot_parity": {
+    "accepted": 295,
+    "max_rate_abs_delta": 0.0,
+    "pass": true,
+    "reference_accepted": 295,
+    "team_gp_equal": true,
+    "through": "2026-11-29"
+  },
+  "core_fields_verified_per_team": 8,
+  "data_through_nba_date": "2026-12-01",
+  "excluded_game_receipts": [
+    {
+      "acquisition": "ESPN_CSV",
+      "csv_turnovers": {
+        "CHA": {
+          "player": 11,
+          "team": 2,
+          "total": 13
+        },
+        "WAS": {
+          "player": 14,
+          "team": 1,
+          "total": 15
+        }
+      },
+      "date": "2026-10-30",
+      "id": "401909277",
+      "independent": "BSL",
+      "live": {
+        "sha256": "f2e430829de74b755912f4b4fdbeceae0a0d695532c790e25933ef699b9c2b35",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909277"
+      },
+      "live_error": null,
+      "live_turnovers": {
+        "CHA": {
+          "player": 11,
+          "team": 2,
+          "total": 13
+        },
+        "WAS": {
+          "player": 14,
+          "team": 1,
+          "total": 15
+        }
+      },
+      "mismatches": {
+        "espn_vs_bsl": {
+          "CHA": {
+            "turnovers": [
+              13,
+              12
+            ]
+          }
+        }
+      },
+      "nba_stats_diagnostic_diff": {},
+      "outage_scenarios": {},
+      "pdf": null,
+      "pdf_turnovers": null,
+      "teams": [
+        "CHA",
+        "WAS"
+      ]
+    },
+    {
+      "acquisition": "ESPN_CSV",
+      "csv_turnovers": {
+        "BOS": {
+          "player": 16,
+          "team": 2,
+          "total": 18
+        },
+        "DAL": {
+          "player": 23,
+          "team": 1,
+          "total": 24
+        }
+      },
+      "date": "2026-11-30",
+      "id": "401910065",
+      "independent": "NBA_PDF",
+      "live": {
+        "sha256": "ca1ad714a63d186fda703063effe514d1098a0eee9504d64bdd5896b5d64a9de",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910065"
+      },
+      "live_error": null,
+      "live_turnovers": {
+        "BOS": {
+          "player": 16,
+          "team": 2,
+          "total": 18
+        },
+        "DAL": {
+          "player": 23,
+          "team": 1,
+          "total": 24
+        }
+      },
+      "mismatches": {
+        "espn_csv_vs_live": {
+          "BOS": {
+            "field_goal_attempts": [
+              85,
+              84
+            ],
+            "offensive_rebounds": [
+              13,
+              11
+            ]
+          }
+        },
+        "espn_vs_bsl": {
+          "BOS": {
+            "field_goal_attempts": [
+              85,
+              84
+            ],
+            "offensive_rebounds": [
+              13,
+              11
+            ]
+          }
+        },
+        "espn_vs_pdf": {
+          "BOS": {
+            "field_goal_attempts": [
+              85,
+              84
+            ],
+            "offensive_rebounds": [
+              13,
+              11
+            ]
+          }
+        }
+      },
+      "nba_stats_diagnostic_diff": {
+        "BOS": {
+          "field_goal_attempts": [
+            85,
+            84
+          ],
+          "offensive_rebounds": [
+            13,
+            11
+          ]
+        }
+      },
+      "outage_scenarios": {
+        "all_three_csv_unavailable": {
+          "mismatches": {},
+          "status": "PASS"
+        },
+        "live_unavailable": {
+          "mismatches": {
+            "BOS": {
+              "field_goal_attempts": [
+                85,
+                84
+              ],
+              "offensive_rebounds": [
+                13,
+                11
+              ]
+            }
+          },
+          "status": "QUARANTINE"
+        },
+        "no_bsl_or_nba_stats": {
+          "mismatches": {
+            "BOS": {
+              "field_goal_attempts": [
+                85,
+                84
+              ],
+              "offensive_rebounds": [
+                13,
+                11
+              ]
+            }
+          },
+          "status": "QUARANTINE"
+        }
+      },
+      "pdf": {
+        "sha256": "36d0f856447810f0680ae1994f4047c8284c8bb7bd3a5bf47fd8a74a1af07fe5",
+        "url": "https://statsdmz.nba.com/pdfs/20261130/20261130_BOSDAL.pdf"
+      },
+      "pdf_turnovers": {
+        "BOS": {
+          "player": 16,
+          "team": 2,
+          "total": 18
+        },
+        "DAL": {
+          "player": 23,
+          "team": 1,
+          "total": 24
+        }
+      },
+      "teams": [
+        "BOS",
+        "DAL"
+      ]
+    },
+    {
+      "acquisition": "ESPN_CSV",
+      "csv_turnovers": {
+        "MIL": {
+          "player": 12,
+          "team": 1,
+          "total": 13
+        },
+        "SAS": {
+          "player": 11,
+          "team": 0,
+          "total": 11
+        }
+      },
+      "date": "2026-11-30",
+      "id": "401910066",
+      "independent": "NBA_PDF",
+      "live": {
+        "sha256": "dc26bc7d2a835f78dc0784bf4486101f1e4b1ac7c3325e71221673e3e9ca5b6f",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910066"
+      },
+      "live_error": null,
+      "live_turnovers": {
+        "MIL": {
+          "player": 12,
+          "team": 1,
+          "total": 13
+        },
+        "SAS": {
+          "player": 11,
+          "team": 0,
+          "total": 11
+        }
+      },
+      "mismatches": {
+        "espn_csv_vs_pdf_turnover_components": [
+          {
+            "MIL": {
+              "player": 12,
+              "team": 1,
+              "total": 13
+            },
+            "SAS": {
+              "player": 11,
+              "team": 0,
+              "total": 11
+            }
+          },
+          {
+            "MIL": {
+              "player": 12,
+              "team": 1,
+              "total": 13
+            },
+            "SAS": {
+              "player": 10,
+              "team": 0,
+              "total": 10
+            }
+          }
+        ],
+        "espn_live_vs_pdf_turnover_components": [
+          {
+            "MIL": {
+              "player": 12,
+              "team": 1,
+              "total": 13
+            },
+            "SAS": {
+              "player": 11,
+              "team": 0,
+              "total": 11
+            }
+          },
+          {
+            "MIL": {
+              "player": 12,
+              "team": 1,
+              "total": 13
+            },
+            "SAS": {
+              "player": 10,
+              "team": 0,
+              "total": 10
+            }
+          }
+        ],
+        "espn_vs_bsl": {
+          "SAS": {
+            "offensive_rebounds": [
+              11,
+              10
+            ],
+            "turnovers": [
+              11,
+              10
+            ]
+          }
+        },
+        "espn_vs_pdf": {
+          "SAS": {
+            "offensive_rebounds": [
+              11,
+              10
+            ],
+            "turnovers": [
+              11,
+              10
+            ]
+          }
+        }
+      },
+      "nba_stats_diagnostic_diff": {
+        "SAS": {
+          "offensive_rebounds": [
+            11,
+            10
+          ]
+        }
+      },
+      "outage_scenarios": {
+        "all_three_csv_unavailable": {
+          "mismatches": {
+            "SAS": {
+              "offensive_rebounds": [
+                11,
+                10
+              ],
+              "turnovers": [
+                11,
+                10
+              ]
+            },
+            "turnover_components": [
+              {
+                "MIL": {
+                  "player": 12,
+                  "team": 1,
+                  "total": 13
+                },
+                "SAS": {
+                  "player": 11,
+                  "team": 0,
+                  "total": 11
+                }
+              },
+              {
+                "MIL": {
+                  "player": 12,
+                  "team": 1,
+                  "total": 13
+                },
+                "SAS": {
+                  "player": 10,
+                  "team": 0,
+                  "total": 10
+                }
+              }
+            ]
+          },
+          "status": "QUARANTINE"
+        },
+        "live_unavailable": {
+          "mismatches": {
+            "SAS": {
+              "offensive_rebounds": [
+                11,
+                10
+              ],
+              "turnovers": [
+                11,
+                10
+              ]
+            },
+            "turnover_components": [
+              {
+                "MIL": {
+                  "player": 12,
+                  "team": 1,
+                  "total": 13
+                },
+                "SAS": {
+                  "player": 11,
+                  "team": 0,
+                  "total": 11
+                }
+              },
+              {
+                "MIL": {
+                  "player": 12,
+                  "team": 1,
+                  "total": 13
+                },
+                "SAS": {
+                  "player": 10,
+                  "team": 0,
+                  "total": 10
+                }
+              }
+            ]
+          },
+          "status": "QUARANTINE"
+        },
+        "no_bsl_or_nba_stats": {
+          "mismatches": {
+            "SAS": {
+              "offensive_rebounds": [
+                11,
+                10
+              ],
+              "turnovers": [
+                11,
+                10
+              ]
+            },
+            "turnover_components": [
+              {
+                "MIL": {
+                  "player": 12,
+                  "team": 1,
+                  "total": 13
+                },
+                "SAS": {
+                  "player": 11,
+                  "team": 0,
+                  "total": 11
+                }
+              },
+              {
+                "MIL": {
+                  "player": 12,
+                  "team": 1,
+                  "total": 13
+                },
+                "SAS": {
+                  "player": 10,
+                  "team": 0,
+                  "total": 10
+                }
+              }
+            ]
+          },
+          "status": "QUARANTINE"
+        }
+      },
+      "pdf": {
+        "sha256": "32b1312c645c6975dac9d7b6a9a51923d6ba37b2ecb22778dbee07f69bff181a",
+        "url": "https://statsdmz.nba.com/pdfs/20261130/20261130_SASMIL.pdf"
+      },
+      "pdf_turnovers": {
+        "MIL": {
+          "player": 12,
+          "team": 1,
+          "total": 13
+        },
+        "SAS": {
+          "player": 10,
+          "team": 0,
+          "total": 10
+        }
+      },
+      "teams": [
+        "MIL",
+        "SAS"
+      ]
+    }
+  ],
+  "excluded_games": 3,
+  "full_report_sha256": "730a6eb35f3cfab2934f39a9af16f871b99c239ce961c2afee62e93e3660154e",
+  "generated_at_utc": "2026-12-02T07:22:17.652303+00:00",
+  "independent_box_team_rows_checked": 622,
+  "independent_counts": {
+    "BSL": 296,
+    "NBA_PDF": 15
+  },
+  "production_pointer_advanced": false,
+  "raw_completed_games": 311,
+  "schema_version": "nba-espn-first-continuity-shadow-v1",
+  "source_counts": {
+    "bsl": 303,
+    "espn_csv": 303,
+    "nba_stats": 303
+  },
+  "source_hashes": {
+    "bsl": "6b9b356eee6e5f320032390760d223b35dfd70ea286aaa1e4bc39ee71a2aaf6d",
+    "espn_csv": "ab273fa1bc65b0115b5a354c617f45dac72ee815d66531207e9c709ade06832d",
+    "nba_stats": "b9b1a3d80028945e3b47691753c2725d346f69917acd7cbac7c1ce5b0c2e8507"
+  },
+  "source_verification_scope": "ESPN CSV or ESPN live against BSL or official NBA PDF; NBA Stats diagnostic only; ESPN channels not independent",
+  "status": "SHADOW_PASS_NOT_PRODUCTION",
+  "target_days": {
+    "2026-11-30": {
+      "accepted": 5,
+      "csv": 7,
+      "games": 7,
+      "live": 0,
+      "outage_scenarios": {
+        "all_three_csv_unavailable": {
+          "PASS": 6,
+          "QUARANTINE": 1
+        },
+        "live_unavailable": {
+          "PASS": 5,
+          "QUARANTINE": 2
+        },
+        "no_bsl_or_nba_stats": {
+          "PASS": 5,
+          "QUARANTINE": 2
+        }
+      },
+      "pdf_verified": 5
+    },
+    "2026-12-01": {
+      "accepted": 8,
+      "csv": 0,
+      "games": 8,
+      "live": 8,
+      "outage_scenarios": {
+        "all_three_csv_unavailable": {
+          "PASS": 8
+        },
+        "live_unavailable": {
+          "UNAVAILABLE": 8
+        },
+        "no_bsl_or_nba_stats": {
+          "PASS": 8
+        }
+      },
+      "pdf_verified": 8
+    }
+  },
+  "teams": {
+    "ATL": {
+      "drtg": 106.32482644485681,
+      "n": 20,
+      "ortg": 110.02276199558062,
+      "pace": 104.68800000000003
+    },
+    "BKN": {
+      "drtg": 117.22805705105273,
+      "n": 20,
+      "ortg": 108.93952062387936,
+      "pace": 101.06499999999998
+    },
+    "BOS": {
+      "drtg": 104.21937564008131,
+      "n": 20,
+      "ortg": 111.61563446276234,
+      "pace": 99.03299999999999
+    },
+    "CHA": {
+      "drtg": 113.92638371789424,
+      "n": 18,
+      "ortg": 106.11735391476357,
+      "pace": 97.91666666666667
+    },
+    "CHI": {
+      "drtg": 115.3862149046467,
+      "n": 20,
+      "ortg": 110.67241911740598,
+      "pace": 105.28299999999999
+    },
+    "CLE": {
+      "drtg": 115.03607692305641,
+      "n": 21,
+      "ortg": 114.14486442914585,
+      "pace": 102.52857142857142
+    },
+    "DAL": {
+      "drtg": 109.90357487761203,
+      "n": 19,
+      "ortg": 111.06426635030385,
+      "pace": 101.63894736842104
+    },
+    "DEN": {
+      "drtg": 113.34606017656681,
+      "n": 19,
+      "ortg": 112.90285791829214,
+      "pace": 101.41684210526316
+    },
+    "DET": {
+      "drtg": 105.87934369525064,
+      "n": 20,
+      "ortg": 111.61947341800492,
+      "pace": 100.405
+    },
+    "GSW": {
+      "drtg": 110.56691769159404,
+      "n": 21,
+      "ortg": 109.7509114108859,
+      "pace": 101.10095238095238
+    },
+    "HOU": {
+      "drtg": 109.7367645559889,
+      "n": 22,
+      "ortg": 119.05779779720434,
+      "pace": 99.3490909090909
+    },
+    "IND": {
+      "drtg": 111.7639481370312,
+      "n": 21,
+      "ortg": 108.58391494952514,
+      "pace": 102.60380952380952
+    },
+    "LAC": {
+      "drtg": 113.71208069138113,
+      "n": 20,
+      "ortg": 107.75571908963317,
+      "pace": 101.11300000000001
+    },
+    "LAL": {
+      "drtg": 109.2760387148576,
+      "n": 21,
+      "ortg": 114.85856504389838,
+      "pace": 101.56285714285713
+    },
+    "MEM": {
+      "drtg": 108.79360919392715,
+      "n": 22,
+      "ortg": 116.28769847589666,
+      "pace": 101.06090909090909
+    },
+    "MIA": {
+      "drtg": 112.53305256131902,
+      "n": 20,
+      "ortg": 113.899925151119,
+      "pace": 104.23799999999999
+    },
+    "MIL": {
+      "drtg": 117.0600449828426,
+      "n": 21,
+      "ortg": 106.71397659146412,
+      "pace": 102.04095238095239
+    },
+    "MIN": {
+      "drtg": 102.70065157455869,
+      "n": 22,
+      "ortg": 112.42836671395888,
+      "pace": 102.94545454545455
+    },
+    "NOP": {
+      "drtg": 115.43011468584714,
+      "n": 22,
+      "ortg": 108.80599368777642,
+      "pace": 104.46
+    },
+    "NYK": {
+      "drtg": 106.97021975969862,
+      "n": 21,
+      "ortg": 111.17709483779043,
+      "pace": 98.82285714285713
+    },
+    "OKC": {
+      "drtg": 109.13197556424919,
+      "n": 21,
+      "ortg": 111.27804628628289,
+      "pace": 101.2409523809524
+    },
+    "ORL": {
+      "drtg": 111.51158751377048,
+      "n": 19,
+      "ortg": 108.91175530612739,
+      "pace": 99.23263157894738
+    },
+    "PHI": {
+      "drtg": 111.29604478006401,
+      "n": 22,
+      "ortg": 112.5585940024086,
+      "pace": 100.73545454545454
+    },
+    "PHX": {
+      "drtg": 113.1402137893544,
+      "n": 20,
+      "ortg": 110.92094474300264,
+      "pace": 100.99500000000002
+    },
+    "POR": {
+      "drtg": 107.22340132238027,
+      "n": 21,
+      "ortg": 113.44340262737698,
+      "pace": 102.26380952380954
+    },
+    "SAC": {
+      "drtg": 117.24752420331303,
+      "n": 20,
+      "ortg": 104.67176465610453,
+      "pace": 101.79400000000001
+    },
+    "SAS": {
+      "drtg": 104.2167219854618,
+      "n": 21,
+      "ortg": 115.42818136756001,
+      "pace": 101.28476190476191
+    },
+    "TOR": {
+      "drtg": 111.65323913860838,
+      "n": 20,
+      "ortg": 112.74535731618637,
+      "pace": 99.966
+    },
+    "UTA": {
+      "drtg": 112.48754163313885,
+      "n": 22,
+      "ortg": 106.07825779387721,
+      "pace": 102.20454545454545
+    },
+    "WAS": {
+      "drtg": 116.434725261274,
+      "n": 20,
+      "ortg": 108.62201213558862,
+      "pace": 101.266
+    }
+  },
+  "workflow_run_attempt": "1",
+  "workflow_run_id": "46831962828"
+}

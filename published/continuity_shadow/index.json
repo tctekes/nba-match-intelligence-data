@@ -1,0 +1,13 @@
+{
+  "accepted_games": 308,
+  "data_through_nba_date": "2026-12-01",
+  "excluded_games": 3,
+  "full_report_sha256": "730a6eb35f3cfab2934f39a9af16f871b99c239ce961c2afee62e93e3660154e",
+  "json_path": "published/continuity_shadow/2026-12-01-46831962828-1-a4375a9ba78a.json",
+  "json_sha256": "a4375a9ba78a59c0f739d9b733a4c9edc9efa1d2990659739d42de057eb1634b",
+  "production_pointer_advanced": false,
+  "raw_completed_games": 311,
+  "status": "SHADOW_PASS_NOT_PRODUCTION",
+  "workflow_run_attempt": "1",
+  "workflow_run_id": "46831962828"
+}
