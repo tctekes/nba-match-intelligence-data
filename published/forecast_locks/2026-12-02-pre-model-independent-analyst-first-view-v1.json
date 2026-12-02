@@ -1,0 +1,252 @@
+{
+  "schema_version": "nba-analyst-independent-first-view-v1",
+  "status": "PRE_MODEL_SHADOW",
+  "nba_local_date": "2026-12-02",
+  "created_at_utc": "2026-12-02T21:02:54Z",
+  "model_outputs_not_consulted": true,
+  "market_numbers_incidentally_visible_in_schedule_search_snippets_not_used_for_lean": true,
+  "stats_as_of": "2026-12-01",
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+  "injury_caveat": "2:30 ET indexed text plus 8 AM report for OKC/BKN; screenshot access failed; no final lineups or independently verified DPM/Four Factors/rotation minutes. MIN LAC PHX report not submitted in 2:30 ET report.",
+  "schedule_source_urls": [
+    "https://www.nba.com/schedule?cal=December",
+    "https://www.realtimesportsapi.com/schedules/nba/2026-12-02",
+    "https://www.cbssports.com/nba/schedule/20261202/"
+  ],
+  "games": [
+    {
+      "away": "DEN",
+      "home": "PHI",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "DEN",
+      "confidence": "MEDIUM",
+      "reason": "PHI Embiid and Brown OUT, James doubtful, second of back-to-back; Denver creation/interior advantage.",
+      "counterargument": "PHI season defense 111.30 vs DEN 113.35, home; Maxey remains a creator.",
+      "injuries": [
+        "PHI Embiid OUT",
+        "PHI Brown OUT",
+        "PHI James DOUBTFUL",
+        "DEN Braun QUESTIONABLE"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    },
+    {
+      "away": "MEM",
+      "home": "DET",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "MEM",
+      "confidence": "LOW",
+      "reason": "DET Cade and Duren OUT; MEM offense 116.29 vs DET 111.73; creation advantage.",
+      "counterargument": "DET defense 105.29 and home, MEM back-to-back, Grant/Boozer OUT.",
+      "injuries": [
+        "DET Cunningham OUT",
+        "DET Duren OUT",
+        "MEM Grant OUT",
+        "MEM Boozer OUT"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    },
+    {
+      "away": "CHA",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-03T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "BOS",
+      "confidence": "MEDIUM",
+      "reason": "BOS defense 103.95 vs CHA 113.93, CHA offense 106.12; Knueppel and Schroder OUT.",
+      "counterargument": "CHA slow 97.92 possessions limits separation; Boston 99.19 pace.",
+      "injuries": [
+        "CHA Knueppel OUT",
+        "CHA Schroder OUT"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    },
+    {
+      "away": "BKN",
+      "home": "OKC",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "OKC",
+      "confidence": "LOW",
+      "reason": "BKN defense 117.23 vs OKC 109.13; home favors OKC.",
+      "counterargument": "OKC Holmgren, Jalen Williams, Wallace OUT; offense 111.28 not dominant.",
+      "injuries": [
+        "OKC Holmgren OUT",
+        "OKC Jalen Williams OUT",
+        "OKC Wallace OUT",
+        "BKN Traore OUT"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    },
+    {
+      "away": "IND",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "ATL",
+      "confidence": "LOW",
+      "reason": "ATL defense 106.32 vs IND 111.76; home; IND offense 108.58.",
+      "counterargument": "ATL McCollum OUT; Indiana full latest report not inspected; no closing lineup evidence.",
+      "injuries": [
+        "ATL McCollum OUT",
+        "ATL Landale QUESTIONABLE"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    },
+    {
+      "away": "LAL",
+      "home": "NOP",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "LAL",
+      "confidence": "MEDIUM",
+      "reason": "LAL offense 114.86 vs NOP defense 115.43; NOP Jones, Murray, Mathurin OUT; weakened perimeter defense and creation.",
+      "counterargument": "NOP high pace 104.46 and Murphy probable; road variance.",
+      "injuries": [
+        "NOP Jones OUT",
+        "NOP Murray OUT",
+        "NOP Mathurin OUT",
+        "NOP Murphy PROBABLE"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    },
+    {
+      "away": "NYK",
+      "home": "MIL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "NYK",
+      "confidence": "MEDIUM",
+      "reason": "MIL defense 117.06 and offense 106.71 vs NYK defense 106.97; Turner OUT.",
+      "counterargument": "NYK Hart questionable, Drummond OUT, back-to-back away.",
+      "injuries": [
+        "MIL Turner OUT",
+        "NYK Hart QUESTIONABLE",
+        "NYK Drummond OUT"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    },
+    {
+      "away": "ORL",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "DAL",
+      "confidence": "LOW",
+      "reason": "ORL offense 108.45, Banchero OUT; DAL home and defense 110.51.",
+      "counterargument": "DAL Lively OUT; modest offense 110.44, Orlando defensive 111.62 not huge mismatch.",
+      "injuries": [
+        "ORL Banchero OUT",
+        "ORL Isaac OUT",
+        "DAL Lively OUT"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    },
+    {
+      "away": "TOR",
+      "home": "SAS",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "SAS",
+      "confidence": "MEDIUM",
+      "reason": "SAS net +11.21; TOR +1.09 and back-to-back, Barrett Leonard Quickley OUT, Barnes Q; Wembanyama expected back Reuters.",
+      "counterargument": "SAS Castle OUT, Champagnie Q; Toronto offense 112.75.",
+      "injuries": [
+        "TOR Barrett OUT",
+        "TOR Leonard OUT",
+        "TOR Quickley OUT",
+        "TOR Barnes QUESTIONABLE",
+        "SAS Castle OUT"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf",
+        "https://www.reuters.com/sports/basketball/busy-spurs-expect-victor-wembanyama-return-game-vs-raptors--flm-2026-12-02/"
+      ]
+    },
+    {
+      "away": "SAC",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-03T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "PHX",
+      "confidence": "LOW",
+      "reason": "SAC offense 104.67, defense 117.25; LaVine OUT, PHX home.",
+      "counterargument": "PHX back-to-back and team report not submitted; net -2.22 not dominant.",
+      "injuries": [
+        "SAC LaVine OUT",
+        "PHX REPORT NOT YET SUBMITTED"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    },
+    {
+      "away": "MIN",
+      "home": "LAC",
+      "tipoff_utc": "2026-12-03T03:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "lean": "MIN",
+      "confidence": "LOW",
+      "reason": "MIN defense 102.70 vs LAC 113.71, offense 112.43 vs 107.76; substantial season gap.",
+      "counterargument": "Both played last night; latest report not submitted for both; cannot assume star availability.",
+      "injuries": [
+        "MIN REPORT NOT YET SUBMITTED",
+        "LAC REPORT NOT YET SUBMITTED"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+      ]
+    }
+  ]
+}
