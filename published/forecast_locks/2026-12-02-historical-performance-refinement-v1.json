@@ -1,0 +1,353 @@
+{
+  "schema_version": "nba-historical-performance-refinement-v1",
+  "status": "PRETIP_DESCRIPTIVE_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-02",
+  "created_at_utc": "2026-12-02T21:06:07Z",
+  "source_path": "published/historical_performance/2026-11-30-competition-split-v1.json",
+  "source_blob_sha": "58701b18a5a86cb571ecac02078553d355113ecf",
+  "source_cutoff": "2026-11-30",
+  "source_cohort": "REGULAR_NON_CUP",
+  "source_cohort_totals": [
+    [
+      51,
+      78
+    ],
+    [
+      34,
+      50
+    ],
+    [
+      13,
+      21
+    ],
+    [
+      21,
+      29
+    ]
+  ],
+  "baseline_lock": "published/forecast_locks/2026-12-02-eleven-regular-games-frozen-model-c-shadow-v1.json",
+  "baseline_commit": "64bab9e3b32815f54f3106d693c10f14523f4d02",
+  "ranking_rule": "Descriptive exact cell rate descending, n descending, model p descending. n<3 very small sample. Historical records not independently reaudited today; not calibrated probabilities.",
+  "ranking": [
+    "LAL@NOP",
+    "NYK@MIL",
+    "TOR@SAS",
+    "BKN@OKC",
+    "IND@ATL",
+    "CHA@BOS",
+    "SAC@PHX",
+    "ORL@DAL"
+  ],
+  "games": [
+    {
+      "fixture": "DEN@PHI",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "PHI",
+      "win_probability": 0.5494873078225904,
+      "analyst_lean": "DEN",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "OPPOSE",
+      "bin": [
+        50,
+        55
+      ],
+      "historical_model_bin": {
+        "correct": 3,
+        "n": 4,
+        "historical_accuracy": 0.75
+      },
+      "historical_agree_bin": null,
+      "historical_exact_combination": null,
+      "category": "INSUFFICIENT_OR_NOT_APPLICABLE"
+    },
+    {
+      "fixture": "MEM@DET",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "DET",
+      "win_probability": 0.6576666575837913,
+      "analyst_lean": "MEM",
+      "analyst_confidence": "LOW",
+      "relationship": "OPPOSE",
+      "bin": [
+        65,
+        70
+      ],
+      "historical_model_bin": {
+        "correct": 11,
+        "n": 17,
+        "historical_accuracy": 0.6470588235294118
+      },
+      "historical_agree_bin": null,
+      "historical_exact_combination": null,
+      "category": "INSUFFICIENT_OR_NOT_APPLICABLE"
+    },
+    {
+      "fixture": "CHA@BOS",
+      "tipoff_utc": "2026-12-03T00:30:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "BOS",
+      "win_probability": 0.8212029043121395,
+      "analyst_lean": "BOS",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "AGREE",
+      "bin": [
+        80,
+        85
+      ],
+      "historical_model_bin": {
+        "correct": 9,
+        "n": 14,
+        "historical_accuracy": 0.6428571428571429
+      },
+      "historical_agree_bin": {
+        "correct": 8,
+        "n": 13,
+        "historical_accuracy": 0.6153846153846154
+      },
+      "historical_exact_combination": {
+        "correct": 7,
+        "n": 11,
+        "historical_accuracy": 0.6363636363636364
+      },
+      "category": "BELOW_MODEL_BIN"
+    },
+    {
+      "fixture": "BKN@OKC",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "OKC",
+      "win_probability": 0.8599750683948197,
+      "analyst_lean": "OKC",
+      "analyst_confidence": "LOW",
+      "relationship": "AGREE",
+      "bin": [
+        85,
+        90
+      ],
+      "historical_model_bin": {
+        "correct": 5,
+        "n": 8,
+        "historical_accuracy": 0.625
+      },
+      "historical_agree_bin": {
+        "correct": 5,
+        "n": 8,
+        "historical_accuracy": 0.625
+      },
+      "historical_exact_combination": {
+        "correct": 2,
+        "n": 3,
+        "historical_accuracy": 0.6666666666666666
+      },
+      "category": "BELOW_MODEL_BIN"
+    },
+    {
+      "fixture": "IND@ATL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "ATL",
+      "win_probability": 0.7627496143041087,
+      "analyst_lean": "ATL",
+      "analyst_confidence": "LOW",
+      "relationship": "AGREE",
+      "bin": [
+        75,
+        80
+      ],
+      "historical_model_bin": {
+        "correct": 5,
+        "n": 6,
+        "historical_accuracy": 0.8333333333333334
+      },
+      "historical_agree_bin": {
+        "correct": 4,
+        "n": 5,
+        "historical_accuracy": 0.8
+      },
+      "historical_exact_combination": {
+        "correct": 2,
+        "n": 3,
+        "historical_accuracy": 0.6666666666666666
+      },
+      "category": "BELOW_MODEL_BIN"
+    },
+    {
+      "fixture": "LAL@NOP",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "LAL",
+      "win_probability": 0.7179303978614682,
+      "analyst_lean": "LAL",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "AGREE",
+      "bin": [
+        70,
+        75
+      ],
+      "historical_model_bin": {
+        "correct": 4,
+        "n": 5,
+        "historical_accuracy": 0.8
+      },
+      "historical_agree_bin": {
+        "correct": 3,
+        "n": 3,
+        "historical_accuracy": 1
+      },
+      "historical_exact_combination": {
+        "correct": 3,
+        "n": 3,
+        "historical_accuracy": 1
+      },
+      "category": "HIGH_OBSERVED_ACCURACY"
+    },
+    {
+      "fixture": "NYK@MIL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "NYK",
+      "win_probability": 0.7894659537754363,
+      "analyst_lean": "NYK",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "AGREE",
+      "bin": [
+        75,
+        80
+      ],
+      "historical_model_bin": {
+        "correct": 5,
+        "n": 6,
+        "historical_accuracy": 0.8333333333333334
+      },
+      "historical_agree_bin": {
+        "correct": 4,
+        "n": 5,
+        "historical_accuracy": 0.8
+      },
+      "historical_exact_combination": {
+        "correct": 2,
+        "n": 2,
+        "historical_accuracy": 1
+      },
+      "category": "VERY_SMALL_SAMPLE"
+    },
+    {
+      "fixture": "ORL@DAL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "DAL",
+      "win_probability": 0.564034899025769,
+      "analyst_lean": "DAL",
+      "analyst_confidence": "LOW",
+      "relationship": "AGREE",
+      "bin": [
+        55,
+        60
+      ],
+      "historical_model_bin": {
+        "correct": 6,
+        "n": 12,
+        "historical_accuracy": 0.5
+      },
+      "historical_agree_bin": {
+        "correct": 2,
+        "n": 4,
+        "historical_accuracy": 0.5
+      },
+      "historical_exact_combination": {
+        "correct": 1,
+        "n": 3,
+        "historical_accuracy": 0.3333333333333333
+      },
+      "category": "WEAK_OBSERVED_ACCURACY"
+    },
+    {
+      "fixture": "TOR@SAS",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "SAS",
+      "win_probability": 0.7746454537567984,
+      "analyst_lean": "SAS",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "AGREE",
+      "bin": [
+        75,
+        80
+      ],
+      "historical_model_bin": {
+        "correct": 5,
+        "n": 6,
+        "historical_accuracy": 0.8333333333333334
+      },
+      "historical_agree_bin": {
+        "correct": 4,
+        "n": 5,
+        "historical_accuracy": 0.8
+      },
+      "historical_exact_combination": {
+        "correct": 2,
+        "n": 2,
+        "historical_accuracy": 1
+      },
+      "category": "VERY_SMALL_SAMPLE"
+    },
+    {
+      "fixture": "SAC@PHX",
+      "tipoff_utc": "2026-12-03T02:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "PHX",
+      "win_probability": 0.8109143491504172,
+      "analyst_lean": "PHX",
+      "analyst_confidence": "LOW",
+      "relationship": "AGREE",
+      "bin": [
+        80,
+        85
+      ],
+      "historical_model_bin": {
+        "correct": 9,
+        "n": 14,
+        "historical_accuracy": 0.6428571428571429
+      },
+      "historical_agree_bin": {
+        "correct": 8,
+        "n": 13,
+        "historical_accuracy": 0.6153846153846154
+      },
+      "historical_exact_combination": {
+        "correct": 1,
+        "n": 2,
+        "historical_accuracy": 0.5
+      },
+      "category": "VERY_SMALL_SAMPLE"
+    },
+    {
+      "fixture": "MIN@LAC",
+      "tipoff_utc": "2026-12-03T03:30:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "MIN",
+      "win_probability": 0.7348452188404748,
+      "analyst_lean": "MIN",
+      "analyst_confidence": "LOW",
+      "relationship": "AGREE",
+      "bin": [
+        70,
+        75
+      ],
+      "historical_model_bin": {
+        "correct": 4,
+        "n": 5,
+        "historical_accuracy": 0.8
+      },
+      "historical_agree_bin": {
+        "correct": 3,
+        "n": 3,
+        "historical_accuracy": 1
+      },
+      "historical_exact_combination": null,
+      "category": "INSUFFICIENT_OR_NOT_APPLICABLE"
+    }
+  ]
+}
