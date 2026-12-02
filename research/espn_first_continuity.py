@@ -164,7 +164,7 @@ def current():
     except (ValueError,KeyError,AssertionError) as exc:
         unavailable["nba_stats_schema"]=str(exc);official={};nlookup={}
     if set(b)-set(events) or set(e)-{v["id"] for v in events.values()}:raise ValueError("source completed-game universe conflicts")
-    forced_since="2026-11-30"
+    forced_dates={"2026-11-30","2026-12-01"}
     def one(item):
         k,event=item
         rel,rel_to=(None,None)
@@ -187,7 +187,7 @@ def current():
             if diff(chosen,by):errors["espn_vs_bsl"]=diff(chosen,by)
         else:by=None
         pdf_receipt=None;pdf_to=None
-        if by is None or event["day"]>=forced_since:
+        if by is None or event["day"] in forced_dates:
             pdf,pdf_to,pdf_receipt=pdf_fields(event)
             if diff(chosen,pdf):errors["espn_vs_pdf"]=diff(chosen,pdf)
             if rel_to and rel_to!=pdf_to:errors["espn_csv_vs_pdf_turnover_components"]=[rel_to,pdf_to]
