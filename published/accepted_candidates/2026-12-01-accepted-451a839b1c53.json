@@ -1,0 +1,270 @@
+{
+  "accepted_games": 308,
+  "bsl_completed_games": 311,
+  "core_fields_verified_per_team": 8,
+  "data_provenance": {
+    "boxscorelab_games_sha256": "359fabef93bdf911ce94a2dd97b68a9dd95e7bee93c294fafad9b67159bc22eb",
+    "boxscorelab_standings_sha256": "31eff7c85d4ca3115f5344eddcb227f83e7b62137a2a0260dc8bcddfc0d5908d",
+    "fallback": {
+      "fallback_source_shas": {},
+      "recovered": 0,
+      "source": "BoxScore Lab complete"
+    },
+    "fallback_limitations": "ESPN team turnovers verified against ESPN live, while player turnovers and seven other inputs are independently checked against NBA Stats release",
+    "independent_checks": "ESPN completed game dates, scores and eight live team box fields",
+    "source": "BoxScore Lab (CC BY 4.0) plus independently cross-checked complete-game release fallback"
+  },
+  "data_through_nba_date": "2026-12-01",
+  "excluded_game_receipts": [
+    {
+      "date": "2026-10-30",
+      "espn_game_id": "401909277",
+      "mismatches": {
+        "CHA": {
+          "turnovers": {
+            "bsl": 12,
+            "espn": 13
+          }
+        }
+      },
+      "teams": [
+        "CHA",
+        "WAS"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "espn_game_id": "401910055",
+      "mismatches": {
+        "ORL": {
+          "turnovers": {
+            "bsl": 20,
+            "espn": 21
+          }
+        }
+      },
+      "teams": [
+        "DET",
+        "ORL"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "espn_game_id": "401910066",
+      "mismatches": {
+        "SAS": {
+          "offensive_rebounds": {
+            "bsl": 10,
+            "espn": 11
+          },
+          "turnovers": {
+            "bsl": 10,
+            "espn": 11
+          }
+        }
+      },
+      "teams": [
+        "MIL",
+        "SAS"
+      ]
+    }
+  ],
+  "excluded_games": 3,
+  "fallback_completed_games": 0,
+  "generated_at_utc": "2026-12-02T14:31:05.642274+00:00",
+  "independent_box_team_rows_checked": 622,
+  "metric_definitions": {
+    "drtg": "arithmetic mean of per-game 100*opp_points/P",
+    "gp": "accepted games per team",
+    "ortg": "arithmetic mean of per-game 100*points/P",
+    "pace": "arithmetic mean full-game P including OT",
+    "possessions": "P=0.5*sum_for_2_teams(FGA+0.44*FTA-OREB+TOV)"
+  },
+  "model": "Frozen Model C v0.1 (no parameter changes)",
+  "publication_status": "ACCEPTED_GAMES_EXPERIMENTAL_NOT_PRODUCTION",
+  "raw_completed_games": 311,
+  "schema_version": "nba-model-c-accepted-candidate-v1",
+  "season": "2026-27",
+  "teams": {
+    "ATL": {
+      "drtg": 106.32482644485681,
+      "n": 20,
+      "ortg": 110.02276199558062,
+      "pace": 104.68800000000003
+    },
+    "BKN": {
+      "drtg": 117.22805705105273,
+      "n": 20,
+      "ortg": 108.93952062387936,
+      "pace": 101.06499999999998
+    },
+    "BOS": {
+      "drtg": 103.95426634695693,
+      "n": 21,
+      "ortg": 112.11461182241331,
+      "pace": 99.19238095238093
+    },
+    "CHA": {
+      "drtg": 113.92638371789424,
+      "n": 18,
+      "ortg": 106.11735391476357,
+      "pace": 97.91666666666667
+    },
+    "CHI": {
+      "drtg": 115.3862149046467,
+      "n": 20,
+      "ortg": 110.67241911740598,
+      "pace": 105.28299999999999
+    },
+    "CLE": {
+      "drtg": 115.03607692305641,
+      "n": 21,
+      "ortg": 114.14486442914585,
+      "pace": 102.52857142857142
+    },
+    "DAL": {
+      "drtg": 110.51310408450306,
+      "n": 20,
+      "ortg": 110.44365705701213,
+      "pace": 101.676
+    },
+    "DEN": {
+      "drtg": 113.34606017656681,
+      "n": 19,
+      "ortg": 112.90285791829214,
+      "pace": 101.41684210526316
+    },
+    "DET": {
+      "drtg": 105.28551577380873,
+      "n": 19,
+      "ortg": 111.72743327895873,
+      "pace": 100.8378947368421
+    },
+    "GSW": {
+      "drtg": 110.56691769159404,
+      "n": 21,
+      "ortg": 109.7509114108859,
+      "pace": 101.10095238095238
+    },
+    "HOU": {
+      "drtg": 109.7367645559889,
+      "n": 22,
+      "ortg": 119.05779779720434,
+      "pace": 99.3490909090909
+    },
+    "IND": {
+      "drtg": 111.7639481370312,
+      "n": 21,
+      "ortg": 108.58391494952514,
+      "pace": 102.60380952380952
+    },
+    "LAC": {
+      "drtg": 113.71208069138113,
+      "n": 20,
+      "ortg": 107.75571908963317,
+      "pace": 101.11300000000001
+    },
+    "LAL": {
+      "drtg": 109.2760387148576,
+      "n": 21,
+      "ortg": 114.85856504389838,
+      "pace": 101.56285714285713
+    },
+    "MEM": {
+      "drtg": 108.79360919392715,
+      "n": 22,
+      "ortg": 116.28769847589666,
+      "pace": 101.06090909090909
+    },
+    "MIA": {
+      "drtg": 112.53305256131902,
+      "n": 20,
+      "ortg": 113.899925151119,
+      "pace": 104.23799999999999
+    },
+    "MIL": {
+      "drtg": 117.0600449828426,
+      "n": 21,
+      "ortg": 106.71397659146412,
+      "pace": 102.04095238095239
+    },
+    "MIN": {
+      "drtg": 102.70065157455869,
+      "n": 22,
+      "ortg": 112.42836671395888,
+      "pace": 102.94545454545455
+    },
+    "NOP": {
+      "drtg": 115.43011468584714,
+      "n": 22,
+      "ortg": 108.80599368777642,
+      "pace": 104.46
+    },
+    "NYK": {
+      "drtg": 106.97021975969862,
+      "n": 21,
+      "ortg": 111.17709483779043,
+      "pace": 98.82285714285713
+    },
+    "OKC": {
+      "drtg": 109.13197556424919,
+      "n": 21,
+      "ortg": 111.27804628628289,
+      "pace": 101.2409523809524
+    },
+    "ORL": {
+      "drtg": 111.61955148343091,
+      "n": 18,
+      "ortg": 108.45340425632075,
+      "pace": 99.62444444444445
+    },
+    "PHI": {
+      "drtg": 111.29604478006401,
+      "n": 22,
+      "ortg": 112.5585940024086,
+      "pace": 100.73545454545454
+    },
+    "PHX": {
+      "drtg": 113.1402137893544,
+      "n": 20,
+      "ortg": 110.92094474300264,
+      "pace": 100.99500000000002
+    },
+    "POR": {
+      "drtg": 107.22340132238027,
+      "n": 21,
+      "ortg": 113.44340262737698,
+      "pace": 102.26380952380954
+    },
+    "SAC": {
+      "drtg": 117.24752420331303,
+      "n": 20,
+      "ortg": 104.67176465610453,
+      "pace": 101.79400000000001
+    },
+    "SAS": {
+      "drtg": 104.2167219854618,
+      "n": 21,
+      "ortg": 115.42818136756001,
+      "pace": 101.28476190476191
+    },
+    "TOR": {
+      "drtg": 111.65323913860838,
+      "n": 20,
+      "ortg": 112.74535731618637,
+      "pace": 99.966
+    },
+    "UTA": {
+      "drtg": 112.48754163313885,
+      "n": 22,
+      "ortg": 106.07825779387721,
+      "pace": 102.20454545454545
+    },
+    "WAS": {
+      "drtg": 116.434725261274,
+      "n": 20,
+      "ortg": 108.62201213558862,
+      "pace": 101.266
+    }
+  }
+}
