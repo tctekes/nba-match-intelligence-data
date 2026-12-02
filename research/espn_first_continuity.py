@@ -153,19 +153,34 @@ def current():
     e=collections.defaultdict(list)
     for r in e_rows:
         if r["season"]=="2027" and r["season_type"]=="2" and r["game_date"]<=str(through):e[r["game_id"]].append(r)
-    b=old.groups_of_pairs([r for r in b_rows if r["game_date"]<=str(through)]) if b_rows else {}
-    official=recovery.source_index(n_rows,"game_id","season","2027","season_type_id","2") if n_rows else {}
-    nlookup=recovery.official_index(official)
+    try:
+        b=old.groups_of_pairs([r for r in b_rows if r["game_date"]<=str(through)]) if b_rows else {}
+    except (ValueError,KeyError,AssertionError) as exc:
+        # A structurally invalid optional source supplies no verification.
+        unavailable["bsl_schema"]=str(exc);b={}
+    try:
+        official=recovery.source_index(n_rows,"game_id","season","2027","season_type_id","2") if n_rows else {}
+        nlookup=recovery.official_index(official)
+    except (ValueError,KeyError,AssertionError) as exc:
+        unavailable["nba_stats_schema"]=str(exc);official={};nlookup={}
     if set(b)-set(events) or set(e)-{v["id"] for v in events.values()}:raise ValueError("source completed-game universe conflicts")
     forced_since="2026-11-30"
     def one(item):
         k,event=item
-        live,live_to,live_receipt=live_fields(event)
         rel,rel_to=(None,None)
         if event["id"] in e:rel,rel_to=espn_release_pair(e[event["id"]],event)
+        live,live_to,live_receipt,live_error=None,None,None,None
+        try:
+            live,live_to,live_receipt=live_fields(event)
+        except OSError as exc:
+            # CSV + independent full-eight verification remains a valid path.
+            # Invalid/malformed live content is deliberately NOT swallowed.
+            if rel is None:raise
+            live_error=str(exc)
         chosen=rel if rel is not None else live
         errors={}
-        if rel is not None and diff(rel,live):errors["espn_csv_vs_live"]=diff(rel,live)
+        if rel is not None and live is not None and diff(rel,live):errors["espn_csv_vs_live"]=diff(rel,live)
+        if rel_to and live_to and rel_to!=live_to:errors["espn_csv_vs_live_turnover_components"]=[rel_to,live_to]
         if k in b:
             by={r["team"]:fields(r) for r in b[k]}
             if {r["team"]:intfield(r["points"]) for r in b[k]}!=event["scores"]:raise ValueError("BSL score mismatch")
@@ -185,7 +200,20 @@ def current():
             _,n=candidates[0]
             nba_diff={t:{f:[chosen[t][f],intfield(n[t][col])] for f,col in recovery.NBA_FIELDS.items() if chosen[t][f]!=intfield(n[t][col])} for t in chosen}
             nba_diff={t:d for t,d in nba_diff.items() if d}
-        return k,make_pair(event["day"],chosen,event["scores"]),{"id":event["id"],"date":event["day"],"teams":list(k[1]),"acquisition":"ESPN_CSV" if rel is not None else "ESPN_LIVE","independent":"NBA_PDF" if pdf_receipt else "BSL","live":live_receipt,"pdf":pdf_receipt,"pdf_turnovers":pdf_to,"csv_turnovers":rel_to,"live_turnovers":live_to,"nba_stats_diagnostic_diff":nba_diff,"mismatches":errors}
+        scenarios={}
+        if pdf_receipt:
+            # Execute the source-selection and independent verification gates
+            # on the captured real data with selected sources deliberately absent.
+            # These counterfactual receipts never override observed conflicts.
+            for label,source,source_to in (("no_bsl_or_nba_stats",chosen,rel_to if rel is not None else live_to),("all_three_csv_unavailable",live,live_to),("live_unavailable",rel,rel_to)):
+                if source is None:
+                    scenarios[label]={"status":"UNAVAILABLE","mismatches":{}}
+                    continue
+                make_pair(event["day"],source,event["scores"])
+                conflicts=diff(source,pdf)
+                if source_to and source_to!=pdf_to:conflicts["turnover_components"]=[source_to,pdf_to]
+                scenarios[label]={"status":"QUARANTINE" if conflicts else "PASS","mismatches":conflicts}
+        return k,make_pair(event["day"],chosen,event["scores"]),{"id":event["id"],"date":event["day"],"teams":list(k[1]),"acquisition":"ESPN_CSV" if rel is not None else "ESPN_LIVE","independent":"NBA_PDF" if pdf_receipt else "BSL","live":live_receipt,"live_error":live_error,"pdf":pdf_receipt,"pdf_turnovers":pdf_to,"csv_turnovers":rel_to,"live_turnovers":live_to,"nba_stats_diagnostic_diff":nba_diff,"outage_scenarios":scenarios,"mismatches":errors}
     groups={};receipts={};excluded={}
     # Bounded concurrency with existing transport retries. No source data is fabricated.
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
@@ -201,10 +229,20 @@ def current():
     for day in ("2026-11-30","2026-12-01"):
         rs=[r for k,r in receipts.items() if k[0]==day]
         if not rs or any(not r["pdf"] for r in rs):raise ValueError("target day PDF coverage")
-        days[day]={"games":len(rs),"accepted":sum(not r["mismatches"] for r in rs),"csv":sum(r["acquisition"]=="ESPN_CSV" for r in rs),"live":sum(r["acquisition"]=="ESPN_LIVE" for r in rs),"pdf_verified":sum(not r["mismatches"] for r in rs),"forced_csv_outage_equivalence":sum(not r["mismatches"] for r in rs),"receipts":rs}
-    # The forced outage equivalence uses independently verified live fields
-    # for every target game, with no reliance on BSL or NBA Stats for admission.
-    report={"status":"SHADOW_PASS_NOT_PRODUCTION","through":max(k[0] for k in groups),"raw":count,"accepted":accepted,"excluded":len(excluded),"teams":teams,"gp":sum(x["n"] for x in teams.values()),"source_hashes":manifest,"optional_source_errors":unavailable,"source_counts":{"bsl":len(b),"espn_csv":len(e),"nba_stats":len(official)},"scoreboard_hashes":score_receipts,"acquisition_counts":dict(collections.Counter(r["acquisition"] for r in receipts.values())),"independent_counts":dict(collections.Counter(r["independent"] for r in receipts.values())),"target_days":days,"quarantine":[r for r in excluded.values()],"all_game_receipts":[r for r in receipts.values()]}
+        days[day]={"games":len(rs),"accepted":sum(not r["mismatches"] for r in rs),"csv":sum(r["acquisition"]=="ESPN_CSV" for r in rs),"live":sum(r["acquisition"]=="ESPN_LIVE" for r in rs),"pdf_verified":sum(not r["mismatches"] for r in rs),"outage_scenarios":{label:dict(collections.Counter(r["outage_scenarios"][label]["status"] for r in rs)) for label in ("no_bsl_or_nba_stats","all_three_csv_unavailable","live_unavailable")},"receipts":rs}
+    # Scenario results are counterfactual source masks, not permission to
+    # unquarantine observed source conflicts.
+    ref_path=ROOT/"published/accepted_candidates/2026-11-29-accepted-00d10364f272.json"
+    ref_raw=ref_path.read_bytes()
+    if sha(ref_raw)!="00d10364f2723ab4fe0d81d2afc6e0b93e7f4e2fbe6002e05f8db05e1da5af69":raise ValueError("reference snapshot SHA mismatch")
+    ref=json.loads(ref_raw)
+    earlier={k:p for k,p in groups.items() if k[0]<="2026-11-29"}
+    earlier_rates,earlier_n=old.accepted_aggregates(earlier,excluded)
+    delta=max(abs(earlier_rates[t][field]-ref["teams"][t][field]) for t in model.TEAMS for field in ("ortg","drtg","pace"))
+    gp_equal=all(earlier_rates[t]["n"]==ref["teams"][t]["n"] for t in model.TEAMS)
+    parity={"through":"2026-11-29","accepted":earlier_n,"reference_accepted":ref["accepted_games"],"team_gp_equal":gp_equal,"max_rate_abs_delta":delta,"pass":earlier_n==ref["accepted_games"] and gp_equal and delta<1e-10}
+    if not parity["pass"]:raise ValueError("existing snapshot input parity failed "+str(parity))
+    report={"status":"SHADOW_PASS_NOT_PRODUCTION","through":max(k[0] for k in groups),"raw":count,"accepted":accepted,"excluded":len(excluded),"teams":teams,"gp":sum(x["n"] for x in teams.values()),"source_hashes":manifest,"optional_source_errors":unavailable,"source_counts":{"bsl":len(b),"espn_csv":len(e),"nba_stats":len(official)},"scoreboard_hashes":score_receipts,"acquisition_counts":dict(collections.Counter(r["acquisition"] for r in receipts.values())),"independent_counts":dict(collections.Counter(r["independent"] for r in receipts.values())),"target_days":days,"baseline_snapshot_parity":parity,"quarantine":[r for r in excluded.values()],"all_game_receipts":[r for r in receipts.values()]}
     return report
 def historical():
     archive=json.loads((ROOT/"research/datasets/historical_accepted_games_2023_2026.json").read_text())
