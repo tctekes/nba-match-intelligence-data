@@ -34,16 +34,16 @@ def main():
 
 def probe_official_pdf():
  from pypdf import PdfReader
- for pair in ("OKCBKN","WASCHA","DENDET","LALHOU","BOSDAL","SASMIL","NOPSAC"):
-  url="https://statsdmz.nba.com/pdfs/20261130/20261130_"+pair+".pdf"
+ for day,pair in (("20261130","OKCBKN"),("20261201","MEMPHI")):
+  url="https://statsdmz.nba.com/pdfs/"+day+"/"+day+"_"+pair+".pdf"
   try:
    body=fetch(url)
-   if not body.startswith(b"%PDF"):raise ValueError("Not PDF")
-   out=PdfReader(io.BytesIO(body)).pages[0].extract_text(extraction_mode="layout")
-   print("OFFICIAL_PDF "+pair+" "+str(len(body))+" "+hashlib.sha256(body).hexdigest())
-   print(out[:16000] if pair=="OKCBKN" else "\n".join(x for x in out.splitlines() if any(y in x.lower() for y in ("total","turnover","visitor","home:","november"))))
+   page=PdfReader(io.BytesIO(body)).pages[0]
+   print("PLAIN_PDF "+day+" "+pair)
+   print(page.extract_text()[:18000])
+   print("LAYOUT_NO_EXTRA_SPACE")
+   print(page.extract_text(extraction_mode="layout",layout_mode_scale_weight=1.0)[:18000])
   except Exception as e:print("OFFICIAL_PDF_FAIL",pair,type(e).__name__,str(e))
-
 if __name__=="__main__":
  main()
  probe_official_pdf()
