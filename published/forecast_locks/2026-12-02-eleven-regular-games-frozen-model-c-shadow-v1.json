@@ -1,0 +1,434 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-02",
+  "generated_at_utc": "2026-12-02T21:04:23.601779+00:00",
+  "first_analyst_path": "published/forecast_locks/2026-12-02-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "d16883660be4f13bccde699897553acd8e038953",
+  "first_view_changed_count": 0,
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "current_snapshot_path": "published/accepted_candidates/2026-12-01-accepted-451a839b1c53.json",
+  "current_snapshot_sha256": "451a839b1c53149c1b1aa4530441d0a836602158be93333ce20abcde2002cfc3",
+  "rates_transfer_sha256": "6fc7e20730829239207f064a6967d81a6b940a6f46a40f7591ab7d6b75c5b222",
+  "data_through_nba_date": "2026-12-01",
+  "raw_completed_games": 311,
+  "accepted_games": 308,
+  "excluded_games": 3,
+  "verified_team_count": 30,
+  "accepted_gp_sum": 616,
+  "independent_box_team_rows_checked": 622,
+  "core_fields_verified_per_team": 8,
+  "fallback_completed_games": 0,
+  "refresh_run_id": 46903424806,
+  "production_pointer_advanced": false,
+  "model_execution": "Actual local Python predict_html executed for 11 games, exact frozen SHA hashes and transferred rates SHA verified, self_test passed 8 checks; no market inputs. Some market snippets were incidentally visible during schedule searches, not used.",
+  "schedule_source_urls": [
+    "https://www.nba.com/schedule?cal=December",
+    "https://www.realtimesportsapi.com/schedules/nba/2026-12-02",
+    "https://www.cbssports.com/nba/schedule/20261202/"
+  ],
+  "injury_caveat": "2:30 ET indexed text plus 8 AM report for OKC/BKN; screenshot access failed; no final lineups or independently verified DPM/Four Factors/rotation minutes. MIN LAC PHX report not submitted in 2:30 ET report.",
+  "games": [
+    {
+      "away": "DEN",
+      "home": "PHI",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.5494873078225904,
+      "predicted_winner": "PHI",
+      "win_probability": 0.5494873078225904,
+      "expected_home_margin": 1.5432239103516632,
+      "expected_full_game_total": 231.85509146704723,
+      "analyst_lean": {
+        "team": "DEN",
+        "confidence": "MEDIUM",
+        "rationale": "PHI Embiid and Brown OUT, James doubtful, second of back-to-back; Denver creation/interior advantage.",
+        "counterargument": "PHI season defense 111.30 vs DEN 113.35, home; Maxey remains a creator.",
+        "injury_statuses": [
+          "PHI Embiid OUT",
+          "PHI Brown OUT",
+          "PHI James DOUBTFUL",
+          "DEN Braun QUESTIONABLE"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "MEM",
+      "home": "DET",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.6576666575837913,
+      "predicted_winner": "DET",
+      "win_probability": 0.6576666575837913,
+      "expected_home_margin": 5.073485706597291,
+      "expected_full_game_total": 222.6822500674423,
+      "analyst_lean": {
+        "team": "MEM",
+        "confidence": "LOW",
+        "rationale": "DET Cade and Duren OUT; MEM offense 116.29 vs DET 111.73; creation advantage.",
+        "counterargument": "DET defense 105.29 and home, MEM back-to-back, Grant/Boozer OUT.",
+        "injury_statuses": [
+          "DET Cunningham OUT",
+          "DET Duren OUT",
+          "MEM Grant OUT",
+          "MEM Boozer OUT"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "CHA",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-03T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.8212029043121395,
+      "predicted_winner": "BOS",
+      "win_probability": 0.8212029043121395,
+      "expected_home_margin": 11.846326095205917,
+      "expected_full_game_total": 214.3098919447834,
+      "analyst_lean": {
+        "team": "BOS",
+        "confidence": "MEDIUM",
+        "rationale": "BOS defense 103.95 vs CHA 113.93, CHA offense 106.12; Knueppel and Schroder OUT.",
+        "counterargument": "CHA slow 97.92 possessions limits separation; Boston 99.19 pace.",
+        "injury_statuses": [
+          "CHA Knueppel OUT",
+          "CHA Schroder OUT"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "BKN",
+      "home": "OKC",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.8599750683948197,
+      "predicted_winner": "OKC",
+      "win_probability": 0.8599750683948197,
+      "expected_home_margin": 14.104166386090839,
+      "expected_full_game_total": 224.16336462255802,
+      "analyst_lean": {
+        "team": "OKC",
+        "confidence": "LOW",
+        "rationale": "BKN defense 117.23 vs OKC 109.13; home favors OKC.",
+        "counterargument": "OKC Holmgren, Jalen Williams, Wallace OUT; offense 111.28 not dominant.",
+        "injury_statuses": [
+          "OKC Holmgren OUT",
+          "OKC Jalen Williams OUT",
+          "OKC Wallace OUT",
+          "BKN Traore OUT"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "IND",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.7627496143041087,
+      "predicted_winner": "ATL",
+      "win_probability": 0.7627496143041087,
+      "expected_home_margin": 9.07453837167368,
+      "expected_full_game_total": 226.01999352742288,
+      "analyst_lean": {
+        "team": "ATL",
+        "confidence": "LOW",
+        "rationale": "ATL defense 106.32 vs IND 111.76; home; IND offense 108.58.",
+        "counterargument": "ATL McCollum OUT; Indiana full latest report not inspected; no closing lineup evidence.",
+        "injury_statuses": [
+          "ATL McCollum OUT",
+          "ATL Landale QUESTIONABLE"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "LAL",
+      "home": "NOP",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.2820696021385318,
+      "predicted_winner": "LAL",
+      "win_probability": 0.7179303978614682,
+      "expected_home_margin": -7.259380214592372,
+      "expected_full_game_total": 234.1065111099691,
+      "analyst_lean": {
+        "team": "LAL",
+        "confidence": "MEDIUM",
+        "rationale": "LAL offense 114.86 vs NOP defense 115.43; NOP Jones, Murray, Mathurin OUT; weakened perimeter defense and creation.",
+        "counterargument": "NOP high pace 104.46 and Murphy probable; road variance.",
+        "injury_statuses": [
+          "NOP Jones OUT",
+          "NOP Murray OUT",
+          "NOP Mathurin OUT",
+          "NOP Murphy PROBABLE"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "NYK",
+      "home": "MIL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.2105340462245638,
+      "predicted_winner": "NYK",
+      "win_probability": 0.7894659537754363,
+      "expected_home_margin": -10.27038941343418,
+      "expected_full_game_total": 222.45273593811882,
+      "analyst_lean": {
+        "team": "NYK",
+        "confidence": "MEDIUM",
+        "rationale": "MIL defense 117.06 and offense 106.71 vs NYK defense 106.97; Turner OUT.",
+        "counterargument": "NYK Hart questionable, Drummond OUT, back-to-back away.",
+        "injury_statuses": [
+          "MIL Turner OUT",
+          "NYK Hart QUESTIONABLE",
+          "NYK Drummond OUT"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "ORL",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.564034899025769,
+      "predicted_winner": "DAL",
+      "win_probability": 0.564034899025769,
+      "expected_home_margin": 2.0013319916298724,
+      "expected_full_game_total": 221.36344358012494,
+      "analyst_lean": {
+        "team": "DAL",
+        "confidence": "LOW",
+        "rationale": "ORL offense 108.45, Banchero OUT; DAL home and defense 110.51.",
+        "counterargument": "DAL Lively OUT; modest offense 110.44, Orlando defensive 111.62 not huge mismatch.",
+        "injury_statuses": [
+          "ORL Banchero OUT",
+          "ORL Isaac OUT",
+          "DAL Lively OUT"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "TOR",
+      "home": "SAS",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.7746454537567984,
+      "predicted_winner": "SAS",
+      "win_probability": 0.7746454537567984,
+      "expected_home_margin": 9.594517499254174,
+      "expected_full_game_total": 223.11151206844303,
+      "analyst_lean": {
+        "team": "SAS",
+        "confidence": "MEDIUM",
+        "rationale": "SAS net +11.21; TOR +1.09 and back-to-back, Barrett Leonard Quickley OUT, Barnes Q; Wembanyama expected back Reuters.",
+        "counterargument": "SAS Castle OUT, Champagnie Q; Toronto offense 112.75.",
+        "injury_statuses": [
+          "TOR Barrett OUT",
+          "TOR Leonard OUT",
+          "TOR Quickley OUT",
+          "TOR Barnes QUESTIONABLE",
+          "SAS Castle OUT"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf",
+          "https://www.reuters.com/sports/basketball/busy-spurs-expect-victor-wembanyama-return-game-vs-raptors--flm-2026-12-02/"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "SAC",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-03T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.8109143491504172,
+      "predicted_winner": "PHX",
+      "win_probability": 0.8109143491504172,
+      "expected_home_margin": 11.313607259204552,
+      "expected_full_game_total": 226.53286542418724,
+      "analyst_lean": {
+        "team": "PHX",
+        "confidence": "LOW",
+        "rationale": "SAC offense 104.67, defense 117.25; LaVine OUT, PHX home.",
+        "counterargument": "PHX back-to-back and team report not submitted; net -2.22 not dominant.",
+        "injury_statuses": [
+          "SAC LaVine OUT",
+          "PHX REPORT NOT YET SUBMITTED"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    },
+    {
+      "away": "MIN",
+      "home": "LAC",
+      "tipoff_utc": "2026-12-03T03:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/nba-cup-101",
+      "home_win_probability": 0.2651547811595251,
+      "predicted_winner": "MIN",
+      "win_probability": 0.7348452188404748,
+      "expected_home_margin": -7.920865601087248,
+      "expected_full_game_total": 222.25094498989282,
+      "analyst_lean": {
+        "team": "MIN",
+        "confidence": "LOW",
+        "rationale": "MIN defense 102.70 vs LAC 113.71, offense 112.43 vs 107.76; substantial season gap.",
+        "counterargument": "Both played last night; latest report not submitted for both; cannot assume star availability.",
+        "injury_statuses": [
+          "MIN REPORT NOT YET SUBMITTED",
+          "LAC REPORT NOT YET SUBMITTED"
+        ],
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_30PM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_00AM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-02T21:02:54Z"
+      },
+      "market_status": "MARKET_NOT_VERIFIED",
+      "market_line": null,
+      "over_decimal": null,
+      "under_decimal": null,
+      "selected_direction": null,
+      "ou_confidence": null
+    }
+  ]
+}
