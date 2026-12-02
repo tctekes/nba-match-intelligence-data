@@ -5,10 +5,17 @@ on:
     paths:
       - "research/espn_first_continuity.py"
       - "research/test_espn_first_continuity.py"
+      - "research/publish_continuity_shadow.py"
       - ".github/workflows/espn-first-shadow.yml"
+  schedule:
+    - cron: "23 17 * * *"
+    - cron: "53 17 * * *"
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: espn-first-continuity-shadow
+  cancel-in-progress: false
 jobs:
   continuity:
     runs-on: ubuntu-latest
@@ -16,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [current, history]
+        mode: ${{ fromJSON(github.event_name == 'schedule' && '["current"]' || '["current","history"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,3 +38,30 @@ jobs:
           name: continuity-${{ matrix.mode }}
           path: shadow-output/
           if-no-files-found: error
+  publish-shadow:
+    needs: continuity
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: continuity-current
+          path: shadow-output
+      - name: Validate and publish separate SHADOW candidate
+        run: |
+          python -B research/publish_continuity_shadow.py shadow-output/current.json
+          git config user.name "NBA Match Intelligence SHADOW"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add published/continuity_shadow
+          git diff --cached --name-only | grep -v '^published/continuity_shadow/' && exit 1 || true
+          git commit -m "Publish verified ESPN-first continuity SHADOW candidate"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
