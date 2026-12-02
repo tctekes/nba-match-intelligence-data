@@ -1,0 +1,33 @@
+name: P0 ESPN-first continuity SHADOW
+on:
+  push:
+    branches: [main]
+    paths:
+      - "research/espn_first_continuity.py"
+      - "research/test_espn_first_continuity.py"
+      - ".github/workflows/espn-first-shadow.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  continuity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [current, history]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pypdf==5.9.0
+      - run: python -B -m unittest -v research.test_espn_first_continuity
+      - name: Run independent SHADOW data validation
+        run: python -B research/espn_first_continuity.py --mode ${{ matrix.mode }} --output shadow-output/${{ matrix.mode }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: continuity-${{ matrix.mode }}
+          path: shadow-output/
+          if-no-files-found: error
