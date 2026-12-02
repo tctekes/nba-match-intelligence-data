@@ -1,0 +1,310 @@
+{
+  "schema_version": "nba-market-published-reference-audit-v1",
+  "status": "PRETIP_REFERENCE_ONLY_NOT_OFFICIAL_MARKET_LOCK",
+  "nba_local_date": "2026-12-02",
+  "captured_at_utc": "2026-12-02T21:06:50Z",
+  "baseline_path": "published/forecast_locks/2026-12-02-eleven-regular-games-frozen-model-c-shadow-v1.json",
+  "baseline_commit": "64bab9e3b32815f54f3106d693c10f14523f4d02",
+  "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+  "source": "DraftKings Network, published Dec2, indexed article tables",
+  "limitations": "1xBet page stale, Oddsbunch and direct DK article open inaccessible. Indexed bookmaker editorial tables show paired prices, underlying quote update time and actual live main line not confirmed. Full-game totals generally include OT per DK rules, but actual live market verification not completed. Do not grade this as official locked O/U.",
+  "games": [
+    {
+      "away": "DEN",
+      "home": "PHI",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 227.5,
+        "over_american": -110,
+        "under_american": -110,
+        "over_decimal": 1.9090909090909092,
+        "under_decimal": 1.9090909090909092,
+        "model_total": 231.85509146704723,
+        "delta": 4.355091467047231,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "rationale": "PHI absent creators and B2B counter positive model gap; Denver can still score efficiently.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "MEM",
+      "home": "DET",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 216.5,
+        "over_american": -115,
+        "under_american": -105,
+        "over_decimal": 1.8695652173913042,
+        "under_decimal": 1.9523809523809523,
+        "model_total": 222.6822500674423,
+        "delta": 6.182250067442311,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "OVER",
+        "confidence": "LOW",
+        "rationale": "MEM offense strong and pace near 101; DET strong defense and missing starters counter.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "CHA",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-03T00:30:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 205.5,
+        "over_american": -112,
+        "under_american": -108,
+        "over_decimal": 1.8928571428571428,
+        "under_decimal": 1.925925925925926,
+        "model_total": 214.3098919447834,
+        "delta": 8.809891944783402,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "OVER",
+        "confidence": "LOW",
+        "rationale": "8.81 point baseline gap and CHA weak defense; both slow and CHA weak offense risk.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "BKN",
+      "home": "OKC",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 222.5,
+        "over_american": -110,
+        "under_american": -110,
+        "over_decimal": 1.9090909090909092,
+        "under_decimal": 1.9090909090909092,
+        "model_total": 224.16336462255802,
+        "delta": 1.6633646225580208,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "OVER",
+        "confidence": "LOW",
+        "rationale": "BKN weak defense; OKC absent creation and small gap.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "IND",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 227.5,
+        "over_american": -108,
+        "under_american": -112,
+        "over_decimal": 1.925925925925926,
+        "under_decimal": 1.8928571428571428,
+        "model_total": 226.01999352742288,
+        "delta": -1.4800064725771165,
+        "raw_direction": "UNDER"
+      },
+      "reference_analyst_review": {
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "rationale": "ATL stronger defense and both low three-point percentages in published DK preview; pace high.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "LAL",
+      "home": "NOP",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 229.5,
+        "over_american": -105,
+        "under_american": -115,
+        "over_decimal": 1.9523809523809523,
+        "under_decimal": 1.8695652173913042,
+        "model_total": 234.1065111099691,
+        "delta": 4.606511109969091,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "OVER",
+        "confidence": "LOW",
+        "rationale": "NOP allows 115.43 per 100 and pace 104.46, LAL strong offense; missing NOP creators counter.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "NYK",
+      "home": "MIL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 220.5,
+        "over_american": -113,
+        "under_american": -107,
+        "over_decimal": 1.8849557522123894,
+        "under_decimal": 1.9345794392523366,
+        "model_total": 222.45273593811882,
+        "delta": 1.9527359381188205,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "OVER",
+        "confidence": "LOW",
+        "rationale": "MIL poor defense, NYK capable offense; NYK slow pace and MIL weak offense counter.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "ORL",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 219.5,
+        "over_american": -110,
+        "under_american": -110,
+        "over_decimal": 1.9090909090909092,
+        "under_decimal": 1.9090909090909092,
+        "model_total": 221.36344358012494,
+        "delta": 1.8634435801249367,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "rationale": "Banchero out and ORL low offense, opposite small raw model gap; Dallas home can still score.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "TOR",
+      "home": "SAS",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 214.5,
+        "over_american": -113,
+        "under_american": -107,
+        "over_decimal": 1.8849557522123894,
+        "under_decimal": 1.9345794392523366,
+        "model_total": 223.11151206844303,
+        "delta": 8.611512068443034,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "OVER",
+        "confidence": "LOW",
+        "rationale": "SAS high efficiency and model gap 8.61; TOR missing creators and B2B suppress scoring.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "SAC",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-03T02:00:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 223.5,
+        "over_american": -106,
+        "under_american": -114,
+        "over_decimal": 1.9433962264150944,
+        "under_decimal": 1.8771929824561404,
+        "model_total": 226.53286542418724,
+        "delta": 3.0328654241872357,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "OVER",
+        "confidence": "LOW",
+        "rationale": "SAC weak defense, but LaVine absent and PHX injury report missing.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    },
+    {
+      "away": "MIN",
+      "home": "LAC",
+      "tipoff_utc": "2026-12-03T03:30:00Z",
+      "market_status": "MARKET_NOT_VERIFIED",
+      "selected_direction": null,
+      "reference_quote": {
+        "bookmaker": "DraftKings",
+        "source_url": "https://dknetwork.draftkings.com/2026/12/02/nba-public-betting-trends-wednesday-december-2/",
+        "captured_at_utc": "2026-12-02T21:06:50Z",
+        "line": 215.5,
+        "over_american": -105,
+        "under_american": -115,
+        "over_decimal": 1.9523809523809523,
+        "under_decimal": 1.8695652173913042,
+        "model_total": 222.25094498989282,
+        "delta": 6.750944989892815,
+        "raw_direction": "OVER"
+      },
+      "reference_analyst_review": {
+        "direction": "OVER",
+        "confidence": "LOW",
+        "rationale": "Both paces 101+ and model gap 6.75; MIN elite defense, both B2B and report missing.",
+        "reviewed_at_utc": "2026-12-02T21:06:50Z"
+      },
+      "official_grading_eligible": false
+    }
+  ]
+}
