@@ -1,0 +1,340 @@
+{
+  "schema_version": "nba-historical-performance-refinement-v1",
+  "status": "PRETIP_DESCRIPTIVE_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-03",
+  "created_at_utc": "2026-12-03T20:38:52Z",
+  "source_path": "published/historical_performance/2026-12-02-competition-split-v1.json",
+  "source_blob_sha": "75e151ab7ab60cca7747bc234f5641af330bae28",
+  "source_cutoff": "2026-12-02",
+  "source_cohort": "REGULAR_NON_CUP",
+  "source_cohort_totals": [
+    [
+      58,
+      89
+    ],
+    [
+      39,
+      59
+    ],
+    [
+      15,
+      26
+    ],
+    [
+      24,
+      33
+    ]
+  ],
+  "source_bins": {
+    "50": [
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "55": [
+      [
+        6,
+        13
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "60": [
+      [
+        8,
+        12
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "65": [
+      [
+        12,
+        18
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "70": [
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "75": [
+      [
+        6,
+        9
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "80": [
+      [
+        11,
+        16
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        8,
+        12
+      ]
+    ],
+    "85": [
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "90": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "95": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "baseline_lock": "published/forecast_locks/2026-12-03-three-regular-games-frozen-model-c-shadow-v1.json",
+  "baseline_commit": "27e871f0523847211716a3bb8ab69c0018196b6a",
+  "ranking_rule": "Exact observed rate descending, n descending, model p descending. Descriptive, not calibrated.",
+  "ranking": [
+    "UTA@POR",
+    "WAS@MIA"
+  ],
+  "games": [
+    {
+      "fixture": "WAS@MIA",
+      "tipoff_utc": "2026-12-04T00:30:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "MIA",
+      "win_probability": 0.8120595198332046,
+      "analyst_lean": "MIA",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "AGREE",
+      "bin": [
+        80,
+        85
+      ],
+      "historical_model_bin": {
+        "correct": 11,
+        "n": 16,
+        "historical_accuracy": 0.6875
+      },
+      "historical_agree_bin": {
+        "correct": 10,
+        "n": 15,
+        "historical_accuracy": 0.6666666666666666
+      },
+      "historical_exact_combination": {
+        "correct": 8,
+        "n": 12,
+        "historical_accuracy": 0.6666666666666666
+      },
+      "category": "BELOW_MODEL_BIN",
+      "team_character": {
+        "MIA": [
+          "HOT_STREAK: last10 9-1, W3, home W7"
+        ],
+        "WAS": [
+          "COLD_FORM: last10 3-7",
+          "LOSING_STREAK: L3"
+        ]
+      },
+      "analyst_reliability_note": "Positive form and availability, but historical band below expectation; not a guarantee."
+    },
+    {
+      "fixture": "CLE@CHI",
+      "tipoff_utc": "2026-12-04T01:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "CLE",
+      "win_probability": 0.5964017235344834,
+      "analyst_lean": "CHI",
+      "analyst_confidence": "LOW",
+      "relationship": "OPPOSE",
+      "bin": [
+        55,
+        60
+      ],
+      "historical_model_bin": {
+        "correct": 6,
+        "n": 13,
+        "historical_accuracy": 0.46153846153846156
+      },
+      "historical_agree_bin": null,
+      "historical_exact_combination": null,
+      "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+      "team_character": {
+        "CLE": [
+          "LOSING_STREAK: L4",
+          "COLD_FORM: last10 4-6",
+          "ROSTER_RISK: Mobley OUT Harden Q"
+        ],
+        "CHI": [
+          "HOT_STREAK: W4 last10 7-3",
+          "ROSTER_RISK: Powell Wilson OUT"
+        ]
+      },
+      "analyst_reliability_note": "Cleveland unreliable narrow favorite due to recent losing streak and key absence; Chicago lean low confidence."
+    },
+    {
+      "fixture": "UTA@POR",
+      "tipoff_utc": "2026-12-04T03:00:00Z",
+      "cohort": "REGULAR_NON_CUP",
+      "model_winner": "POR",
+      "win_probability": 0.8225099878711708,
+      "analyst_lean": "POR",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "AGREE",
+      "bin": [
+        80,
+        85
+      ],
+      "historical_model_bin": {
+        "correct": 11,
+        "n": 16,
+        "historical_accuracy": 0.6875
+      },
+      "historical_agree_bin": {
+        "correct": 10,
+        "n": 15,
+        "historical_accuracy": 0.6666666666666666
+      },
+      "historical_exact_combination": {
+        "correct": 8,
+        "n": 12,
+        "historical_accuracy": 0.6666666666666666
+      },
+      "category": "BELOW_MODEL_BIN",
+      "team_character": {
+        "POR": [
+          "ROSTER_RISK: Lillard Sharpe OUT",
+          "SPACING_RISK: 24.2% 3PT in 3 games without Lillard"
+        ],
+        "UTA": [
+          "ROSTER_CRISIS: Markkanen JJJ OUT",
+          "COLD_SEASON: 5-17; last10 4-6"
+        ]
+      },
+      "analyst_reliability_note": "Roster and spacing risk; caution despite model favorite."
+    }
+  ],
+  "guardrails": {
+    "model_unchanged": true,
+    "analyst_unchanged": true,
+    "cup_excluded": true,
+    "no_recalibration": true
+  }
+}
