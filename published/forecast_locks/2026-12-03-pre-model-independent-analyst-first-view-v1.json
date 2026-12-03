@@ -1,0 +1,123 @@
+{
+  "schema_version": "nba-analyst-independent-first-view-v1",
+  "status": "PRE_MODEL_SHADOW",
+  "nba_local_date": "2026-12-03",
+  "created_at_utc": "2026-12-03T20:36:31Z",
+  "model_outputs_not_consulted": true,
+  "historical_table_already_visible_not_used_for_selection": true,
+  "market_numbers_incidentally_visible_in_search_not_used": true,
+  "stats_as_of": "2026-12-02",
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_30PM.pdf",
+  "injury_caveat": "13:30 ET PDF indexed text; screenshots failed and 15:30 report inaccessible. No verified DARKO/rotation minutes, matchup Four Factors or final lineups.",
+  "schedule_source_urls": [
+    "https://www.nba.com/schedule/full-schedule",
+    "https://nbacalendar.com/schedule/2026-12-03/"
+  ],
+  "games": [
+    {
+      "away": "WAS",
+      "home": "MIA",
+      "tipoff_utc": "2026-12-04T00:30:00Z",
+      "lean": "MIA",
+      "confidence": "MEDIUM",
+      "reason": "MIA 9-1 last 10, 3 consecutive wins, 7 home wins; WAS 3-7 and 3 consecutive losses. Accepted 19/20 GP MIA ORtg114.49 vs WAS DRtg116.43. Giannis available per official 13:30 ET report.",
+      "counterargument": "WAS Davis and Trae are meaningful creators, Miami season defense 113.31 and high tempo; no verified matchup-specific on/off.",
+      "injuries": [
+        "MIA Giannis Antetokounmpo AVAILABLE",
+        "MIA Pelle Larsson AVAILABLE",
+        "WAS Justin Champagnie OUT",
+        "WAS Tristan Vukcevic OUT",
+        "WAS Jamir Watkins OUT"
+      ],
+      "team_character": {
+        "MIA": [
+          "HOT_STREAK: last10 9-1, W3, home W7"
+        ],
+        "WAS": [
+          "COLD_FORM: last10 3-7",
+          "LOSING_STREAK: L3"
+        ]
+      },
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_30PM.pdf",
+        "https://hoopsnightly.com/games/2026-12-03-was-at-mia",
+        "https://espntoday.pages.dev/nba/preview/_/gameId/401910086"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null
+    },
+    {
+      "away": "CLE",
+      "home": "CHI",
+      "tipoff_utc": "2026-12-04T01:00:00Z",
+      "lean": "CHI",
+      "confidence": "LOW",
+      "reason": "CHI 7-3 last10 W4 vs CLE 4-6 L4; CHI won Nov23 122-108, CLE Mobley OUT and Harden Q. Recent form and home support Chicago.",
+      "counterargument": "CHI Powell and Wilson OUT; accepted 20/21 GP Chicago DRtg115.39 vs CLE ORtg114.14. Mitchell and Allen remain; Harden may play.",
+      "injuries": [
+        "CLE Evan Mobley OUT",
+        "CLE James Harden QUESTIONABLE",
+        "CHI Norman Powell OUT",
+        "CHI Caleb Wilson OUT",
+        "CHI Leonard Miller AVAILABLE"
+      ],
+      "team_character": {
+        "CLE": [
+          "LOSING_STREAK: L4",
+          "COLD_FORM: last10 4-6",
+          "ROSTER_RISK: Mobley OUT Harden Q"
+        ],
+        "CHI": [
+          "HOT_STREAK: W4 last10 7-3",
+          "ROSTER_RISK: Powell Wilson OUT"
+        ]
+      },
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_30PM.pdf",
+        "https://www.reuters.com/sports/basketball/bulls-pit-4-game-winning-streak-against-cavs-4-game-slide--flm-2026-12-03/",
+        "https://abcnews.com/Sports/wireStory/chicago-faces-cleveland-aims-5th-straight-victory-138591205"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null
+    },
+    {
+      "away": "UTA",
+      "home": "POR",
+      "tipoff_utc": "2026-12-04T03:00:00Z",
+      "lean": "POR",
+      "confidence": "MEDIUM",
+      "reason": "POR 14-7 last10 6-4, UTA 5-17 last10 4-6. Accepted POR net +6.22 vs UTA -6.41 (21/22 GP). Markkanen and JJJ OUT. Portland won past five H2H.",
+      "counterargument": "Lillard and Sharpe OUT; POR 24.2% three-point shooting in 3 games without Lillard; lost to MIN, Utah rallied from 21 down vs GSW. Cup quarterfinal next game but no confirmed rest plan.",
+      "injuries": [
+        "UTA Lauri Markkanen OUT",
+        "UTA Jaren Jackson Jr. OUT",
+        "UTA Josh Green OUT",
+        "UTA Svi Mykhailiuk OUT",
+        "POR Damian Lillard OUT",
+        "POR Shaedon Sharpe OUT",
+        "POR Robert Williams III QUESTIONABLE"
+      ],
+      "team_character": {
+        "POR": [
+          "ROSTER_RISK: Lillard Sharpe OUT",
+          "SPACING_RISK: 24.2% 3PT in 3 games without Lillard"
+        ],
+        "UTA": [
+          "ROSTER_CRISIS: Markkanen JJJ OUT",
+          "COLD_SEASON: 5-17; last10 4-6"
+        ]
+      },
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_30PM.pdf",
+        "https://www.reuters.com/sports/basketball/trail-blazers-seeking-spacing-without-damian-lillard-take-jazz--flm-2026-12-03/",
+        "https://www.statmuse.com/nba/game/12-3-2026-por-vs-uta-78901",
+        "https://blog.statsbench.com/jazz-vs-trail-blazers-prediction-props-2026-12-03/"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null
+    }
+  ]
+}
