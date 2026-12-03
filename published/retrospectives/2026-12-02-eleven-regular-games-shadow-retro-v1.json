@@ -1,0 +1,752 @@
+{
+  "schema_version": "nba-shadow-postgame-retrospective-v1",
+  "status": "APPEND_ONLY_POSTGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-02",
+  "created_at_utc": "2026-12-03T07:21:00Z",
+  "timestamp_note": "User request timestamp; GitHub commit authoritative for persistence.",
+  "original_forecast": "published/forecast_locks/2026-12-02-eleven-regular-games-frozen-model-c-shadow-v1.json",
+  "original_first_view": "published/forecast_locks/2026-12-02-pre-model-independent-analyst-first-view-v1.json",
+  "historical_lock": "published/forecast_locks/2026-12-02-historical-performance-refinement-v1.json",
+  "original_blob_shas": [
+    "80f58ae3e6bc8a16679960d2c15558bcf82b728c",
+    "9ad10479a5fdc1ec8ea9eba38b789b549db5473a",
+    "78bf18b6dab0c111ef87db6f62895e5264fefacc"
+  ],
+  "original_forecast_commit": "64bab9e3b32815f54f3106d693c10f14523f4d02",
+  "original_first_view_commit": "d16883660be4f13bccde699897553acd8e038953",
+  "original_snapshot_sha256": "451a839b1c53149c1b1aa4530441d0a836602158be93333ce20abcde2002cfc3",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "partial_context": "published/context_notes/2026-12-02-partial-postgame-review-v1.json",
+  "scope": {
+    "regular": 11,
+    "cup": 0
+  },
+  "source_verification": "All 11 scores match NBA schedule results feed supplied in current session and dated secondary recaps/score threads. Regulation supported by indexed quarter tables or recaps; some direct box-score pages failed, so not a full independent raw box-stat audit. Original pretip timestamps and unchanged analyst decisions checked; no reexecution. Market unverified and excluded.",
+  "source_urls": [
+    "https://www.youtube.com/watch?v=IfBvcM7jbu8",
+    "https://www.reddit.com/r/NBALiveScores/comments/1yaurpd/nba_megathread_wednesday_december_2/",
+    "https://www.reddit.com/r/nba/comments/1ybdj63/game_thread_denver_nuggets_118_vs_philadelphia/",
+    "https://www.detroitbadboys.com/detroit-pistons-game-day/51654/pistons-vs-grizzlies-final-score-detroit-outduels-memphis-in-sloppy-slugfest",
+    "https://www.reddit.com/r/NBAScoreboard/comments/1yb5npl/game_thread_memphis_grizzlies_157_vs_detroit/",
+    "https://www.reuters.com/sports/basketball/balanced-effort-leads-celtics-past-hornets-second-straight-win--flm-2026-12-03/",
+    "https://www.netsdaily.com/nets-scores-results/116937/nets-vs-thunder-119-111-mikel-brown-jr-michael-porter-jr",
+    "https://www.reddit.com/r/nba/comments/1ybjmr9/post_game_thread_the_brooklyn_nets_615_defeat_the/",
+    "https://www.reuters.com/sports/basketball/shorthanded-pacers-pull-away-hawks-second-half--flm-2026-12-03/",
+    "https://www.reuters.com/sports/basketball/luka-doncic-delivers-45-point-triple-double-lakers-rally-past-pelicans--flm-2026-12-03/",
+    "https://www.reddit.com/r/nba/comments/1ybey79/game_thread_los_angeles_lakers_165_vs_new_orleans/",
+    "https://www.brewhoop.com/bucks-scores-results/83239/milwaukee-vs-new-york-knicks-final-score-recap-kelel-ware-tyler-herro-kyle-kuzma",
+    "https://www.reuters.com/sports/basketball/improving-bucks-hand-knicks-fourth-straight-loss--flm-2026-12-03/",
+    "https://www.reddit.com/r/nba/comments/1ybey5q/game_thread_new_york_knicks_129_vs_milwaukee/",
+    "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64294/mavericks-vs-magic-recap-1-thing-from-dallas-embarrassing-104-96-loss-to-orlando",
+    "https://www.reddit.com/r/OrlandoMagic/comments/1ybdjiv/game_thread_orlando_magic_910_vs_dallas_mavericks/",
+    "https://www.reuters.com/sports/basketball/victor-wembanyama-dylan-harper-combine-65-points-spurs-top-raptors--flm-2026-12-03/",
+    "https://www.reddit.com/r/nba/comments/1ybjmwz/post_game_thread_the_san_antonio_spurs_185_defeat/",
+    "https://www.reuters.com/sports/basketball/suns-snap-4-game-skid-with-sixth-straight-defeat-kings--flm-2026-12-03/",
+    "https://www.reddit.com/r/nba/comments/1ybgco1/game_thread_sacramento_kings_218_vs_phoenix_suns/",
+    "https://www.reddit.com/r/nba/comments/1ybmhe2/post_game_thread_the_minnesota_timberwolves_176/"
+  ],
+  "metrics": {
+    "model_c": {
+      "n": 11,
+      "correct": 7,
+      "accuracy": 0.6363636363636364,
+      "home_win_brier": 0.25920604815750453,
+      "margin_mae": 9.63201488166422,
+      "total_mae": 15.140359282128918,
+      "signed_total_actual_minus_expected": -1.8044186127263437
+    },
+    "analyst": {
+      "n": 11,
+      "model_correct": 7,
+      "analyst_selected": 11,
+      "analyst_correct": 5,
+      "coverage": 1,
+      "by_confidence": {
+        "LOW": {
+          "n": 6,
+          "model_correct": 3,
+          "analyst_selected": 6,
+          "analyst_correct": 2
+        },
+        "MEDIUM": {
+          "n": 5,
+          "model_correct": 4,
+          "analyst_selected": 5,
+          "analyst_correct": 3
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 9,
+          "model_correct": 5,
+          "analyst_selected": 9,
+          "analyst_correct": 5
+        },
+        "OPPOSE": {
+          "n": 2,
+          "model_correct": 2,
+          "analyst_selected": 2,
+          "analyst_correct": 0
+        },
+        "ABSTAIN": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "historical": {
+      "top1": {
+        "n": 1,
+        "model_correct": 1,
+        "analyst_selected": 1,
+        "analyst_correct": 1
+      },
+      "top2": {
+        "n": 2,
+        "model_correct": 1,
+        "analyst_selected": 2,
+        "analyst_correct": 1
+      },
+      "top3": {
+        "n": 3,
+        "model_correct": 2,
+        "analyst_selected": 3,
+        "analyst_correct": 2
+      },
+      "remaining": {
+        "n": 5,
+        "model_correct": 2,
+        "analyst_selected": 5,
+        "analyst_correct": 2
+      },
+      "all_ranked": {
+        "n": 8,
+        "model_correct": 4,
+        "analyst_selected": 8,
+        "analyst_correct": 4
+      }
+    },
+    "market": {
+      "n": 0,
+      "grade": "N/A"
+    }
+  },
+  "games": [
+    {
+      "fixture": "DEN@PHI",
+      "away": "DEN",
+      "home": "PHI",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 103,
+      "home_score": 119,
+      "overtime_periods": 0,
+      "actual_winner": "PHI",
+      "actual_home_margin": 16,
+      "actual_full_game_total": 222,
+      "source_urls": [
+        "https://www.youtube.com/watch?v=IfBvcM7jbu8",
+        "https://www.reddit.com/r/NBALiveScores/comments/1yaurpd/nba_megathread_wednesday_december_2/",
+        "https://www.reddit.com/r/nba/comments/1ybdj63/game_thread_denver_nuggets_118_vs_philadelphia/"
+      ],
+      "model_c": {
+        "predicted_winner": "PHI",
+        "win_probability": 0.5494873078225904,
+        "home_win_probability": 0.5494873078225904,
+        "probability_bin_lower_pct": 50,
+        "expected_home_margin": 1.5432239103516632,
+        "expected_full_game_total": 231.85509146704723,
+        "winner_correct": true,
+        "home_win_brier": 0.20296168581293744,
+        "margin_absolute_error": 14.456776089648336,
+        "total_absolute_error": 9.855091467047231,
+        "signed_total_actual_minus_expected": -9.855091467047231
+      },
+      "analyst": {
+        "locked_lean": "DEN",
+        "confidence": "MEDIUM",
+        "relationship": "OPPOSE",
+        "correct": false,
+        "pretip_rationale": "PHI Embiid and Brown OUT, James doubtful, second of back-to-back; Denver creation/interior advantage.",
+        "pretip_counterargument": "PHI season defense 111.30 vs DEN 113.35, home; Maxey remains a creator."
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "MEM@DET",
+      "away": "MEM",
+      "home": "DET",
+      "tipoff_utc": "2026-12-03T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 89,
+      "home_score": 97,
+      "overtime_periods": 0,
+      "actual_winner": "DET",
+      "actual_home_margin": 8,
+      "actual_full_game_total": 186,
+      "source_urls": [
+        "https://www.detroitbadboys.com/detroit-pistons-game-day/51654/pistons-vs-grizzlies-final-score-detroit-outduels-memphis-in-sloppy-slugfest",
+        "https://www.reddit.com/r/NBALiveScores/comments/1yaurpd/nba_megathread_wednesday_december_2/",
+        "https://www.reddit.com/r/NBAScoreboard/comments/1yb5npl/game_thread_memphis_grizzlies_157_vs_detroit/"
+      ],
+      "model_c": {
+        "predicted_winner": "DET",
+        "win_probability": 0.6576666575837913,
+        "home_win_probability": 0.6576666575837913,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 5.073485706597291,
+        "expected_full_game_total": 222.6822500674423,
+        "winner_correct": true,
+        "home_win_brier": 0.11719211732985321,
+        "margin_absolute_error": 2.9265142934027093,
+        "total_absolute_error": 36.68225006744231,
+        "signed_total_actual_minus_expected": -36.68225006744231
+      },
+      "analyst": {
+        "locked_lean": "MEM",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": false,
+        "pretip_rationale": "DET Cade and Duren OUT; MEM offense 116.29 vs DET 111.73; creation advantage.",
+        "pretip_counterargument": "DET defense 105.29 and home, MEM back-to-back, Grant/Boozer OUT."
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "CHA@BOS",
+      "away": "CHA",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-03T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 99,
+      "home_score": 105,
+      "overtime_periods": 0,
+      "actual_winner": "BOS",
+      "actual_home_margin": 6,
+      "actual_full_game_total": 204,
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/balanced-effort-leads-celtics-past-hornets-second-straight-win--flm-2026-12-03/",
+        "https://www.reddit.com/r/NBALiveScores/comments/1yaurpd/nba_megathread_wednesday_december_2/"
+      ],
+      "model_c": {
+        "predicted_winner": "BOS",
+        "win_probability": 0.8212029043121395,
+        "home_win_probability": 0.8212029043121395,
+        "probability_bin_lower_pct": 80,
+        "expected_home_margin": 11.846326095205917,
+        "expected_full_game_total": 214.3098919447834,
+        "winner_correct": true,
+        "home_win_brier": 0.031968401426413946,
+        "margin_absolute_error": 5.846326095205917,
+        "total_absolute_error": 10.309891944783402,
+        "signed_total_actual_minus_expected": -10.309891944783402
+      },
+      "analyst": {
+        "locked_lean": "BOS",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "BOS defense 103.95 vs CHA 113.93, CHA offense 106.12; Knueppel and Schroder OUT.",
+        "pretip_counterargument": "CHA slow 97.92 possessions limits separation; Boston 99.19 pace."
+      },
+      "historical": {
+        "rank": 6,
+        "exact_combination": {
+          "correct": 7,
+          "n": 11,
+          "historical_accuracy": 0.6363636363636364
+        },
+        "category": "BELOW_MODEL_BIN",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "BKN@OKC",
+      "away": "BKN",
+      "home": "OKC",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 119,
+      "home_score": 111,
+      "overtime_periods": 0,
+      "actual_winner": "BKN",
+      "actual_home_margin": -8,
+      "actual_full_game_total": 230,
+      "source_urls": [
+        "https://www.netsdaily.com/nets-scores-results/116937/nets-vs-thunder-119-111-mikel-brown-jr-michael-porter-jr",
+        "https://www.reddit.com/r/nba/comments/1ybjmr9/post_game_thread_the_brooklyn_nets_615_defeat_the/"
+      ],
+      "model_c": {
+        "predicted_winner": "OKC",
+        "win_probability": 0.8599750683948197,
+        "home_win_probability": 0.8599750683948197,
+        "probability_bin_lower_pct": 85,
+        "expected_home_margin": 14.104166386090839,
+        "expected_full_game_total": 224.16336462255802,
+        "winner_correct": false,
+        "home_win_brier": 0.7395571182606749,
+        "margin_absolute_error": 22.10416638609084,
+        "total_absolute_error": 5.836635377441979,
+        "signed_total_actual_minus_expected": 5.836635377441979
+      },
+      "analyst": {
+        "locked_lean": "OKC",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "BKN defense 117.23 vs OKC 109.13; home favors OKC.",
+        "pretip_counterargument": "OKC Holmgren, Jalen Williams, Wallace OUT; offense 111.28 not dominant."
+      },
+      "historical": {
+        "rank": 4,
+        "exact_combination": {
+          "correct": 2,
+          "n": 3,
+          "historical_accuracy": 0.6666666666666666
+        },
+        "category": "BELOW_MODEL_BIN",
+        "correct": false
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "IND@ATL",
+      "away": "IND",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 127,
+      "home_score": 119,
+      "overtime_periods": 0,
+      "actual_winner": "IND",
+      "actual_home_margin": -8,
+      "actual_full_game_total": 246,
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/shorthanded-pacers-pull-away-hawks-second-half--flm-2026-12-03/",
+        "https://www.reddit.com/r/NBALiveScores/comments/1yaurpd/nba_megathread_wednesday_december_2/"
+      ],
+      "model_c": {
+        "predicted_winner": "ATL",
+        "win_probability": 0.7627496143041087,
+        "home_win_probability": 0.7627496143041087,
+        "probability_bin_lower_pct": 75,
+        "expected_home_margin": 9.07453837167368,
+        "expected_full_game_total": 226.01999352742288,
+        "winner_correct": false,
+        "home_win_brier": 0.5817869741210666,
+        "margin_absolute_error": 17.074538371673682,
+        "total_absolute_error": 19.980006472577116,
+        "signed_total_actual_minus_expected": 19.980006472577116
+      },
+      "analyst": {
+        "locked_lean": "ATL",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "ATL defense 106.32 vs IND 111.76; home; IND offense 108.58.",
+        "pretip_counterargument": "ATL McCollum OUT; Indiana full latest report not inspected; no closing lineup evidence."
+      },
+      "historical": {
+        "rank": 5,
+        "exact_combination": {
+          "correct": 2,
+          "n": 3,
+          "historical_accuracy": 0.6666666666666666
+        },
+        "category": "BELOW_MODEL_BIN",
+        "correct": false
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "LAL@NOP",
+      "away": "LAL",
+      "home": "NOP",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 129,
+      "home_score": 123,
+      "overtime_periods": 0,
+      "actual_winner": "LAL",
+      "actual_home_margin": -6,
+      "actual_full_game_total": 252,
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/luka-doncic-delivers-45-point-triple-double-lakers-rally-past-pelicans--flm-2026-12-03/",
+        "https://www.reddit.com/r/nba/comments/1ybey79/game_thread_los_angeles_lakers_165_vs_new_orleans/"
+      ],
+      "model_c": {
+        "predicted_winner": "LAL",
+        "win_probability": 0.7179303978614682,
+        "home_win_probability": 0.2820696021385318,
+        "probability_bin_lower_pct": 70,
+        "expected_home_margin": -7.259380214592372,
+        "expected_full_game_total": 234.1065111099691,
+        "winner_correct": true,
+        "home_win_brier": 0.07956326045058965,
+        "margin_absolute_error": 1.2593802145923716,
+        "total_absolute_error": 17.89348889003091,
+        "signed_total_actual_minus_expected": 17.89348889003091
+      },
+      "analyst": {
+        "locked_lean": "LAL",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "LAL offense 114.86 vs NOP defense 115.43; NOP Jones, Murray, Mathurin OUT; weakened perimeter defense and creation.",
+        "pretip_counterargument": "NOP high pace 104.46 and Murphy probable; road variance."
+      },
+      "historical": {
+        "rank": 1,
+        "exact_combination": {
+          "correct": 3,
+          "n": 3,
+          "historical_accuracy": 1
+        },
+        "category": "HIGH_OBSERVED_ACCURACY",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "NYK@MIL",
+      "away": "NYK",
+      "home": "MIL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 103,
+      "home_score": 114,
+      "overtime_periods": 0,
+      "actual_winner": "MIL",
+      "actual_home_margin": 11,
+      "actual_full_game_total": 217,
+      "source_urls": [
+        "https://www.brewhoop.com/bucks-scores-results/83239/milwaukee-vs-new-york-knicks-final-score-recap-kelel-ware-tyler-herro-kyle-kuzma",
+        "https://www.reddit.com/r/NBALiveScores/comments/1yaurpd/nba_megathread_wednesday_december_2/",
+        "https://www.reuters.com/sports/basketball/improving-bucks-hand-knicks-fourth-straight-loss--flm-2026-12-03/",
+        "https://www.reddit.com/r/nba/comments/1ybey5q/game_thread_new_york_knicks_129_vs_milwaukee/"
+      ],
+      "model_c": {
+        "predicted_winner": "NYK",
+        "win_probability": 0.7894659537754363,
+        "home_win_probability": 0.2105340462245638,
+        "probability_bin_lower_pct": 75,
+        "expected_home_margin": -10.27038941343418,
+        "expected_full_game_total": 222.45273593811882,
+        "winner_correct": false,
+        "home_win_brier": 0.6232564921705592,
+        "margin_absolute_error": 21.27038941343418,
+        "total_absolute_error": 5.4527359381188205,
+        "signed_total_actual_minus_expected": -5.4527359381188205
+      },
+      "analyst": {
+        "locked_lean": "NYK",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "MIL defense 117.06 and offense 106.71 vs NYK defense 106.97; Turner OUT.",
+        "pretip_counterargument": "NYK Hart questionable, Drummond OUT, back-to-back away."
+      },
+      "historical": {
+        "rank": 2,
+        "exact_combination": {
+          "correct": 2,
+          "n": 2,
+          "historical_accuracy": 1
+        },
+        "category": "VERY_SMALL_SAMPLE",
+        "correct": false
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "ORL@DAL",
+      "away": "ORL",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 104,
+      "home_score": 96,
+      "overtime_periods": 0,
+      "actual_winner": "ORL",
+      "actual_home_margin": -8,
+      "actual_full_game_total": 200,
+      "source_urls": [
+        "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64294/mavericks-vs-magic-recap-1-thing-from-dallas-embarrassing-104-96-loss-to-orlando",
+        "https://www.reddit.com/r/NBALiveScores/comments/1yaurpd/nba_megathread_wednesday_december_2/",
+        "https://www.reddit.com/r/OrlandoMagic/comments/1ybdjiv/game_thread_orlando_magic_910_vs_dallas_mavericks/"
+      ],
+      "model_c": {
+        "predicted_winner": "DAL",
+        "win_probability": 0.564034899025769,
+        "home_win_probability": 0.564034899025769,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": 2.0013319916298724,
+        "expected_full_game_total": 221.36344358012494,
+        "winner_correct": false,
+        "home_win_brier": 0.31813536731900943,
+        "margin_absolute_error": 10.001331991629872,
+        "total_absolute_error": 21.363443580124937,
+        "signed_total_actual_minus_expected": -21.363443580124937
+      },
+      "analyst": {
+        "locked_lean": "DAL",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "ORL offense 108.45, Banchero OUT; DAL home and defense 110.51.",
+        "pretip_counterargument": "DAL Lively OUT; modest offense 110.44, Orlando defensive 111.62 not huge mismatch."
+      },
+      "historical": {
+        "rank": 8,
+        "exact_combination": {
+          "correct": 1,
+          "n": 3,
+          "historical_accuracy": 0.3333333333333333
+        },
+        "category": "WEAK_OBSERVED_ACCURACY",
+        "correct": false
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "TOR@SAS",
+      "away": "TOR",
+      "home": "SAS",
+      "tipoff_utc": "2026-12-03T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 109,
+      "home_score": 120,
+      "overtime_periods": 0,
+      "actual_winner": "SAS",
+      "actual_home_margin": 11,
+      "actual_full_game_total": 229,
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/victor-wembanyama-dylan-harper-combine-65-points-spurs-top-raptors--flm-2026-12-03/",
+        "https://www.reddit.com/r/nba/comments/1ybjmwz/post_game_thread_the_san_antonio_spurs_185_defeat/"
+      ],
+      "model_c": {
+        "predicted_winner": "SAS",
+        "win_probability": 0.7746454537567984,
+        "home_win_probability": 0.7746454537567984,
+        "probability_bin_lower_pct": 75,
+        "expected_home_margin": 9.594517499254174,
+        "expected_full_game_total": 223.11151206844303,
+        "winner_correct": true,
+        "home_win_brier": 0.05078467151247929,
+        "margin_absolute_error": 1.4054825007458263,
+        "total_absolute_error": 5.888487931556966,
+        "signed_total_actual_minus_expected": 5.888487931556966
+      },
+      "analyst": {
+        "locked_lean": "SAS",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "SAS net +11.21; TOR +1.09 and back-to-back, Barrett Leonard Quickley OUT, Barnes Q; Wembanyama expected back Reuters.",
+        "pretip_counterargument": "SAS Castle OUT, Champagnie Q; Toronto offense 112.75."
+      },
+      "historical": {
+        "rank": 3,
+        "exact_combination": {
+          "correct": 2,
+          "n": 2,
+          "historical_accuracy": 1
+        },
+        "category": "VERY_SMALL_SAMPLE",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "SAC@PHX",
+      "away": "SAC",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-03T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 101,
+      "home_score": 116,
+      "overtime_periods": 0,
+      "actual_winner": "PHX",
+      "actual_home_margin": 15,
+      "actual_full_game_total": 217,
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/suns-snap-4-game-skid-with-sixth-straight-defeat-kings--flm-2026-12-03/",
+        "https://www.reddit.com/r/nba/comments/1ybgco1/game_thread_sacramento_kings_218_vs_phoenix_suns/"
+      ],
+      "model_c": {
+        "predicted_winner": "PHX",
+        "win_probability": 0.8109143491504172,
+        "home_win_probability": 0.8109143491504172,
+        "probability_bin_lower_pct": 80,
+        "expected_home_margin": 11.313607259204552,
+        "expected_full_game_total": 226.53286542418724,
+        "winner_correct": true,
+        "home_win_brier": 0.03575338335721035,
+        "margin_absolute_error": 3.6863927407954478,
+        "total_absolute_error": 9.532865424187236,
+        "signed_total_actual_minus_expected": -9.532865424187236
+      },
+      "analyst": {
+        "locked_lean": "PHX",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "SAC offense 104.67, defense 117.25; LaVine OUT, PHX home.",
+        "pretip_counterargument": "PHX back-to-back and team report not submitted; net -2.22 not dominant."
+      },
+      "historical": {
+        "rank": 7,
+        "exact_combination": {
+          "correct": 1,
+          "n": 2,
+          "historical_accuracy": 0.5
+        },
+        "category": "VERY_SMALL_SAMPLE",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "MIN@LAC",
+      "away": "MIN",
+      "home": "LAC",
+      "tipoff_utc": "2026-12-03T03:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 124,
+      "home_score": 122,
+      "overtime_periods": 0,
+      "actual_winner": "MIN",
+      "actual_home_margin": -2,
+      "actual_full_game_total": 246,
+      "source_urls": [
+        "https://www.reuters.com/sports/basketball/suns-snap-4-game-skid-with-sixth-straight-defeat-kings--flm-2026-12-03/",
+        "https://www.reddit.com/r/nba/comments/1ybmhe2/post_game_thread_the_minnesota_timberwolves_176/"
+      ],
+      "model_c": {
+        "predicted_winner": "MIN",
+        "win_probability": 0.7348452188404748,
+        "home_win_probability": 0.2651547811595251,
+        "probability_bin_lower_pct": 70,
+        "expected_home_margin": -7.920865601087248,
+        "expected_full_game_total": 222.25094498989282,
+        "winner_correct": true,
+        "home_win_brier": 0.07030705797175565,
+        "margin_absolute_error": 5.920865601087248,
+        "total_absolute_error": 23.749055010107185,
+        "signed_total_actual_minus_expected": 23.749055010107185
+      },
+      "analyst": {
+        "locked_lean": "MIN",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "MIN defense 102.70 vs LAC 113.71, offense 112.43 vs 107.76; substantial season gap.",
+        "pretip_counterargument": "Both played last night; latest report not submitted for both; cannot assume star availability."
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    }
+  ],
+  "review": [
+    "OKC largest margin miss (22.10 points); pretip injuries in original lock, last 10 record 3-7 both OKC and BKN from dated StatMuse preview, OKC won previous meeting Nov30 109-101 after trailing by 20. Prior-year team efficiency shrinkage and absence of recent-form/lineup features plausibly delay adaptation; not proof of causation. OKC 21 accepted GP: current efficiency weight 21/41, prior blend 20/41, direct team-specific prior 10/41; previous league also enters center. Research-only hypothesis: evaluate form/availability drift and out-of-sample performance without changing frozen model.",
+    "NYK second largest margin miss: Milwaukee 114-103, third straight win; NYK back-to-back risk was prelocked; cannot isolate fatigue.",
+    "ATL third largest margin miss: Indiana 127-119; opponent latest injury report was incomplete at lock. Avoid claiming unsupported causal mechanism.",
+    "MIN won 124-122 after trailing by 24; Bones Hyland 32 and winning basket with 0.6 seconds remaining, first 70–75 AGREE_LOW observation. Source: Reuters Dec3. No postgame reclassification.",
+    "Prior partial record retained; no O/U grading, no market backfill."
+  ],
+  "research_sources": [
+    "https://www.statmuse.com/nba/game/12-2-2026-bkn-at-okc-78894",
+    "https://www.nba.com/game/0022600314?cp1=web&cp2=scorestrip&cp3=%7Bcp_3%7D&cp4=%7Bcp_4%7D&howToWatch=false&ko_click_id=ko_aenb204ykp0fct01a",
+    "https://www.reuters.com/sports/basketball/improving-bucks-hand-knicks-fourth-straight-loss--flm-2026-12-03/"
+  ],
+  "guardrails": {
+    "model_unchanged": true,
+    "old_locks_unchanged": true,
+    "production_pointer_untouched": true,
+    "market_backfill": false,
+    "cup_regular_separate": true,
+    "historical_rates_not_probabilities": true
+  }
+}
