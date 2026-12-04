@@ -1,0 +1,313 @@
+{
+  "schema_version": "nba-historical-performance-refinement-v1",
+  "status": "PRETIP_DESCRIPTIVE_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-04",
+  "created_at_utc": "2026-12-04T20:07:34Z",
+  "source_path": "published/historical_performance/2026-12-03-competition-split-v1.json",
+  "source_blob_sha": "ad1ca4604e0ac11cfa0b04bbe670ae505f407672",
+  "source_cutoff": "2026-12-03",
+  "source_cohort": "NBA_CUP",
+  "source_cohort_totals": [
+    [
+      25,
+      41
+    ],
+    [
+      19,
+      24
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      8,
+      10
+    ]
+  ],
+  "source_bins": {
+    "50": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "55": [
+      [
+        1,
+        5
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "60": [
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "65": [
+      [
+        5,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "70": [
+      [
+        6,
+        11
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "75": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "80": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "85": [
+      [
+        3,
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "90": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "95": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "stage_limitation": "41 prior Cup observations are group play; no knockout-specific sample. Descriptive only.",
+  "baseline_lock": "published/forecast_locks/2026-12-04-two-cup-quarterfinals-frozen-model-c-shadow-v1.json",
+  "baseline_commit": "e2ce154ad668b607e0798ddd3a8f402378098b64",
+  "ranking_rule": "Exact observed rate descending, n descending, model p descending. No normal-season fallback.",
+  "ranking": [
+    "SAS@DAL"
+  ],
+  "games": [
+    {
+      "fixture": "PHI@ATL",
+      "tipoff_utc": "2026-12-05T00:00:00Z",
+      "cohort": "NBA_CUP",
+      "cup_stage": "QUARTERFINAL",
+      "model_winner": "ATL",
+      "win_probability": 0.6056982833523695,
+      "analyst_lean": "PHI",
+      "analyst_confidence": "LOW",
+      "relationship": "OPPOSE",
+      "bin": [
+        60,
+        65
+      ],
+      "historical_model_bin": {
+        "correct": 4,
+        "n": 7,
+        "historical_accuracy": 0.5714285714285714
+      },
+      "historical_agree_bin": null,
+      "historical_exact_combination": null,
+      "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+      "team_character": {
+        "PHI": [
+          "HOT_FORM: 8-2 last10, W2",
+          "ROAD_STRENGTH: 8-2 away",
+          "ROSTER_RISK: Brown OUT"
+        ],
+        "ATL": [
+          "FORM_COOLING: 6-4 last10, L2",
+          "RESILIENT_OPPONENT: home, defense/transition",
+          "ROSTER_RISK: McCollum OUT"
+        ]
+      }
+    },
+    {
+      "fixture": "SAS@DAL",
+      "tipoff_utc": "2026-12-05T02:30:00Z",
+      "cohort": "NBA_CUP",
+      "cup_stage": "QUARTERFINAL",
+      "model_winner": "SAS",
+      "win_probability": 0.7494556165982931,
+      "analyst_lean": "SAS",
+      "analyst_confidence": "MEDIUM",
+      "relationship": "AGREE",
+      "bin": [
+        70,
+        75
+      ],
+      "historical_model_bin": {
+        "correct": 6,
+        "n": 11,
+        "historical_accuracy": 0.5454545454545454
+      },
+      "historical_agree_bin": {
+        "correct": 5,
+        "n": 8,
+        "historical_accuracy": 0.625
+      },
+      "historical_exact_combination": {
+        "correct": 3,
+        "n": 4,
+        "historical_accuracy": 0.75
+      },
+      "category": "POSITIVE_OBSERVED_ACCURACY",
+      "team_character": {
+        "SAS": [
+          "STRONG_FORM: 7-3 last10",
+          "ROSTER_RECOVERY: Wembanyama back Dec2, not listed today"
+        ],
+        "DAL": [
+          "FORM_COOLING: 5-5 last10 L2",
+          "CUP_RESILIENCE: 4-0 group +40",
+          "INTERIOR_DEPTH_RISK: Lively OUT"
+        ]
+      }
+    }
+  ],
+  "market_audit": {
+    "status": "MARKET_NOT_VERIFIED",
+    "captured_at_utc": "2026-12-04T20:07:34Z",
+    "source_urls": [
+      "https://1xbet.mobi/en/line/basketball/13589-nba",
+      "https://www.lunosport.com/nba/odds/2026-12-04",
+      "https://bucketsandspreads.com/",
+      "https://www.sbgglobal.eu/sports-betting-live-lines/basketball/nba/"
+    ],
+    "reason": "Direct pages stale July/Summer League or inaccessible; indexed snippets insufficient to authenticate both current paired prices and OT scope. No eligible O/U selections."
+  },
+  "guardrails": {
+    "model_unchanged": true,
+    "analyst_unchanged": true,
+    "regular_excluded": true,
+    "no_recalibration": true
+  }
+}
