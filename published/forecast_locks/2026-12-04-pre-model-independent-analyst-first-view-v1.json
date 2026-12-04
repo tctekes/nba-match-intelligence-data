@@ -1,0 +1,106 @@
+{
+  "schema_version": "nba-analyst-independent-first-view-v1",
+  "status": "PRE_MODEL_SHADOW",
+  "nba_local_date": "2026-12-04",
+  "created_at_utc": "2026-12-04T20:04:12Z",
+  "model_outputs_not_consulted": true,
+  "historical_table_already_visible_not_used_for_selection": true,
+  "market_numbers_incidentally_visible_in_search_not_used": true,
+  "stats_as_of": "2026-12-02",
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_12_15PM.pdf",
+  "injury_caveat": "12:15 ET report indexed text; screenshots failed, later report access failed. NOT LISTED not confirmed starting lineup. DPM/minutes and detailed Four Factors unverified.",
+  "schedule_source_urls": [
+    "https://www.nba.com/game/phi-vs-atl-0022601202",
+    "https://www.nba.com/game/sas-vs-dal-0022601203"
+  ],
+  "games": [
+    {
+      "away": "PHI",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-05T00:00:00Z",
+      "lean": "PHI",
+      "confidence": "LOW",
+      "reason": "PHI 18-5, last10 8-2, W2, road 8-2; Embiid and James off report; Atlanta 13-8, last10 6-4 L2, McCollum OUT. PHI 13-0 in clutch games per dated preview (small outcome sample, possessions not verified). More halfcourt creation options.",
+      "counterargument": "ATL home, accepted Dec2 snapshot defense 107.43 vs PHI 110.88; Atlanta faster pace 104.66 vs 100.76, transition and turnover pressure. Brown and Wade OUT; ATL won last documented meeting March 7 125-116. No guaranteed clutch extrapolation.",
+      "injuries": [
+        "PHI Jaylen Brown OUT",
+        "PHI Dean Wade OUT",
+        "PHI Ariel Hukporti OUT",
+        "PHI Joel Embiid NOT LISTED",
+        "PHI LeBron James NOT LISTED",
+        "ATL CJ McCollum OUT",
+        "ATL Mouhamed Gueye OUT",
+        "ATL Asa Newell OUT",
+        "ATL Henri Veesaar OUT"
+      ],
+      "team_character": {
+        "PHI": [
+          "HOT_FORM: 8-2 last10, W2",
+          "ROAD_STRENGTH: 8-2 away",
+          "ROSTER_RISK: Brown OUT"
+        ],
+        "ATL": [
+          "FORM_COOLING: 6-4 last10, L2",
+          "RESILIENT_OPPONENT: home, defense/transition",
+          "ROSTER_RISK: McCollum OUT"
+        ]
+      },
+      "cup_context_source_url": "https://www.nba.com/game/phi-vs-atl-0022601202",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_12_15PM.pdf",
+        "https://hoopsnightly.com/games/2026-12-04-phi-at-atl",
+        "https://www.libertyballers.com/76ers-game-previews/103391/philadelphia-76ers-sixers-face-atlanta-hawks-nba-cup-quarterfinals",
+        "https://www.nbcsports.com/nba/news/nba-cup-knockout-round-preview-analysis-breaking-down-wembanyamas-spurs-vs-flaggs-mavericks-more",
+        "https://www.nba.com/game/phi-vs-atl-0022601202"
+      ],
+      "is_nba_cup": true,
+      "cup_stage": "QUARTERFINAL",
+      "cup_group": null,
+      "cup_stakes_known_pretip": "Single elimination; winner advances to semifinals. No group point differential incentive."
+    },
+    {
+      "away": "SAS",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-05T02:30:00Z",
+      "lean": "SAS",
+      "confidence": "MEDIUM",
+      "reason": "SAS 18-5, last10 7-3, W1; accepted Dec2 snapshot net +11.20 vs DAL -0.45; Wembanyama off report, Lively OUT; Spurs won both season meetings, including 112-111 on Nov4 and 122-106 Oct24. Interior mismatch and strong season defense.",
+      "counterargument": "Dallas 4-0 Cup group winner +40, home, Flagg/Irving active expected; Nov4 only one-point loss despite Wembanyama 52/24/8. DAL last10 5-5, L2; playoff-like knockout motivation both teams, not numerical correction.",
+      "injuries": [
+        "SAS Tobias Harris OUT",
+        "SAS Jayden Quaintance OUT",
+        "SAS Victor Wembanyama NOT LISTED",
+        "DAL Dereck Lively II OUT",
+        "DAL Tobi Lawal QUESTIONABLE",
+        "DAL Caleb Martin DOUBTFUL",
+        "DAL Marcus Sasser DOUBTFUL",
+        "DAL Tarik Biberovic OUT",
+        "DAL Sergio de Larrea OUT"
+      ],
+      "team_character": {
+        "SAS": [
+          "STRONG_FORM: 7-3 last10",
+          "ROSTER_RECOVERY: Wembanyama back Dec2, not listed today"
+        ],
+        "DAL": [
+          "FORM_COOLING: 5-5 last10 L2",
+          "CUP_RESILIENCE: 4-0 group +40",
+          "INTERIOR_DEPTH_RISK: Lively OUT"
+        ]
+      },
+      "cup_context_source_url": "https://www.nba.com/game/sas-vs-dal-0022601203",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_12_15PM.pdf",
+        "https://hoopsnightly.com/games/2026-12-04-sas-at-dal",
+        "https://espntoday.pages.dev/nba/preview/_/gameId/401909451",
+        "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64337/mavericks-vs-spurs-preview-dallas-hosts-san-antonio-nba-cup-quarterfinals-cooper-flagg-kyrie-irving-victor-wembanyama",
+        "https://www.nba.com/news/emirates-nba-cup-live-updates-november-27",
+        "https://www.ultimatenba.com/en/games/standings/nba-cup/"
+      ],
+      "is_nba_cup": true,
+      "cup_stage": "QUARTERFINAL",
+      "cup_group": null,
+      "cup_stakes_known_pretip": "Single elimination; winner advances to semifinals. No group point differential incentive."
+    }
+  ]
+}
