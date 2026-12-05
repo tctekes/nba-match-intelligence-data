@@ -1,0 +1,274 @@
+{
+  "schema_version": "nba-shadow-postgame-retrospective-v1",
+  "status": "APPEND_ONLY_POSTGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-04",
+  "created_at_utc": "2026-12-05T08:09:00Z",
+  "timestamp_note": "User request time; GitHub commit authoritative for persistence.",
+  "original_forecast": "published/forecast_locks/2026-12-04-two-cup-quarterfinals-frozen-model-c-shadow-v1.json",
+  "original_first_view": "published/forecast_locks/2026-12-04-pre-model-independent-analyst-first-view-v1.json",
+  "historical_lock": "published/forecast_locks/2026-12-04-historical-performance-refinement-v1.json",
+  "original_blob_shas": [
+    "85c3e7b837ee34091162e62ae12c1a094693aab8",
+    "4cc37fc3214811c8e50818502f33db1d2551ced1",
+    "2e71b316d0ca02c144a935c09a159de4f6c9dd41"
+  ],
+  "original_forecast_commit": "e2ce154ad668b607e0798ddd3a8f402378098b64",
+  "original_first_view_commit": "9004aecef3eb3b7c278990e1f98c693c61415f0f",
+  "original_snapshot_sha256": "8b6c7590c9406bf424da737eeade71fe20c51c3db42b6cd4633379e2b05d060b",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "regular": 0,
+    "cup": 2,
+    "cup_stage": "QUARTERFINAL"
+  },
+  "source_verification": "Both NBA final game summaries and RealGM agree on scores; four quarter scores sum to finals. NBA live blog contains a conflicting 126-122 subheading for SAS-DAL; official final box lines and independent RealGM confirm 129-122. Original pretip injury entries and ordering checked, no fresh inference or injury re-audit.",
+  "metrics": {
+    "model_c": {
+      "n": 2,
+      "correct": 2,
+      "accuracy": 1,
+      "home_win_brier": 0.10912316590270488,
+      "margin_mae": 3.589318970645221,
+      "total_mae": 24.61921811190544,
+      "signed_total_actual_minus_expected": 2.9736217216060368
+    },
+    "analyst": {
+      "n": 2,
+      "model_correct": 2,
+      "analyst_selected": 2,
+      "analyst_correct": 1,
+      "coverage": 1,
+      "by_confidence": {
+        "LOW": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 0
+        },
+        "MEDIUM": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 1
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 1
+        },
+        "OPPOSE": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 0
+        },
+        "ABSTAIN": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "historical": {
+      "top1": {
+        "n": 1,
+        "model_correct": 1,
+        "analyst_selected": 1,
+        "analyst_correct": 1
+      },
+      "all_ranked": {
+        "n": 1,
+        "model_correct": 1,
+        "analyst_selected": 1,
+        "analyst_correct": 1
+      }
+    },
+    "market": {
+      "n": 0,
+      "grade": "N/A"
+    }
+  },
+  "games": [
+    {
+      "fixture": "PHI@ATL",
+      "away": "PHI",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-05T00:00:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "QUARTERFINAL",
+      "final_status": "FINAL",
+      "away_score": 98,
+      "home_score": 107,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          28,
+          31,
+          23,
+          16
+        ],
+        [
+          28,
+          23,
+          26,
+          30
+        ]
+      ],
+      "actual_winner": "ATL",
+      "actual_home_margin": 9,
+      "actual_full_game_total": 205,
+      "source_urls": [
+        "https://www.nba.com/game/phi-vs-atl-0022601202?howToWatch=true%5C",
+        "https://basketball.realgm.com/nba/scores/2026-12-04/All",
+        "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4"
+      ],
+      "model_c": {
+        "predicted_winner": "ATL",
+        "win_probability": 0.6056982833523695,
+        "home_win_probability": 0.6056982833523695,
+        "probability_bin_lower_pct": 60,
+        "expected_home_margin": 3.3356235183552743,
+        "expected_full_game_total": 226.6455963902994,
+        "winner_correct": true,
+        "home_win_brier": 0.15547384375126827,
+        "margin_absolute_error": 5.664376481644726,
+        "total_absolute_error": 21.645596390299403,
+        "signed_total_actual_minus_expected": -21.645596390299403
+      },
+      "analyst": {
+        "locked_lean": "PHI",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": false,
+        "pretip_rationale": "PHI 18-5, last10 8-2, W2, road 8-2; Embiid and James off report; Atlanta 13-8, last10 6-4 L2, McCollum OUT. PHI 13-0 in clutch games per dated preview (small outcome sample, possessions not verified). More halfcourt creation options.",
+        "pretip_counterargument": "ATL home, accepted Dec2 snapshot defense 107.43 vs PHI 110.88; Atlanta faster pace 104.66 vs 100.76, transition and turnover pressure. Brown and Wade OUT; ATL won last documented meeting March 7 125-116. No guaranteed clutch extrapolation.",
+        "team_character": {
+          "PHI": [
+            "HOT_FORM: 8-2 last10, W2",
+            "ROAD_STRENGTH: 8-2 away",
+            "ROSTER_RISK: Brown OUT"
+          ],
+          "ATL": [
+            "FORM_COOLING: 6-4 last10, L2",
+            "RESILIENT_OPPONENT: home, defense/transition",
+            "ROSTER_RISK: McCollum OUT"
+          ]
+        }
+      },
+      "historical": {
+        "rank": null,
+        "exact_combination": null,
+        "category": "INSUFFICIENT_OR_NOT_APPLICABLE",
+        "correct": null
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    },
+    {
+      "fixture": "SAS@DAL",
+      "away": "SAS",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-05T02:30:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "QUARTERFINAL",
+      "final_status": "FINAL",
+      "away_score": 129,
+      "home_score": 122,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          34,
+          29,
+          37,
+          29
+        ],
+        [
+          33,
+          15,
+          38,
+          36
+        ]
+      ],
+      "actual_winner": "SAS",
+      "actual_home_margin": -7,
+      "actual_full_game_total": 251,
+      "source_urls": [
+        "https://www.nba.com/game/sas-vs-dal-0022601203?howToWatch=true%5C",
+        "https://basketball.realgm.com/nba/scores/2026-12-04/All",
+        "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4"
+      ],
+      "model_c": {
+        "predicted_winner": "SAS",
+        "win_probability": 0.7494556165982931,
+        "home_win_probability": 0.25054438340170687,
+        "probability_bin_lower_pct": 70,
+        "expected_home_margin": -8.514261459645716,
+        "expected_full_game_total": 223.40716016648852,
+        "winner_correct": true,
+        "home_win_brier": 0.06277248805414148,
+        "margin_absolute_error": 1.5142614596457165,
+        "total_absolute_error": 27.592839833511476,
+        "signed_total_actual_minus_expected": 27.592839833511476
+      },
+      "analyst": {
+        "locked_lean": "SAS",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "SAS 18-5, last10 7-3, W1; accepted Dec2 snapshot net +11.20 vs DAL -0.45; Wembanyama off report, Lively OUT; Spurs won both season meetings, including 112-111 on Nov4 and 122-106 Oct24. Interior mismatch and strong season defense.",
+        "pretip_counterargument": "Dallas 4-0 Cup group winner +40, home, Flagg/Irving active expected; Nov4 only one-point loss despite Wembanyama 52/24/8. DAL last10 5-5, L2; playoff-like knockout motivation both teams, not numerical correction.",
+        "team_character": {
+          "SAS": [
+            "STRONG_FORM: 7-3 last10",
+            "ROSTER_RECOVERY: Wembanyama back Dec2, not listed today"
+          ],
+          "DAL": [
+            "FORM_COOLING: 5-5 last10 L2",
+            "CUP_RESILIENCE: 4-0 group +40",
+            "INTERIOR_DEPTH_RISK: Lively OUT"
+          ]
+        }
+      },
+      "historical": {
+        "rank": 1,
+        "exact_combination": {
+          "correct": 3,
+          "n": 4,
+          "historical_accuracy": 0.75
+        },
+        "category": "POSITIVE_OBSERVED_ACCURACY",
+        "correct": true
+      },
+      "market": {
+        "status": "MARKET_NOT_VERIFIED",
+        "grade": "N/A"
+      }
+    }
+  ],
+  "review": [
+    "Atlanta won 107-98 after trailing 82-77 entering Q4, won Q4 30-16. Aaron Wiggins 18 in Q4, Jalen Johnson 23; LeBron 28 and Embiid 9 assists per recaps. Locked Atlanta defense and resilience counterargument mattered; Philadelphia form and returning creators did not suffice. No claim of causal proof. Analyst opposition wrong.",
+    "San Antonio won 129-122, margin 7 vs forecast 8.51. Wembanyama 40, Harper 31, Fox 19/10/13; Dallas Flagg 38, Gafford 32, Dallas recovered to tie 108. Dallas resistance warning meaningful despite SAS win. Cup group strength did not ensure victory.",
+    "Chat-only pretip discussion of knockout scoring favored lower total particularly PHI-ATL, not a verified market selection or new model. Actual totals 205 and 251, mean 228; deviations -21.65 and +27.59. Opposite signs and tiny sample do not support automatic Cup under adjustment. No formal O/U grading. Prior chat arithmetic for 16 team group games under 230 should be 13/16 (three >=230); Atlanta points conceded mean 110, all unchanged."
+  ],
+  "guardrails": {
+    "model_unchanged": true,
+    "old_locks_unchanged": true,
+    "production_pointer_untouched": true,
+    "market_backfill": false,
+    "cup_regular_separate": true,
+    "historical_rates_not_probabilities": true
+  }
+}
