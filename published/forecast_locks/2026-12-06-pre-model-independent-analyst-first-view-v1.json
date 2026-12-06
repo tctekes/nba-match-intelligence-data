@@ -1,0 +1,200 @@
+{
+  "schema_version": "nba-analyst-independent-first-view-v1",
+  "status": "PRE_MODEL_SHADOW",
+  "nba_local_date": "2026-12-06",
+  "created_at_utc": "2026-12-06T18:35:44.061Z",
+  "model_outputs_not_consulted": true,
+  "market_used_for_selection": false,
+  "market_incidental_search_exposure": "An incidental external Lakers spread search snippet was returned; prices were not collected or used for this first view.",
+  "stats_as_of": "2026-12-05",
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_15PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-06T18:15:00Z",
+  "injury_caveat": "Status as published; not listed does not confirm active or starters. Detailed replacement minutes and DPM were not independently obtained.",
+  "schedule_source_urls": [
+    "https://www.nba.com/game/phx-vs-hou-0022601205",
+    "https://www.nba.com/game/mil-vs-uta-0022601206",
+    "https://www.nba.com/game/orl-vs-cle-0022601207",
+    "https://www.nba.com/game/was-vs-nyk-0022601208",
+    "https://www.nba.com/game/lac-vs-min-0022601209",
+    "https://www.nba.com/game/lal-vs-okc-0022601210",
+    "https://www.nba.com/game/sac-vs-den-0022601211"
+  ],
+  "games": [
+    {
+      "away": "PHX",
+      "home": "HOU",
+      "tipoff_utc": "2026-12-06T20:30:00Z",
+      "id": "0022601205",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/phx-vs-hou-0022601205",
+      "lean": "HOU",
+      "confidence": "HIGH",
+      "reason": "Houston 12–1 evinde, son 10’da 8–2 ve 5 maçlık galibiyet serisinde. Phoenix’te Mark Williams OUT, Dejounte Murray QUESTIONABLE. Eksik pivot, Phoenix’in içeride Houston hücumunu karşılama işini zorlaştırabilir. Accepted 5 Dec candidate has Houston 119.1 points per 100 possessions over 22 games.",
+      "counterargument": "Tari Eason QUESTIONABLE. Phoenix’in dış şutu ve olası Murray dönüşü farkı daraltabilir.",
+      "team_character": [
+        "HOU: son 10 8–2, W5",
+        "PHX: son 10 5–5"
+      ],
+      "source_urls": [
+        "https://flashsportapp.com/en/basketball/nba/standings/",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_15PM.pdf",
+        "https://www.nba.com/game/phx-vs-hou-0022601205",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-05-accepted-4e79cd993f21.json"
+      ]
+    },
+    {
+      "away": "MIL",
+      "home": "UTA",
+      "tipoff_utc": "2026-12-06T22:00:00Z",
+      "id": "0022601206",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/mil-vs-uta-0022601206",
+      "lean": "MIL",
+      "confidence": "LOW",
+      "reason": "Milwaukee üç maçtır kazanıyor. Utah’ta Lauri Markkanen ve Jaren Jackson Jr. OUT; birlikte yokluklarında Jazz’ın ön alan skoru zayıflıyor.",
+      "counterargument": "Myles Turner OUT, Milwaukee deplasmanda 1–9. Sezon boyu iki takım da 5–18; güçlü favori çıkmıyor. Milwaukee season defense allowed 116.6 per 100 over 23 accepted games.",
+      "team_character": [
+        "MIL: W3, deplasman 1–9",
+        "UTA: 5–18, ev 2–10"
+      ],
+      "source_urls": [
+        "https://scoreprob.com/basketball/nba/standings",
+        "https://flashsportapp.com/en/basketball/nba/standings/",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_15PM.pdf",
+        "https://www.nba.com/game/mil-vs-uta-0022601206",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-05-accepted-4e79cd993f21.json"
+      ]
+    },
+    {
+      "away": "ORL",
+      "home": "CLE",
+      "tipoff_utc": "2026-12-06T23:00:00Z",
+      "id": "0022601207",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/orl-vs-cle-0022601207",
+      "lean": "ORL",
+      "confidence": "LOW",
+      "reason": "Orlando 9–4 deplasmanda ve son 10’da 7–3. Cleveland’da Evan Mobley OUT, Jarrett Allen QUESTIONABLE; Allen da yoksa pota savunması ve ribaund rotasyonu incelir.",
+      "counterargument": "Paolo Banchero OUT; Orlando’nun yarı saha skor üretimi için önemli kayıp. Allen oynarsa Orlando’ya verdiğim küçük avantaj azalır.",
+      "team_character": [
+        "ORL: son 10 7–3, W3",
+        "CLE: son 10 4–6"
+      ],
+      "source_urls": [
+        "https://scoreprob.com/basketball/nba/standings",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_15PM.pdf",
+        "https://www.nba.com/game/orl-vs-cle-0022601207",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-05-accepted-4e79cd993f21.json"
+      ]
+    },
+    {
+      "away": "WAS",
+      "home": "NYK",
+      "tipoff_utc": "2026-12-06T23:00:00Z",
+      "id": "0022601208",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/was-vs-nyk-0022601208",
+      "lean": "NYK",
+      "confidence": "MEDIUM",
+      "reason": "New York 7–5 evinde, Washington 4–8 deplasmanda. Washington’da Deandre Ayton ve Tristan Vukcevic OUT; pota altı rotasyonu daralıyor. The accepted Washington sample allowed 116.4 per 100 possessions over 21 games.",
+      "counterargument": "Knicks dört maçtır kaybediyor, OG Anunoby QUESTIONABLE. New York tarafındayım, rahat galibiyet beklentisi düşük.",
+      "team_character": [
+        "NYK: L4, kırılgan favori",
+        "WAS: L4"
+      ],
+      "source_urls": [
+        "https://scoreprob.com/basketball/nba/standings",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_15PM.pdf",
+        "https://www.nba.com/game/was-vs-nyk-0022601208",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-05-accepted-4e79cd993f21.json"
+      ]
+    },
+    {
+      "away": "LAC",
+      "home": "MIN",
+      "tipoff_utc": "2026-12-07T00:00:00Z",
+      "id": "0022601209",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/lac-vs-min-0022601209",
+      "lean": "MIN",
+      "confidence": "LOW",
+      "reason": "Clippers deplasmanda 1–10. Minnesota evinde 9–4 ve üç maçtır kazanıyor; takımın sezon boyu savunması bu eşleşmede ev sahibini az farkla öne koyuyor. Minnesota conceded 103.4 points per 100 possessions over 23 accepted games.",
+      "counterargument": "Anthony Edwards ve LaMelo Ball kesin yok, Jaden McDaniels QUESTIONABLE. Minnesota’nın top yönlendirme ve kendi şutunu yaratma seçenekleri daralıyor; sezon formunu kadroya doğrudan taşımıyorum.",
+      "team_character": [
+        "MIN: son 10 8–2, W3; kırılgan favori",
+        "LAC: deplasman 1–10"
+      ],
+      "source_urls": [
+        "https://flashsportapp.com/en/basketball/nba/standings/",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_15PM.pdf",
+        "https://www.nba.com/game/lac-vs-min-0022601209",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-05-accepted-4e79cd993f21.json"
+      ]
+    },
+    {
+      "away": "LAL",
+      "home": "OKC",
+      "tipoff_utc": "2026-12-07T00:00:00Z",
+      "id": "0022601210",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/lal-vs-okc-0022601210",
+      "lean": "LAL",
+      "confidence": "MEDIUM",
+      "reason": "Lakers deplasmanda 9–3, OKC son 10’da 3–7. Holmgren, Jalen Williams ve Cason Wallace OUT. OKC hem ikinci hücum yaratıcısını hem pota korumasını hem de dış savunma rotasyonundan bir oyuncuyu kaybediyor.",
+      "counterargument": "OKC evinde 6–3. Gilgeous-Alexander resmî raporda listelenmiyor; tek başına yarı saha hücumunu ayakta tutabilir, ilk beş henüz teyitli değil.",
+      "team_character": [
+        "LAL: son 10 7–3, deplasman 9–3",
+        "OKC: son 10 3–7"
+      ],
+      "source_urls": [
+        "https://flashsportapp.com/en/basketball/nba/standings/",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_15PM.pdf",
+        "https://www.nba.com/game/lal-vs-okc-0022601210",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-05-accepted-4e79cd993f21.json"
+      ]
+    },
+    {
+      "away": "SAC",
+      "home": "DEN",
+      "tipoff_utc": "2026-12-07T02:00:00Z",
+      "id": "0022601211",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/sac-vs-den-0022601211",
+      "lean": "DEN",
+      "confidence": "HIGH",
+      "reason": "Sacramento 2–19, deplasmanda 1–7 ve beş maçtır kaybediyor. Zach LaVine OUT; Kings’in skor yaratma seçenekleri azalıyor. Sacramento allowed 117.1 per 100 possessions over 21 accepted games.",
+      "counterargument": "Denver üç maçtır kaybediyor ve evde 4–4. Kazanan tarafında daha netim; Denver’ın mevcut formu rahat maç varsayımını zayıflatıyor.",
+      "team_character": [
+        "DEN: L3",
+        "SAC: son 10 1–9, L5"
+      ],
+      "source_urls": [
+        "https://flashsportapp.com/en/basketball/nba/standings/",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_15PM.pdf",
+        "https://www.nba.com/game/sac-vs-den-0022601211",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-05-accepted-4e79cd993f21.json"
+      ]
+    }
+  ]
+}
