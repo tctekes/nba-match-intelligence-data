@@ -1,0 +1,234 @@
+{
+  "accepted_games": 335,
+  "bsl_completed_games": 336,
+  "core_fields_verified_per_team": 8,
+  "data_provenance": {
+    "boxscorelab_games_sha256": "af215c20ad96be03bdfca08a6e484dcc34a2026699cefce9ca8de1fca7adae96",
+    "boxscorelab_standings_sha256": "32264e656e21d80cfbf30c10c8842786cfc1991b9f8c27d0345df9032db8eacb",
+    "fallback": {
+      "fallback_source_shas": {},
+      "recovered": 0,
+      "source": "BoxScore Lab complete"
+    },
+    "fallback_limitations": "ESPN team turnovers verified against ESPN live, while player turnovers and seven other inputs are independently checked against NBA Stats release",
+    "independent_checks": "ESPN completed game dates, scores and eight live team box fields",
+    "source": "BoxScore Lab (CC BY 4.0) plus independently cross-checked complete-game release fallback"
+  },
+  "data_through_nba_date": "2026-12-06",
+  "excluded_game_receipts": [
+    {
+      "date": "2026-10-30",
+      "espn_game_id": "401909277",
+      "mismatches": {
+        "CHA": {
+          "turnovers": {
+            "bsl": 12,
+            "espn": 13
+          }
+        }
+      },
+      "teams": [
+        "CHA",
+        "WAS"
+      ]
+    }
+  ],
+  "excluded_games": 1,
+  "fallback_completed_games": 0,
+  "generated_at_utc": "2026-12-07T18:39:32.700871+00:00",
+  "independent_box_team_rows_checked": 672,
+  "metric_definitions": {
+    "drtg": "arithmetic mean of per-game 100*opp_points/P",
+    "gp": "accepted games per team",
+    "ortg": "arithmetic mean of per-game 100*points/P",
+    "pace": "arithmetic mean full-game P including OT",
+    "possessions": "P=0.5*sum_for_2_teams(FGA+0.44*FTA-OREB+TOV)"
+  },
+  "model": "Frozen Model C v0.1 (no parameter changes)",
+  "publication_status": "ACCEPTED_GAMES_EXPERIMENTAL_NOT_PRODUCTION",
+  "raw_completed_games": 336,
+  "schema_version": "nba-model-c-accepted-candidate-v1",
+  "season": "2026-27",
+  "teams": {
+    "ATL": {
+      "drtg": 106.9203345364824,
+      "n": 22,
+      "ortg": 110.35209689919652,
+      "pace": 104.2118181818182
+    },
+    "BKN": {
+      "drtg": 116.85953295790213,
+      "n": 21,
+      "ortg": 109.34145554067102,
+      "pace": 101.08
+    },
+    "BOS": {
+      "drtg": 104.01186932277511,
+      "n": 23,
+      "ortg": 112.36275537626004,
+      "pace": 98.96173913043476
+    },
+    "CHA": {
+      "drtg": 113.66414058887061,
+      "n": 19,
+      "ortg": 105.93846193547932,
+      "pace": 97.83578947368422
+    },
+    "CHI": {
+      "drtg": 115.21219722230254,
+      "n": 21,
+      "ortg": 110.17246473079861,
+      "pace": 105.21333333333334
+    },
+    "CLE": {
+      "drtg": 114.67741203995298,
+      "n": 23,
+      "ortg": 113.78353996816932,
+      "pace": 102.34434782608696
+    },
+    "DAL": {
+      "drtg": 111.05392697287738,
+      "n": 22,
+      "ortg": 110.3073536475713,
+      "pace": 101.51363636363637
+    },
+    "DEN": {
+      "drtg": 113.14955927082623,
+      "n": 21,
+      "ortg": 112.63367870257865,
+      "pace": 101.20380952380954
+    },
+    "DET": {
+      "drtg": 105.97310790180846,
+      "n": 22,
+      "ortg": 110.90811398301807,
+      "pace": 100.0381818181818
+    },
+    "GSW": {
+      "drtg": 110.56691769159404,
+      "n": 21,
+      "ortg": 109.7509114108859,
+      "pace": 101.10095238095238
+    },
+    "HOU": {
+      "drtg": 109.78580718447141,
+      "n": 23,
+      "ortg": 119.1835987413344,
+      "pace": 99.34347826086955
+    },
+    "IND": {
+      "drtg": 112.00139638869405,
+      "n": 22,
+      "ortg": 109.32339774156313,
+      "pace": 102.56363636363635
+    },
+    "LAC": {
+      "drtg": 113.60305474496923,
+      "n": 22,
+      "ortg": 108.05476859047161,
+      "pace": 101.1618181818182
+    },
+    "LAL": {
+      "drtg": 109.63646928631886,
+      "n": 23,
+      "ortg": 115.14943979951377,
+      "pace": 101.77478260869565
+    },
+    "MEM": {
+      "drtg": 107.72946535890192,
+      "n": 24,
+      "ortg": 114.86077376896664,
+      "pace": 100.66583333333334
+    },
+    "MIA": {
+      "drtg": 112.4476108616788,
+      "n": 21,
+      "ortg": 113.9229536897585,
+      "pace": 104.48095238095237
+    },
+    "MIL": {
+      "drtg": 117.18009096609184,
+      "n": 24,
+      "ortg": 107.79134937595784,
+      "pace": 102.11666666666667
+    },
+    "MIN": {
+      "drtg": 103.39603590991679,
+      "n": 24,
+      "ortg": 112.43540242786649,
+      "pace": 102.83750000000002
+    },
+    "NOP": {
+      "drtg": 115.64340626018085,
+      "n": 23,
+      "ortg": 109.06394204787958,
+      "pace": 104.5791304347826
+    },
+    "NYK": {
+      "drtg": 107.69340299152854,
+      "n": 23,
+      "ortg": 110.92704549402384,
+      "pace": 98.87130434782607
+    },
+    "OKC": {
+      "drtg": 109.79230736074634,
+      "n": 23,
+      "ortg": 111.23613903086981,
+      "pace": 101.22782608695655
+    },
+    "ORL": {
+      "drtg": 110.70136812659149,
+      "n": 21,
+      "ortg": 109.37476768147445,
+      "pace": 99.08380952380953
+    },
+    "PHI": {
+      "drtg": 110.89504475154855,
+      "n": 24,
+      "ortg": 112.32085877952858,
+      "pace": 100.56749999999998
+    },
+    "PHX": {
+      "drtg": 112.92460799073757,
+      "n": 22,
+      "ortg": 111.07543193727746,
+      "pace": 100.93363636363637
+    },
+    "POR": {
+      "drtg": 107.02183309873695,
+      "n": 23,
+      "ortg": 112.4397411184831,
+      "pace": 102.1208695652174
+    },
+    "SAC": {
+      "drtg": 117.17095228712591,
+      "n": 22,
+      "ortg": 104.45761443610535,
+      "pace": 101.56363636363636
+    },
+    "SAS": {
+      "drtg": 106.05662043298253,
+      "n": 24,
+      "ortg": 116.32514700924031,
+      "pace": 101.33416666666669
+    },
+    "TOR": {
+      "drtg": 112.0053524676089,
+      "n": 21,
+      "ortg": 112.52581271231657,
+      "pace": 100.00571428571428
+    },
+    "UTA": {
+      "drtg": 112.13182197993827,
+      "n": 24,
+      "ortg": 106.97550363915941,
+      "pace": 102.42666666666666
+    },
+    "WAS": {
+      "drtg": 116.30387277141234,
+      "n": 22,
+      "ortg": 109.17312972166734,
+      "pace": 101.42636363636365
+    }
+  }
+}
