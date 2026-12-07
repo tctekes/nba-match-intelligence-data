@@ -1,0 +1,117 @@
+{
+  "schema_version": "nba-analyst-independent-first-view-v1",
+  "status": "PRE_MODEL_SHADOW",
+  "nba_local_date": "2026-12-07",
+  "created_at_utc": "2026-12-07T18:41:22.011Z",
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-07T18:00:00Z",
+  "injury_caveat": "Official 13:00 ET PDF confirmed. Direct attempts for later editions failed. DPM and exact replacement minutes not verified.",
+  "model_outputs_not_consulted": true,
+  "market_used_for_selection": false,
+  "market_incidental_search_exposure": "Search result snippets for team context incidentally contained market material. No price fields entered the first view or frozen model.",
+  "stats_as_of": "2026-12-06",
+  "schedule_source_urls": [
+    "https://www.nba.com/game/mia-vs-ind-0022601212",
+    "https://www.nba.com/game/cha-vs-tor-0022601213",
+    "https://www.nba.com/game/bkn-vs-chi-0022601214",
+    "https://www.nba.com/game/gsw-vs-nop-0022601215"
+  ],
+  "games": [
+    {
+      "fixture_id": "0022601212",
+      "away": "MIA",
+      "home": "IND",
+      "tipoff_utc": "2026-12-08T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/mia-vs-ind-0022601212",
+      "lean": "MIA",
+      "confidence": "MEDIUM",
+      "reason": "Miami 9–1 son 10, deplasmanda 6–4. Adebayo’nun pası ve pota çevresinde bitiriciliği yarı saha hücumunun dayanaklarından. Önceki maçta 23 sayı, 13 ribaund ve 9 asist üretti.",
+      "counterargument": "Giannis şüpheli ve Indiana iki maçtır kazanıyor. Giannis oynayamazsa Miami’nin potaya baskısı azalabilir ve kazanan tercihi yeniden değerlendirilir.",
+      "team_character": [
+        "MIA 14–7 · son 10 9–1 · 4 galibiyet",
+        "IND 8–14 · son 10 4–6 · 2 galibiyet"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+        "https://theboard.30loops.com/nba/scores/2026-12-07",
+        "https://www.nba.com/game/mia-vs-ind-0022601212?lid=fliffwmwqnsu"
+      ]
+    },
+    {
+      "fixture_id": "0022601213",
+      "away": "CHA",
+      "home": "TOR",
+      "tipoff_utc": "2026-12-08T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/cha-vs-tor-0022601213",
+      "lean": "TOR",
+      "confidence": "MEDIUM",
+      "reason": "Charlotte deplasmanda 1–8 ve son 10 maçta 2–8. Knueppel kesin yok, Coby White şüpheli. Scottie Barnes son 10’da 22,4 sayı ortalamasıyla Toronto’ya set hücumunda daha güvenilir bir seçenek sunuyor.",
+      "counterargument": "Toronto son 10’da 3–7, evinde 4–7. Kawhi kesin yok ve Barrett şüpheli. Charlotte son 10’da 46 ribaund ortalamasıyla Toronto’nun 39,8’inin üstünde; hücum ribaundu üstünlüğünü bu toplamdan varsaymıyorum.",
+      "team_character": [
+        "CHA 5–15 · son 10 2–8 · deplasmanda 1–8",
+        "TOR 8–13 · son 10 3–7 · 2 mağlubiyet"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+        "https://theboard.30loops.com/nba/scores/2026-12-07",
+        "https://newsespn.pages.dev/nba/preview/_/gameId/401937104"
+      ]
+    },
+    {
+      "fixture_id": "0022601214",
+      "away": "BKN",
+      "home": "CHI",
+      "tipoff_utc": "2026-12-08T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/bkn-vs-chi-0022601214",
+      "lean": "CHI",
+      "confidence": "LOW",
+      "reason": "Chicago son 10’da 6–4 ve maç başına 117,2 sayı üretti. Brooklyn aynı dönemde 121,3 sayı yedi. Giddey’nin oyun kuruculuğu ile Buzelis’in skor katkısı Chicago’ya yarı sahada avantaj sağlıyor.",
+      "counterargument": "Chicago evinde 4–7, Norman Powell ve Caleb Wilson kesin yok. Julius Randle son 10 maçta 24,3 sayı ortalamasında. Önceki 30 farkı tek maç örneklemi olarak görüyorum.",
+      "team_character": [
+        "BKN 6–15 · son 10 3–7",
+        "CHI 8–13 · son 10 6–4"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+        "https://theboard.30loops.com/nba/scores/2026-12-07",
+        "https://newsespn.pages.dev/nba/preview/_/gameId/401937105"
+      ]
+    },
+    {
+      "fixture_id": "0022601215",
+      "away": "GSW",
+      "home": "NOP",
+      "tipoff_utc": "2026-12-08T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/game/gsw-vs-nop-0022601215",
+      "lean": "NOP",
+      "confidence": "LOW",
+      "reason": "Golden State deplasmanda 2–8 ve dışarıda üst üste altı yenilgi aldı. Zion maç başına 22,5 sayı ve %60,5 saha içi isabetle potaya doğrudan baskı kuruyor. Curry şüpheli, Butler kesin yok.",
+      "counterargument": "New Orleans da son 10’da 3–7, evinde 4–9; Mathurin kesin yok. Golden State beş günlük aradan geliyor ve Curry oynarsa dış şut tehdidi dengeyi değiştirebilir. Bu sezonki iki eşleşmeyi farklı sahalarda birer kez kazandılar.",
+      "team_character": [
+        "GSW 11–10 · son 10 3–7 · deplasmanda 6 mağlubiyet",
+        "NOP 7–16 · son 10 3–7"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+        "https://theboard.30loops.com/nba/scores/2026-12-07",
+        "https://www.nba.com/warriors/news/gameday-preview-20261207"
+      ]
+    }
+  ]
+}
