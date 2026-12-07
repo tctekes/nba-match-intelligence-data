@@ -1,0 +1,359 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T18:42:03.088325+00:00",
+  "lock_record_assembled_at_utc": "2026-12-07T18:43:19.295Z",
+  "first_analyst_path": "published/forecast_locks/2026-12-07-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "c7c4bd6eadb588fb5ddf0f1d61033c1c7b291e96",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "current_snapshot_path": "published/accepted_candidates/2026-12-06-accepted-68144534acb5.json",
+  "current_snapshot_sha256": "68144534acb5ff64864b37275a6ce1168d1d3d1ca99d789f5d593e041018116f",
+  "data_through_nba_date": "2026-12-06",
+  "raw_completed_games": 336,
+  "accepted_games": 335,
+  "excluded_games": 1,
+  "verified_team_count": 30,
+  "accepted_gp_sum": 670,
+  "independent_box_team_rows_checked": 672,
+  "core_fields_verified_per_team": 8,
+  "fallback_completed_games": 0,
+  "daily_recovery_run_id": 47893176440,
+  "daily_recovery_status": "SUCCESS",
+  "production_pointer_advanced": false,
+  "model_execution": "Original frozen Python predict_html; exact SHA-256 for model, params and raw data; self-test 8/8. All computations frozen before dedicated market capture.",
+  "schedule_source_urls": [
+    "https://www.nba.com/game/mia-vs-ind-0022601212",
+    "https://www.nba.com/game/cha-vs-tor-0022601213",
+    "https://www.nba.com/game/bkn-vs-chi-0022601214",
+    "https://www.nba.com/game/gsw-vs-nop-0022601215"
+  ],
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-07T18:30:00Z",
+  "injury_caveat": "Independent first view used the 13:00 ET report. At 13:30 ET Egor Demin is available. Other cited material statuses still match. DPM and exact substitute minutes not verified.",
+  "history": {
+    "source_path": "published/historical_performance/2026-12-06-competition-split-v1.json",
+    "source_blob_sha": "f3338d251480931a68a6be27da5041f5f81a71c3",
+    "through_nba_local_date": "2026-12-06",
+    "cohort": "REGULAR_NON_CUP",
+    "n": 99
+  },
+  "market_note": "Four direct verified 1xBet display main lines marked Including Overtime with paired decimal odds.",
+  "games": [
+    {
+      "away": "MIA",
+      "home": "IND",
+      "fixture_id": "0022601212",
+      "tipoff_utc": "2026-12-08T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/game/mia-vs-ind-0022601212",
+      "cup_context_checked_at_utc": "2026-12-07T18:41:22.011Z",
+      "neutral_venue": false,
+      "home_win_probability": 0.39321839678041404,
+      "predicted_winner": "MIA",
+      "win_probability": 0.606781603219586,
+      "expected_home_margin": -3.3708875261179463,
+      "expected_full_game_total": 233.66817692834482,
+      "analyst_lean": {
+        "team": "MIA",
+        "confidence": "MEDIUM",
+        "rationale": "Miami 9–1 son 10, deplasmanda 6–4. Adebayo’nun pası ve pota çevresinde bitiriciliği yarı saha hücumunun dayanaklarından. Önceki maçta 23 sayı, 13 ribaund ve 9 asist üretti.",
+        "counterargument": "Giannis şüpheli ve Indiana iki maçtır kazanıyor. Giannis oynayamazsa Miami’nin potaya baskısı azalabilir ve kazanan tercihi yeniden değerlendirilir.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+          "https://theboard.30loops.com/nba/scores/2026-12-07",
+          "https://www.nba.com/game/mia-vs-ind-0022601212?lid=fliffwmwqnsu",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-07T18:41:22.011Z"
+      },
+      "team_character": [
+        "MIA 14–7 · son 10 9–1 · 4 galibiyet",
+        "IND 8–14 · son 10 4–6 · 2 galibiyet"
+      ],
+      "injury_flags": [
+        "Giannis QUESTIONABLE",
+        "Pelle Larsson PROBABLE",
+        "IND Ben Sheppard OUT"
+      ],
+      "historical_context": {
+        "bin_lower_pct": 60,
+        "model_hits": [
+          8,
+          13
+        ],
+        "all_agree": [
+          5,
+          6
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          2
+        ],
+        "relationship": "AGREE"
+      },
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "1xBet (1xbet.mobi)",
+      "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+      "market_captured_at_utc": "2026-12-07T18:42:17.231Z",
+      "market_line": 235.5,
+      "over_decimal": 1.915,
+      "under_decimal": 1.945,
+      "delta": -1.8318230716551795,
+      "raw_direction": "UNDER",
+      "selected_direction": "UNDER",
+      "ou_confidence": "LOW",
+      "selection_rule_version": "nba-ou-reviewed-direction-v0.2",
+      "analyst_review": {
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "rationale": "Giannis’in şüpheli statüsü Miami’nin potaya baskısı ve serbest atış üretimi için belirsizlik. 235,5 çıtası modelin 233,67 toplamının üzerinde. Miami 21 maçta 104,5 ve Indiana 22 maçta 102,6 tahmini pozisyon oynadı; tempo ve Giannis’in oynaması Üst riskini açık tutuyor.",
+        "reviewed_at_utc": "2026-12-07T18:43:19.295Z"
+      },
+      "ou_evidence_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-06-accepted-68144534acb5.json",
+        "https://www.nba.com/game/mia-vs-ind-0022601212?lid=fliffwmwqnsu"
+      ]
+    },
+    {
+      "away": "CHA",
+      "home": "TOR",
+      "fixture_id": "0022601213",
+      "tipoff_utc": "2026-12-08T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/game/cha-vs-tor-0022601213",
+      "cup_context_checked_at_utc": "2026-12-07T18:41:22.011Z",
+      "neutral_venue": false,
+      "home_win_probability": 0.6836773558502047,
+      "predicted_winner": "TOR",
+      "win_probability": 0.6836773558502047,
+      "expected_home_margin": 5.988933518423931,
+      "expected_full_game_total": 219.64386555772293,
+      "analyst_lean": {
+        "team": "TOR",
+        "confidence": "MEDIUM",
+        "rationale": "Charlotte deplasmanda 1–8 ve son 10 maçta 2–8. Knueppel kesin yok, Coby White şüpheli. Scottie Barnes son 10’da 22,4 sayı ortalamasıyla Toronto’ya set hücumunda daha güvenilir bir seçenek sunuyor.",
+        "counterargument": "Toronto son 10’da 3–7, evinde 4–7. Kawhi kesin yok ve Barrett şüpheli. Charlotte son 10’da 46 ribaund ortalamasıyla Toronto’nun 39,8’inin üstünde; hücum ribaundu üstünlüğünü bu toplamdan varsaymıyorum.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+          "https://theboard.30loops.com/nba/scores/2026-12-07",
+          "https://newsespn.pages.dev/nba/preview/_/gameId/401937104",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-07T18:41:22.011Z"
+      },
+      "team_character": [
+        "CHA 5–15 · son 10 2–8 · deplasmanda 1–8",
+        "TOR 8–13 · son 10 3–7 · 2 mağlubiyet"
+      ],
+      "injury_flags": [
+        "CHA Kon Knueppel OUT",
+        "CHA Coby White QUESTIONABLE",
+        "TOR Kawhi Leonard OUT",
+        "TOR RJ Barrett QUESTIONABLE"
+      ],
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          12,
+          18
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          4,
+          5
+        ],
+        "relationship": "AGREE"
+      },
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "1xBet (1xbet.mobi)",
+      "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+      "market_captured_at_utc": "2026-12-07T18:42:17.231Z",
+      "market_line": 208.5,
+      "over_decimal": 1.93,
+      "under_decimal": 1.93,
+      "delta": 11.143865557722933,
+      "raw_direction": "OVER",
+      "selected_direction": "OVER",
+      "ou_confidence": "MEDIUM",
+      "selection_rule_version": "nba-ou-reviewed-direction-v0.2",
+      "analyst_review": {
+        "direction": "OVER",
+        "confidence": "MEDIUM",
+        "rationale": "Toronto ve Charlotte son 10 maçta sırasıyla 110,2 ve 108,2 sayı üretti. 208,5 bareminde iki takımın da normal üretiminin bir miktar altında kalması Üst’ü hâlâ mümkün kılıyor. Charlotte’ın 97,8 tahmini temposu ve Knueppel, Kawhi yokluklarıyla White, Barrett belirsizliği karşı kanıt.",
+        "reviewed_at_utc": "2026-12-07T18:43:19.295Z"
+      },
+      "ou_evidence_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-06-accepted-68144534acb5.json",
+        "https://newsespn.pages.dev/nba/preview/_/gameId/401937104"
+      ]
+    },
+    {
+      "away": "BKN",
+      "home": "CHI",
+      "fixture_id": "0022601214",
+      "tipoff_utc": "2026-12-08T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/game/bkn-vs-chi-0022601214",
+      "cup_context_checked_at_utc": "2026-12-07T18:41:22.011Z",
+      "neutral_venue": false,
+      "home_win_probability": 0.6508659125273052,
+      "predicted_winner": "CHI",
+      "win_probability": 0.6508659125273052,
+      "expected_home_margin": 4.839859428656519,
+      "expected_full_game_total": 233.92788701788228,
+      "analyst_lean": {
+        "team": "CHI",
+        "confidence": "LOW",
+        "rationale": "Chicago son 10’da 6–4 ve maç başına 117,2 sayı üretti. Brooklyn aynı dönemde 121,3 sayı yedi. Giddey’nin oyun kuruculuğu ile Buzelis’in skor katkısı Chicago’ya yarı sahada avantaj sağlıyor.",
+        "counterargument": "Chicago evinde 4–7, Norman Powell ve Caleb Wilson kesin yok. Julius Randle son 10 maçta 24,3 sayı ortalamasında. Önceki 30 farkı tek maç örneklemi olarak görüyorum.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+          "https://theboard.30loops.com/nba/scores/2026-12-07",
+          "https://newsespn.pages.dev/nba/preview/_/gameId/401937105",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-07T18:41:22.011Z"
+      },
+      "team_character": [
+        "BKN 6–15 · son 10 3–7",
+        "CHI 8–13 · son 10 6–4"
+      ],
+      "injury_flags": [
+        "BKN Egor Demin AVAILABLE",
+        "BKN Moritz Wagner OUT",
+        "CHI Norman Powell OUT",
+        "CHI Caleb Wilson OUT"
+      ],
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          12,
+          18
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          5
+        ],
+        "relationship": "AGREE"
+      },
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "1xBet (1xbet.mobi)",
+      "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+      "market_captured_at_utc": "2026-12-07T18:42:17.231Z",
+      "market_line": 231.5,
+      "over_decimal": 1.956,
+      "under_decimal": 1.905,
+      "delta": 2.4278870178822842,
+      "raw_direction": "OVER",
+      "selected_direction": "OVER",
+      "ou_confidence": "LOW",
+      "selection_rule_version": "nba-ou-reviewed-direction-v0.2",
+      "analyst_review": {
+        "direction": "OVER",
+        "confidence": "LOW",
+        "rationale": "Chicago 21 maçta 105,2 tahmini pozisyonla oynadı, Brooklyn aynı örneklemde 100 pozisyon başına 116,9 sayı yedi. 231,5 üzerinde ham model farkı küçük ve Norman Powell’ın yokluğu Chicago’nun skor derinliğini azaltıyor.",
+        "reviewed_at_utc": "2026-12-07T18:43:19.295Z"
+      },
+      "ou_evidence_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-06-accepted-68144534acb5.json",
+        "https://newsespn.pages.dev/nba/preview/_/gameId/401937105"
+      ]
+    },
+    {
+      "away": "GSW",
+      "home": "NOP",
+      "fixture_id": "0022601215",
+      "tipoff_utc": "2026-12-08T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/game/gsw-vs-nop-0022601215",
+      "cup_context_checked_at_utc": "2026-12-07T18:41:22.011Z",
+      "neutral_venue": false,
+      "home_win_probability": 0.4122632489892483,
+      "predicted_winner": "GSW",
+      "win_probability": 0.5877367510107516,
+      "expected_home_margin": -2.7555643862046013,
+      "expected_full_game_total": 230.17504612569948,
+      "analyst_lean": {
+        "team": "NOP",
+        "confidence": "LOW",
+        "rationale": "Golden State deplasmanda 2–8 ve dışarıda üst üste altı yenilgi aldı. Zion maç başına 22,5 sayı ve %60,5 saha içi isabetle potaya doğrudan baskı kuruyor. Curry şüpheli, Butler kesin yok.",
+        "counterargument": "New Orleans da son 10’da 3–7, evinde 4–9; Mathurin kesin yok. Golden State beş günlük aradan geliyor ve Curry oynarsa dış şut tehdidi dengeyi değiştirebilir. Bu sezonki iki eşleşmeyi farklı sahalarda birer kez kazandılar.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+          "https://theboard.30loops.com/nba/scores/2026-12-07",
+          "https://www.nba.com/warriors/news/gameday-preview-20261207",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf"
+        ],
+        "reviewed_at_utc": "2026-12-07T18:41:22.011Z"
+      },
+      "team_character": [
+        "GSW 11–10 · son 10 3–7 · deplasmanda 6 mağlubiyet",
+        "NOP 7–16 · son 10 3–7"
+      ],
+      "injury_flags": [
+        "GSW Stephen Curry QUESTIONABLE",
+        "GSW Jimmy Butler OUT",
+        "GSW Kristaps Porzingis OUT",
+        "NOP Bennedict Mathurin OUT"
+      ],
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          8,
+          16
+        ],
+        "all_agree": null,
+        "matching_agreement_and_confidence": null,
+        "relationship": "OPPOSE"
+      },
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "1xBet (1xbet.mobi)",
+      "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+      "market_captured_at_utc": "2026-12-07T18:42:17.231Z",
+      "market_line": 231.5,
+      "over_decimal": 1.93,
+      "under_decimal": 1.93,
+      "delta": -1.324953874300519,
+      "raw_direction": "UNDER",
+      "selected_direction": "UNDER",
+      "ou_confidence": "LOW",
+      "selection_rule_version": "nba-ou-reviewed-direction-v0.2",
+      "analyst_review": {
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "rationale": "Curry şüpheli, Butler ve Mathurin kesin yok. Curry’nin katılımı Golden State’in şut kalitesini değiştirebilir. New Orleans’ın 23 maçta 104,6 tahmini pozisyonluk temposu ve 115,6 savunma verimi Üst için ciddi karşı kanıt.",
+        "reviewed_at_utc": "2026-12-07T18:43:19.295Z"
+      },
+      "ou_evidence_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_30PM.pdf",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-06-accepted-68144534acb5.json",
+        "https://www.nba.com/warriors/news/gameday-preview-20261207"
+      ]
+    }
+  ]
+}
