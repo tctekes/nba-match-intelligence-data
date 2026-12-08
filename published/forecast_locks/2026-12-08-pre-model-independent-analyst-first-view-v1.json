@@ -1,0 +1,70 @@
+{
+  "schema_version": "nba-analyst-independent-first-view-v1",
+  "status": "PRE_MODEL_SHADOW",
+  "nba_local_date": "2026-12-08",
+  "created_at_utc": "2026-12-08T22:10:33.960Z",
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-08T22:00:00Z",
+  "injury_caveat": "No Celtics player was listed in this edition. Exact substitute minutes and DARKO estimates were not verified.",
+  "model_outputs_not_consulted": true,
+  "market_used_for_selection": false,
+  "stats_as_of": "2026-12-07",
+  "games": [
+    {
+      "fixture_id": "0022601229",
+      "away": "BOS",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-09T00:00:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "SEMIFINAL",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+      "lean": "BOS",
+      "confidence": "LOW",
+      "reason": "Boston üç maçtır kazanıyor. Detroit’e karşı ikinci yarıyı 66–44 aldı. Tatum, Derrick White ve Pritchard’ın birlikte skor yaratabilmesi önemli. Atlanta’da Dort ve McCollum OUT; savunmada eşleşme ve yarı saha yaratımı daralabilir.",
+      "counterargument": "Atlanta’nın son 10’u 7–3 ve eleme evinde. 27 Kasım Cup maçında Boston’ı 87–86 yendi, ikinci yarıda 35 sayıda tuttu. Jalen Johnson Philadelphia’ya karşı 23 sayı üretti. Boston’un Detroit galibiyeti, Cunningham ve Duren eksikken geldi.",
+      "team_character": [
+        "BOS: 15–8 · W3 · deplasmanda 8–6",
+        "ATL: 14–8 · son 10 7–3 · evde 6–4"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+        "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+        "https://www.nba.com/celtics/news/gamepreview-20261208-bosatl",
+        "https://www.nba.com/news/starting-5-december-6-2026",
+        "https://theboard.30loops.com/nba/scores/2026-12-08"
+      ]
+    },
+    {
+      "fixture_id": "0022601230",
+      "away": "SAS",
+      "home": "MEM",
+      "tipoff_utc": "2026-12-09T02:30:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "SEMIFINAL",
+      "cup_group": null,
+      "neutral": false,
+      "cup_context_source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+      "lean": "SAS",
+      "confidence": "MEDIUM",
+      "reason": "Dallas çeyrek finalinde Wembanyama 40 sayı attı, Fox 13 asist ve sıfır top kaybıyla oynadı. Memphis’te Ty Jerome ve Cam Boozer kesin yok. Özellikle Jerome’un yokluğunda Memphis’in yarı saha organizasyonunu Cam Spencer ve kalan guardların daha fazla taşıması gerekiyor.",
+      "counterargument": "Memphis Portland’ı %36,2 saha içi isabette tuttu ve ribaundlarda 59–44 öndeydi. Edey ve ikinci şanslar Spurs’e direnç yaratabilir. Spencer çeyrek finalde 24 sayı ve 7 asist üretti. San Antonio’da Kornet yok.",
+      "team_character": [
+        "SAS: 19–5 · deplasmanda 9–2",
+        "MEM: 16–8 · ev sahibi · Jerome ve Boozer OUT"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+        "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+        "https://www.nba.com/game/0022601230",
+        "https://www.nba.com/news/starting-5-december-6-2026"
+      ]
+    }
+  ],
+  "schedule_source_urls": [
+    "https://www.nba.com/game/bos-vs-atl-0022601229",
+    "https://www.nba.com/game/sas-vs-mem-0022601230",
+    "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
+  ]
+}
