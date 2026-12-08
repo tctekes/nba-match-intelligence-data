@@ -1,0 +1,211 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-08",
+  "generated_at_utc": "2026-12-08T22:12:28.144110+00:00",
+  "lock_record_assembled_at_utc": "2026-12-08T22:13:21.826Z",
+  "first_analyst_path": "published/forecast_locks/2026-12-08-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "a6a41ec0b0a37284160db696fd695dc3f904f139",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "current_snapshot_path": "published/accepted_candidates/2026-12-07-accepted-6eb3f7755c6f.json",
+  "current_snapshot_sha256": "6eb3f7755c6fd1a21b6989b808632ee5cd61b6848f6f7362dc2a1c36b487eda4",
+  "data_through_nba_date": "2026-12-07",
+  "raw_completed_games": 340,
+  "accepted_games": 339,
+  "excluded_games": 1,
+  "verified_team_count": 30,
+  "accepted_gp_sum": 678,
+  "independent_box_team_rows_checked": 680,
+  "core_fields_verified_per_team": 8,
+  "fallback_completed_games": 0,
+  "daily_recovery_run_id": 48173259913,
+  "daily_recovery_status": "SUCCESS",
+  "production_pointer_advanced": false,
+  "model_execution": "Original frozen Python predict_html. Code, parameters and data bytes SHA-256 verified; model self-tests 8/8. All computations frozen before main-line market capture.",
+  "schedule_source_urls": [
+    "https://www.nba.com/game/bos-vs-atl-0022601229",
+    "https://www.nba.com/game/sas-vs-mem-0022601230",
+    "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
+  ],
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-08T22:00:00Z",
+  "injury_caveat": "No Celtics player was listed in this edition. Exact substitute minutes and DARKO estimates were not verified.",
+  "history": {
+    "source_path": "published/historical_performance/2026-12-07-competition-split-v1.json",
+    "source_blob_sha": "8b91fb73670d703b720df6b28e4052edc5c75da4",
+    "through_nba_local_date": "2026-12-07",
+    "cohort": "NBA_CUP",
+    "n": 43,
+    "stage_mix": "41 group-stage and 2 quarterfinal games; semifinal starting sample 0."
+  },
+  "market_note": "Two direct 1xBet pre-match lines marked Including Overtime and East/West Round of 4, paired decimal odds.",
+  "games": [
+    {
+      "away": "BOS",
+      "home": "ATL",
+      "fixture_id": "0022601229",
+      "tipoff_utc": "2026-12-09T00:00:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "SEMIFINAL",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+      "cup_context_checked_at_utc": "2026-12-08T22:10:33.960Z",
+      "neutral_venue": false,
+      "home_win_probability": 0.4153424228134583,
+      "predicted_winner": "BOS",
+      "win_probability": 0.5846575771865417,
+      "expected_home_margin": -2.6569251788681703,
+      "expected_full_game_total": 218.5002623691835,
+      "analyst_lean": {
+        "team": "BOS",
+        "confidence": "LOW",
+        "rationale": "Boston üç maçtır kazanıyor. Detroit’e karşı ikinci yarıyı 66–44 aldı. Tatum, Derrick White ve Pritchard’ın birlikte skor yaratabilmesi önemli. Atlanta’da Dort ve McCollum OUT; savunmada eşleşme ve yarı saha yaratımı daralabilir.",
+        "counterargument": "Atlanta’nın son 10’u 7–3 ve eleme evinde. 27 Kasım Cup maçında Boston’ı 87–86 yendi, ikinci yarıda 35 sayıda tuttu. Jalen Johnson Philadelphia’ya karşı 23 sayı üretti. Boston’un Detroit galibiyeti, Cunningham ve Duren eksikken geldi.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+          "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+          "https://www.nba.com/celtics/news/gamepreview-20261208-bosatl",
+          "https://www.nba.com/news/starting-5-december-6-2026",
+          "https://theboard.30loops.com/nba/scores/2026-12-08"
+        ],
+        "reviewed_at_utc": "2026-12-08T22:10:33.960Z"
+      },
+      "team_character": [
+        "BOS: 15–8 · W3 · deplasmanda 8–6",
+        "ATL: 14–8 · son 10 7–3 · evde 6–4"
+      ],
+      "injury_flags": [
+        "ATL Luguentz Dort OUT",
+        "ATL CJ McCollum OUT"
+      ],
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          1,
+          5
+        ],
+        "all_agree": [
+          0,
+          0
+        ],
+        "matching_agreement_and_confidence": [
+          0,
+          0
+        ],
+        "relationship": "AGREE"
+      },
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "1xBet (1xbet.mobi)",
+      "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+      "market_captured_at_utc": "2026-12-08T22:12:35.336Z",
+      "market_line": 217.5,
+      "over_decimal": 1.966,
+      "under_decimal": 1.895,
+      "delta": 1.0002623691835026,
+      "raw_direction": "OVER",
+      "selected_direction": "UNDER",
+      "ou_confidence": "LOW",
+      "selection_rule_version": "nba-ou-reviewed-direction-v0.2",
+      "analyst_review": {
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "rationale": "Boston’un 23 maçta 99,0 pozisyon temposu ve 104,0 savunma verimi kontrollü oyun ihtimalini destekliyor. Atlanta’da McCollum OUT. Önceki Cup maçının 173 sayısı tek gözlem. Atlanta’nın 104,2 pozisyon temposu ve 217,5 çizgisinin modelin 1 sayı altında kalması karşı kanıt.",
+        "reviewed_at_utc": "2026-12-08T22:13:21.826Z"
+      },
+      "ou_evidence_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-07-accepted-6eb3f7755c6f.json",
+        "https://www.nba.com/celtics/news/gamepreview-20261208-bosatl",
+        "https://www.nba.com/news/starting-5-december-6-2026",
+        "https://theboard.30loops.com/nba/scores/2026-12-08"
+      ]
+    },
+    {
+      "away": "SAS",
+      "home": "MEM",
+      "fixture_id": "0022601230",
+      "tipoff_utc": "2026-12-09T02:30:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "SEMIFINAL",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+      "cup_context_checked_at_utc": "2026-12-08T22:10:33.960Z",
+      "neutral_venue": false,
+      "home_win_probability": 0.3843308985789922,
+      "predicted_winner": "SAS",
+      "win_probability": 0.6156691014210078,
+      "expected_home_margin": -3.6615210588368425,
+      "expected_full_game_total": 225.48450472219494,
+      "analyst_lean": {
+        "team": "SAS",
+        "confidence": "MEDIUM",
+        "rationale": "Dallas çeyrek finalinde Wembanyama 40 sayı attı, Fox 13 asist ve sıfır top kaybıyla oynadı. Memphis’te Ty Jerome ve Cam Boozer kesin yok. Özellikle Jerome’un yokluğunda Memphis’in yarı saha organizasyonunu Cam Spencer ve kalan guardların daha fazla taşıması gerekiyor.",
+        "counterargument": "Memphis Portland’ı %36,2 saha içi isabette tuttu ve ribaundlarda 59–44 öndeydi. Edey ve ikinci şanslar Spurs’e direnç yaratabilir. Spencer çeyrek finalde 24 sayı ve 7 asist üretti. San Antonio’da Kornet yok.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+          "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+          "https://www.nba.com/game/0022601230",
+          "https://www.nba.com/news/starting-5-december-6-2026"
+        ],
+        "reviewed_at_utc": "2026-12-08T22:10:33.960Z"
+      },
+      "team_character": [
+        "SAS: 19–5 · deplasmanda 9–2",
+        "MEM: 16–8 · ev sahibi · Jerome ve Boozer OUT"
+      ],
+      "injury_flags": [
+        "MEM Ty Jerome OUT",
+        "MEM Cameron Boozer OUT",
+        "MEM Cedric Coward QUESTIONABLE",
+        "MEM Jerami Grant QUESTIONABLE",
+        "MEM Scotty Pippen Jr. QUESTIONABLE",
+        "SAS Luke Kornet OUT",
+        "SAS Tobias Harris OUT"
+      ],
+      "historical_context": {
+        "bin_lower_pct": 60,
+        "model_hits": [
+          5,
+          8
+        ],
+        "all_agree": [
+          3,
+          4
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          2
+        ],
+        "relationship": "AGREE"
+      },
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "1xBet (1xbet.mobi)",
+      "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+      "market_captured_at_utc": "2026-12-08T22:12:35.336Z",
+      "market_line": 217.5,
+      "over_decimal": 1.935,
+      "under_decimal": 1.925,
+      "delta": 7.9845047221949415,
+      "raw_direction": "OVER",
+      "selected_direction": "OVER",
+      "ou_confidence": "MEDIUM",
+      "selection_rule_version": "nba-ou-reviewed-direction-v0.2",
+      "analyst_review": {
+        "direction": "OVER",
+        "confidence": "MEDIUM",
+        "rationale": "San Antonio’nun 24 maçta 116,3 hücum verimi ve Wembanyama–Fox üretimi 217,5 üstünü destekliyor. Cam Spencer ve Memphis’in hücum ribaundlarından gelecek ikinci şanslar skoru taşıyabilir. Ty Jerome ve Cam Boozer yokken Memphis’in yarı saha üretimi ve iki güçlü savunma önemli risk.",
+        "reviewed_at_utc": "2026-12-08T22:13:21.826Z"
+      },
+      "ou_evidence_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+        "https://github.com/tctekes/nba-match-intelligence-data/blob/main/published/accepted_candidates/2026-12-07-accepted-6eb3f7755c6f.json",
+        "https://www.nba.com/game/0022601230",
+        "https://www.nba.com/news/starting-5-december-6-2026"
+      ]
+    }
+  ]
+}
