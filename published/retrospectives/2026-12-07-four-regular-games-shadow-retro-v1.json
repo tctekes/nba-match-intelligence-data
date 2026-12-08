@@ -1,0 +1,537 @@
+{
+  "schema_version": "nba-locked-shadow-retro-v1",
+  "status": "POSTGAME_RETROSPECTIVE",
+  "nba_local_date": "2026-12-07",
+  "created_at_utc": "2026-12-08T07:25:15.290Z",
+  "original_forecast": "published/forecast_locks/2026-12-07-four-regular-games-frozen-model-c-shadow-v1.json",
+  "original_forecast_commit": "889f3777045f15c10e82c5f06adbb2856b011af4",
+  "original_first_view": "published/forecast_locks/2026-12-07-pre-model-independent-analyst-first-view-v1.json",
+  "original_first_view_commit": "c7c4bd6eadb588fb5ddf0f1d61033c1c7b291e96",
+  "original_market_overlay": "published/forecast_locks/2026-12-07-ou-shadow-overlay-v2.json",
+  "original_market_overlay_commit": "047cff8ae3cefff6e5fe2bdf9b743616d172a219",
+  "original_forecast_sha256": "6529b6fea5f275ab67872ff2a87a1f40747695da83661914206b0ff758f16113",
+  "original_snapshot_sha256": "68144534acb5ff64864b37275a6ce1168d1d3d1ca99d789f5d593e041018116f",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "locked_games": 4,
+    "verified_finals": 4,
+    "regular_non_cup": 4,
+    "cup": 0,
+    "overtime_games": 0
+  },
+  "source_verification": {
+    "official_game_pages": [
+      "https://www.nba.com/game/mia-vs-ind-0022601212",
+      "https://www.nba.com/game/cha-vs-tor-0022601213",
+      "https://www.nba.com/game/bkn-vs-chi-0022601214",
+      "https://www.nba.com/game/gsw-vs-nop-0022601215"
+    ],
+    "independent_final_scores": "https://basketball.realgm.com/schedules/2026-12-07/NBA",
+    "independent_period_scores": "https://www.sportsbookreview.com/scores/nba-basketball/matchups/?date=2026-12-07",
+    "checks": "Final scores agree across RealGM, SBR and sports score feed; all four-quarter sums reconcile. Official NBA pages identify fixtures but rendered text does not expose final scores. No claim of direct official score verification."
+  },
+  "metrics": {
+    "model_c": {
+      "n": 4,
+      "correct": 2,
+      "accuracy": 0.5,
+      "home_win_brier": 0.2654578379412054,
+      "margin_mae": 16.24434445563878,
+      "total_mae": 14.110199601528763,
+      "signed_total_actual_minus_expected": 1.6462560925876204
+    },
+    "analyst": {
+      "n": 4,
+      "model_correct": 2,
+      "analyst_selected": 4,
+      "analyst_correct": 1,
+      "coverage": 1,
+      "by_confidence": {
+        "LOW": {
+          "n": 2,
+          "model_correct": 1,
+          "analyst_selected": 2,
+          "analyst_correct": 0
+        },
+        "MEDIUM": {
+          "n": 2,
+          "model_correct": 1,
+          "analyst_selected": 2,
+          "analyst_correct": 1
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 3,
+          "model_correct": 1,
+          "analyst_selected": 3,
+          "analyst_correct": 1
+        },
+        "OPPOSE": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 0
+        },
+        "ABSTAIN": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "market": {
+      "n": 4,
+      "coverage": 1,
+      "win": 1,
+      "loss": 3,
+      "push": 0,
+      "raw_model_direction": {
+        "win": 1,
+        "loss": 3,
+        "push": 0
+      },
+      "by_confidence": {
+        "LOW": {
+          "win": 0,
+          "loss": 3,
+          "push": 0
+        },
+        "MEDIUM": {
+          "win": 1,
+          "loss": 0,
+          "push": 0
+        },
+        "HIGH": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        }
+      }
+    }
+  },
+  "games": [
+    {
+      "fixture": "MIA@IND",
+      "fixture_id": "0022601212",
+      "away": "MIA",
+      "home": "IND",
+      "tipoff_utc": "2026-12-08T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 110,
+      "home_score": 138,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          34,
+          36,
+          24,
+          16
+        ],
+        [
+          33,
+          41,
+          39,
+          25
+        ]
+      ],
+      "actual_winner": "IND",
+      "actual_home_margin": 28,
+      "actual_full_game_total": 248,
+      "source_urls": [
+        "https://www.nba.com/game/mia-vs-ind-0022601212",
+        "https://basketball.realgm.com/schedules/2026-12-07/NBA",
+        "https://www.sportsbookreview.com/scores/nba-basketball/matchups/?date=2026-12-07"
+      ],
+      "model_c": {
+        "predicted_winner": "MIA",
+        "win_probability": 0.606781603219586,
+        "home_win_probability": 0.39321839678041404,
+        "probability_bin_lower_pct": 60,
+        "expected_home_margin": -3.3708875261179463,
+        "expected_full_game_total": 233.66817692834482,
+        "winner_correct": false,
+        "home_win_brier": 0.36818391400573103,
+        "margin_absolute_error": 31.370887526117947,
+        "total_absolute_error": 14.33182307165518,
+        "signed_total_actual_minus_expected": 14.33182307165518
+      },
+      "analyst": {
+        "locked_lean": "MIA",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Miami 9–1 son 10, deplasmanda 6–4. Adebayo’nun pası ve pota çevresinde bitiriciliği yarı saha hücumunun dayanaklarından. Önceki maçta 23 sayı, 13 ribaund ve 9 asist üretti.",
+        "pretip_counterargument": "Giannis şüpheli ve Indiana iki maçtır kazanıyor. Giannis oynayamazsa Miami’nin potaya baskısı azalabilir ve kazanan tercihi yeniden değerlendirilir.",
+        "team_character": [
+          "MIA 14–7 · son 10 9–1 · 4 galibiyet",
+          "IND 8–14 · son 10 4–6 · 2 galibiyet"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 60,
+        "model_hits": [
+          8,
+          13
+        ],
+        "all_agree": [
+          5,
+          6
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          2
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "MIA",
+        "home": "IND",
+        "tipoff_utc": "2026-12-08T00:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/game/mia-vs-ind-0022601212",
+        "model_predicted_winner": "MIA",
+        "model_winner_probability": 0.606781603219586,
+        "model_expected_home_margin": -3.3708875261179463,
+        "model_expected_full_game_total": 233.66817692834482,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet (1xbet.mobi)",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-07T18:42:17.231Z",
+        "market_line": 235.5,
+        "over_decimal": 1.915,
+        "under_decimal": 1.945,
+        "delta": -1.83182307,
+        "raw_direction": "UNDER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Giannis’in şüpheli statüsü Miami’nin potaya baskısı ve serbest atış üretimi için belirsizlik. 235,5 çıtası modelin 233,67 toplamının üzerinde. Miami 21 maçta 104,5 ve Indiana 22 maçta 102,6 tahmini pozisyon oynadı; tempo ve Giannis’in oynaması Üst riskini açık tutuyor.",
+        "analyst_reviewed_at_utc": "2026-12-07T18:43:19.295Z",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "CHA@TOR",
+      "fixture_id": "0022601213",
+      "away": "CHA",
+      "home": "TOR",
+      "tipoff_utc": "2026-12-08T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 111,
+      "home_score": 117,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          23,
+          30,
+          30,
+          28
+        ],
+        [
+          26,
+          35,
+          22,
+          34
+        ]
+      ],
+      "actual_winner": "TOR",
+      "actual_home_margin": 6,
+      "actual_full_game_total": 228,
+      "source_urls": [
+        "https://www.nba.com/game/cha-vs-tor-0022601213",
+        "https://basketball.realgm.com/schedules/2026-12-07/NBA",
+        "https://www.sportsbookreview.com/scores/nba-basketball/matchups/?date=2026-12-07"
+      ],
+      "model_c": {
+        "predicted_winner": "TOR",
+        "win_probability": 0.6836773558502047,
+        "home_win_probability": 0.6836773558502047,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 5.988933518423931,
+        "expected_full_game_total": 219.64386555772293,
+        "winner_correct": true,
+        "home_win_brier": 0.10006001520191801,
+        "margin_absolute_error": 0.011066481576069265,
+        "total_absolute_error": 8.356134442277067,
+        "signed_total_actual_minus_expected": 8.356134442277067
+      },
+      "analyst": {
+        "locked_lean": "TOR",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Charlotte deplasmanda 1–8 ve son 10 maçta 2–8. Knueppel kesin yok, Coby White şüpheli. Scottie Barnes son 10’da 22,4 sayı ortalamasıyla Toronto’ya set hücumunda daha güvenilir bir seçenek sunuyor.",
+        "pretip_counterargument": "Toronto son 10’da 3–7, evinde 4–7. Kawhi kesin yok ve Barrett şüpheli. Charlotte son 10’da 46 ribaund ortalamasıyla Toronto’nun 39,8’inin üstünde; hücum ribaundu üstünlüğünü bu toplamdan varsaymıyorum.",
+        "team_character": [
+          "CHA 5–15 · son 10 2–8 · deplasmanda 1–8",
+          "TOR 8–13 · son 10 3–7 · 2 mağlubiyet"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          12,
+          18
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          4,
+          5
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "CHA",
+        "home": "TOR",
+        "tipoff_utc": "2026-12-08T00:30:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/game/cha-vs-tor-0022601213",
+        "model_predicted_winner": "TOR",
+        "model_winner_probability": 0.6836773558502047,
+        "model_expected_home_margin": 5.988933518423931,
+        "model_expected_full_game_total": 219.64386555772293,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet (1xbet.mobi)",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-07T18:42:17.231Z",
+        "market_line": 208.5,
+        "over_decimal": 1.93,
+        "under_decimal": 1.93,
+        "delta": 11.14386556,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "MEDIUM",
+        "analyst_rationale": "Toronto ve Charlotte son 10 maçta sırasıyla 110,2 ve 108,2 sayı üretti. 208,5 bareminde iki takımın da normal üretiminin bir miktar altında kalması Üst’ü hâlâ mümkün kılıyor. Charlotte’ın 97,8 tahmini temposu ve Knueppel, Kawhi yokluklarıyla White, Barrett belirsizliği karşı kanıt.",
+        "analyst_reviewed_at_utc": "2026-12-07T18:43:19.295Z",
+        "grade": "WIN",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "BKN@CHI",
+      "fixture_id": "0022601214",
+      "away": "BKN",
+      "home": "CHI",
+      "tipoff_utc": "2026-12-08T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 118,
+      "home_score": 91,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          38,
+          25,
+          35,
+          20
+        ],
+        [
+          27,
+          26,
+          14,
+          24
+        ]
+      ],
+      "actual_winner": "BKN",
+      "actual_home_margin": -27,
+      "actual_full_game_total": 209,
+      "source_urls": [
+        "https://www.nba.com/game/bkn-vs-chi-0022601214",
+        "https://basketball.realgm.com/schedules/2026-12-07/NBA",
+        "https://www.sportsbookreview.com/scores/nba-basketball/matchups/?date=2026-12-07"
+      ],
+      "model_c": {
+        "predicted_winner": "CHI",
+        "win_probability": 0.6508659125273052,
+        "home_win_probability": 0.6508659125273052,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 4.839859428656519,
+        "expected_full_game_total": 233.92788701788228,
+        "winner_correct": false,
+        "home_win_brier": 0.42362643609000167,
+        "margin_absolute_error": 31.839859428656517,
+        "total_absolute_error": 24.927887017882284,
+        "signed_total_actual_minus_expected": -24.927887017882284
+      },
+      "analyst": {
+        "locked_lean": "CHI",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Chicago son 10’da 6–4 ve maç başına 117,2 sayı üretti. Brooklyn aynı dönemde 121,3 sayı yedi. Giddey’nin oyun kuruculuğu ile Buzelis’in skor katkısı Chicago’ya yarı sahada avantaj sağlıyor.",
+        "pretip_counterargument": "Chicago evinde 4–7, Norman Powell ve Caleb Wilson kesin yok. Julius Randle son 10 maçta 24,3 sayı ortalamasında. Önceki 30 farkı tek maç örneklemi olarak görüyorum.",
+        "team_character": [
+          "BKN 6–15 · son 10 3–7",
+          "CHI 8–13 · son 10 6–4"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          12,
+          18
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          5
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "BKN",
+        "home": "CHI",
+        "tipoff_utc": "2026-12-08T01:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/game/bkn-vs-chi-0022601214",
+        "model_predicted_winner": "CHI",
+        "model_winner_probability": 0.6508659125273052,
+        "model_expected_home_margin": 4.839859428656519,
+        "model_expected_full_game_total": 233.92788701788228,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet (1xbet.mobi)",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-07T18:42:17.231Z",
+        "market_line": 231.5,
+        "over_decimal": 1.956,
+        "under_decimal": 1.905,
+        "delta": 2.42788702,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Chicago 21 maçta 105,2 tahmini pozisyonla oynadı, Brooklyn aynı örneklemde 100 pozisyon başına 116,9 sayı yedi. 231,5 üzerinde ham model farkı küçük ve Norman Powell’ın yokluğu Chicago’nun skor derinliğini azaltıyor.",
+        "analyst_reviewed_at_utc": "2026-12-07T18:43:19.295Z",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "GSW@NOP",
+      "fixture_id": "0022601215",
+      "away": "GSW",
+      "home": "NOP",
+      "tipoff_utc": "2026-12-08T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 120,
+      "home_score": 119,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          23,
+          33,
+          35,
+          29
+        ],
+        [
+          20,
+          34,
+          33,
+          32
+        ]
+      ],
+      "actual_winner": "GSW",
+      "actual_home_margin": -1,
+      "actual_full_game_total": 239,
+      "source_urls": [
+        "https://www.nba.com/game/gsw-vs-nop-0022601215",
+        "https://basketball.realgm.com/schedules/2026-12-07/NBA",
+        "https://www.sportsbookreview.com/scores/nba-basketball/matchups/?date=2026-12-07"
+      ],
+      "model_c": {
+        "predicted_winner": "GSW",
+        "win_probability": 0.5877367510107516,
+        "home_win_probability": 0.4122632489892483,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": -2.7555643862046013,
+        "expected_full_game_total": 230.17504612569948,
+        "winner_correct": true,
+        "home_win_brier": 0.16996098646717095,
+        "margin_absolute_error": 1.7555643862046013,
+        "total_absolute_error": 8.824953874300519,
+        "signed_total_actual_minus_expected": 8.824953874300519
+      },
+      "analyst": {
+        "locked_lean": "NOP",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": false,
+        "pretip_rationale": "Golden State deplasmanda 2–8 ve dışarıda üst üste altı yenilgi aldı. Zion maç başına 22,5 sayı ve %60,5 saha içi isabetle potaya doğrudan baskı kuruyor. Curry şüpheli, Butler kesin yok.",
+        "pretip_counterargument": "New Orleans da son 10’da 3–7, evinde 4–9; Mathurin kesin yok. Golden State beş günlük aradan geliyor ve Curry oynarsa dış şut tehdidi dengeyi değiştirebilir. Bu sezonki iki eşleşmeyi farklı sahalarda birer kez kazandılar.",
+        "team_character": [
+          "GSW 11–10 · son 10 3–7 · deplasmanda 6 mağlubiyet",
+          "NOP 7–16 · son 10 3–7"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          8,
+          16
+        ],
+        "all_agree": null,
+        "matching_agreement_and_confidence": null,
+        "relationship": "OPPOSE"
+      },
+      "market": {
+        "away": "GSW",
+        "home": "NOP",
+        "tipoff_utc": "2026-12-08T01:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/game/gsw-vs-nop-0022601215",
+        "model_predicted_winner": "GSW",
+        "model_winner_probability": 0.5877367510107516,
+        "model_expected_home_margin": -2.7555643862046013,
+        "model_expected_full_game_total": 230.17504612569948,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet (1xbet.mobi)",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-07T18:42:17.231Z",
+        "market_line": 231.5,
+        "over_decimal": 1.93,
+        "under_decimal": 1.93,
+        "delta": -1.32495387,
+        "raw_direction": "UNDER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Curry şüpheli, Butler ve Mathurin kesin yok. Curry’nin katılımı Golden State’in şut kalitesini değiştirebilir. New Orleans’ın 23 maçta 104,6 tahmini pozisyonluk temposu ve 115,6 savunma verimi Üst için ciddi karşı kanıt.",
+        "analyst_reviewed_at_utc": "2026-12-07T18:43:19.295Z",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    }
+  ]
+}
