@@ -1,0 +1,392 @@
+{
+  "schema_version": "nba-locked-shadow-retro-v1",
+  "status": "POSTGAME_RETROSPECTIVE",
+  "nba_local_date": "2026-12-08",
+  "created_at_utc": "2026-12-09T09:38:12.863Z",
+  "original_forecast": "published/forecast_locks/2026-12-08-two-cup-semifinals-frozen-model-c-shadow-v1.json",
+  "original_forecast_commit": "1e98d619b690c20639427b3a039cf0e3a426ab8b",
+  "original_first_view": "published/forecast_locks/2026-12-08-pre-model-independent-analyst-first-view-v1.json",
+  "original_first_view_commit": "a6a41ec0b0a37284160db696fd695dc3f904f139",
+  "original_market_overlay": "published/forecast_locks/2026-12-08-ou-shadow-overlay-v2.json",
+  "original_market_overlay_commit": "c3458cc114652d508ce6a3035097657c7d29c833",
+  "original_forecast_sha256": "41cbdcd3b2015184356b4b5216519e52fd2b32ffdf1b517a26c145a21cd06fe7",
+  "original_snapshot_sha256": "6eb3f7755c6fd1a21b6989b808632ee5cd61b6848f6f7362dc2a1c36b487eda4",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "locked_games": 2,
+    "verified_finals": 2,
+    "regular_non_cup": 0,
+    "cup": 2,
+    "overtime_games": 0,
+    "lock_commit_times_utc": [
+      "2026-12-08T22:10:34Z",
+      "2026-12-08T22:13:39Z",
+      "2026-12-08T22:13:52Z"
+    ]
+  },
+  "source_verification": {
+    "official_results": "https://www.nba.com/games?date=2026-12-08",
+    "independent_period_scores": [
+      "https://basketball.realgm.com/nba/boxscore/2026-12-08/Boston-at-Atlanta/546776",
+      "https://basketball.realgm.com/nba/boxscore/2026-12-08/San-Antonio-at-Memphis/546777"
+    ],
+    "pretip_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+    "pretip_injury_report_utc": "2026-12-08T22:00:00Z",
+    "checks": "Both finals and four period scores cross-checked against RealGM; four periods reconcile to both finals, no overtime. First view, model and market commits predate tips; SHA-256 and totals grading verified via repository helper."
+  },
+  "metrics": {
+    "model_c": {
+      "n": 2,
+      "correct": 2,
+      "accuracy": 1,
+      "home_win_brier": 0.1601097838955446,
+      "margin_mae": 12.840776881147493,
+      "total_mae": 17.992383545689222,
+      "signed_total_actual_minus_expected": -17.992383545689222
+    },
+    "analyst": {
+      "n": 2,
+      "model_correct": 2,
+      "analyst_selected": 2,
+      "analyst_correct": 2,
+      "coverage": 1,
+      "by_confidence": {
+        "LOW": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 1
+        },
+        "MEDIUM": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 1
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 2,
+          "model_correct": 2,
+          "analyst_selected": 2,
+          "analyst_correct": 2
+        },
+        "OPPOSE": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        },
+        "ABSTAIN": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "market": {
+      "n": 2,
+      "coverage": 1,
+      "win": 1,
+      "loss": 1,
+      "push": 0,
+      "raw_model_direction": {
+        "win": 0,
+        "loss": 2,
+        "push": 0
+      },
+      "by_confidence": {
+        "LOW": {
+          "win": 1,
+          "loss": 0,
+          "push": 0
+        },
+        "MEDIUM": {
+          "win": 0,
+          "loss": 1,
+          "push": 0
+        },
+        "HIGH": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        }
+      }
+    }
+  },
+  "market_helper_summary": {
+    "selected_wins": 1,
+    "selected_losses": 1,
+    "selected_pushes": 0,
+    "unverified": 0,
+    "qualitative_confidence_bins": {
+      "LOW": {
+        "win": 1,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": 1
+      },
+      "MEDIUM": {
+        "win": 0,
+        "loss": 1,
+        "push": 0,
+        "accuracy_excluding_push": 0
+      },
+      "HIGH": {
+        "win": 0,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": null
+      }
+    },
+    "selected_accuracy_excluding_push": 0.5,
+    "selection_coverage": 1
+  },
+  "games": [
+    {
+      "fixture": "BOS@ATL",
+      "fixture_id": "0022601229",
+      "away": "BOS",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-09T00:00:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "SEMIFINAL",
+      "final_status": "FINAL",
+      "away_score": 111,
+      "home_score": 97,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          32,
+          30,
+          27,
+          22
+        ],
+        [
+          23,
+          22,
+          38,
+          14
+        ]
+      ],
+      "actual_winner": "BOS",
+      "actual_home_margin": -14,
+      "actual_full_game_total": 208,
+      "source_urls": [
+        "https://www.nba.com/game/bos-vs-atl-0022601229?watchFullGame=",
+        "https://basketball.realgm.com/nba/boxscore/2026-12-08/Boston-at-Atlanta/546776",
+        "https://www.nba.com/games?date=2026-12-08"
+      ],
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-08T22:00:00Z",
+      "model_c": {
+        "predicted_winner": "BOS",
+        "win_probability": 0.5846575771865417,
+        "home_win_probability": 0.4153424228134583,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": -2.6569251788681703,
+        "expected_full_game_total": 218.5002623691835,
+        "winner_correct": true,
+        "home_win_brier": 0.17250932818855355,
+        "margin_absolute_error": 11.343074821131829,
+        "total_absolute_error": 10.500262369183503,
+        "signed_total_actual_minus_expected": -10.500262369183503
+      },
+      "analyst": {
+        "locked_lean": "BOS",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Boston üç maçtır kazanıyor. Detroit’e karşı ikinci yarıyı 66–44 aldı. Tatum, Derrick White ve Pritchard’ın birlikte skor yaratabilmesi önemli. Atlanta’da Dort ve McCollum OUT; savunmada eşleşme ve yarı saha yaratımı daralabilir.",
+        "pretip_counterargument": "Atlanta’nın son 10’u 7–3 ve eleme evinde. 27 Kasım Cup maçında Boston’ı 87–86 yendi, ikinci yarıda 35 sayıda tuttu. Jalen Johnson Philadelphia’ya karşı 23 sayı üretti. Boston’un Detroit galibiyeti, Cunningham ve Duren eksikken geldi.",
+        "team_character": [
+          "BOS: 15–8 · W3 · deplasmanda 8–6",
+          "ATL: 14–8 · son 10 7–3 · evde 6–4"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          1,
+          5
+        ],
+        "all_agree": [
+          0,
+          0
+        ],
+        "matching_agreement_and_confidence": [
+          0,
+          0
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "BOS",
+        "home": "ATL",
+        "tipoff_utc": "2026-12-09T00:00:00Z",
+        "is_nba_cup": true,
+        "cup_stage": "SEMIFINAL",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+        "model_predicted_winner": "BOS",
+        "model_winner_probability": 0.5846575771865417,
+        "model_expected_home_margin": -2.6569251788681703,
+        "model_expected_full_game_total": 218.5002623691835,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet (1xbet.mobi)",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-08T22:12:35.336Z",
+        "market_line": 217.5,
+        "over_decimal": 1.966,
+        "under_decimal": 1.895,
+        "delta": 1.00026237,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Boston’un 23 maçta 99,0 pozisyon temposu ve 104,0 savunma verimi kontrollü oyun ihtimalini destekliyor. Atlanta’da McCollum OUT. Önceki Cup maçının 173 sayısı tek gözlem. Atlanta’nın 104,2 pozisyon temposu ve 217,5 çizgisinin modelin 1 sayı altında kalması karşı kanıt.",
+        "analyst_reviewed_at_utc": "2026-12-08T22:13:21.826Z",
+        "grade": "WIN",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "SAS@MEM",
+      "fixture_id": "0022601230",
+      "away": "SAS",
+      "home": "MEM",
+      "tipoff_utc": "2026-12-09T02:30:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "SEMIFINAL",
+      "final_status": "FINAL",
+      "away_score": 109,
+      "home_score": 91,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          28,
+          34,
+          26,
+          21
+        ],
+        [
+          19,
+          30,
+          21,
+          21
+        ]
+      ],
+      "actual_winner": "SAS",
+      "actual_home_margin": -18,
+      "actual_full_game_total": 200,
+      "source_urls": [
+        "https://www.nba.com/game/0022601230-spurs-vs-grizzlies-memphis-tn-12-08-2026?watch=",
+        "https://basketball.realgm.com/nba/boxscore/2026-12-08/San-Antonio-at-Memphis/546777",
+        "https://www.nba.com/games?date=2026-12-08"
+      ],
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-08T22:00:00Z",
+      "model_c": {
+        "predicted_winner": "SAS",
+        "win_probability": 0.6156691014210078,
+        "home_win_probability": 0.3843308985789922,
+        "probability_bin_lower_pct": 60,
+        "expected_home_margin": -3.6615210588368425,
+        "expected_full_game_total": 225.48450472219494,
+        "winner_correct": true,
+        "home_win_brier": 0.1477102396025356,
+        "margin_absolute_error": 14.338478941163157,
+        "total_absolute_error": 25.48450472219494,
+        "signed_total_actual_minus_expected": -25.48450472219494
+      },
+      "analyst": {
+        "locked_lean": "SAS",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Dallas çeyrek finalinde Wembanyama 40 sayı attı, Fox 13 asist ve sıfır top kaybıyla oynadı. Memphis’te Ty Jerome ve Cam Boozer kesin yok. Özellikle Jerome’un yokluğunda Memphis’in yarı saha organizasyonunu Cam Spencer ve kalan guardların daha fazla taşıması gerekiyor.",
+        "pretip_counterargument": "Memphis Portland’ı %36,2 saha içi isabette tuttu ve ribaundlarda 59–44 öndeydi. Edey ve ikinci şanslar Spurs’e direnç yaratabilir. Spencer çeyrek finalde 24 sayı ve 7 asist üretti. San Antonio’da Kornet yok.",
+        "team_character": [
+          "SAS: 19–5 · deplasmanda 9–2",
+          "MEM: 16–8 · ev sahibi · Jerome ve Boozer OUT"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 60,
+        "model_hits": [
+          5,
+          8
+        ],
+        "all_agree": [
+          3,
+          4
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          2
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "SAS",
+        "home": "MEM",
+        "tipoff_utc": "2026-12-09T02:30:00Z",
+        "is_nba_cup": true,
+        "cup_stage": "SEMIFINAL",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+        "model_predicted_winner": "SAS",
+        "model_winner_probability": 0.6156691014210078,
+        "model_expected_home_margin": -3.6615210588368425,
+        "model_expected_full_game_total": 225.48450472219494,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet (1xbet.mobi)",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-08T22:12:35.336Z",
+        "market_line": 217.5,
+        "over_decimal": 1.935,
+        "under_decimal": 1.925,
+        "delta": 7.98450472,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "MEDIUM",
+        "analyst_rationale": "San Antonio’nun 24 maçta 116,3 hücum verimi ve Wembanyama–Fox üretimi 217,5 üstünü destekliyor. Cam Spencer ve Memphis’in hücum ribaundlarından gelecek ikinci şanslar skoru taşıyabilir. Ty Jerome ve Cam Boozer yokken Memphis’in yarı saha üretimi ve iki güçlü savunma önemli risk.",
+        "analyst_reviewed_at_utc": "2026-12-08T22:13:21.826Z",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    }
+  ],
+  "review": [
+    {
+      "fixture": "BOS@ATL",
+      "finding": "Boston led by 14 at the finish versus +2.66 in Model C. Atlanta scored 38 in Q3 but only 14 in Q4, shooting 3-for-21 and 1-for-15 from three in the fourth. Tatum scored 33. Final 208, which vindicated the analyst’s narrow Under switch. The result alone does not isolate the impact of Atlanta absences.",
+      "sources": [
+        "https://www.nba.com/celtics/news/game-recap-keys-20261208-bosatl"
+      ]
+    },
+    {
+      "fixture": "SAS@MEM",
+      "finding": "San Antonio +18 versus +3.66 projected, and 200 combined versus 225.48. The projection had Memphis at 110.91 and San Antonio at 114.57. Wembanyama scored 35 with 14 rebounds; Memphis scored 91 in approximately 95 possessions, at 95.5 offensive rating per RealGM. The pretip caveat about Memphis’s creation and the two defenses deserved more weight for the Over. Harper’s in-game injury was not pretip evidence.",
+      "sources": [
+        "https://www.nba.com/news/4-takeaways-spurs-grizzlies-emirates-nba-cup-semifinals",
+        "https://basketball.realgm.com/nba/boxscore/2026-12-08/San-Antonio-at-Memphis/546777"
+      ]
+    }
+  ],
+  "guardrails": {
+    "model_unchanged": true,
+    "original_forecast_unchanged": true,
+    "production_pointer_advanced": false,
+    "confidence_posthoc_relabeling": false
+  }
+}
