@@ -1,0 +1,154 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-11",
+  "generated_at_utc": "2026-12-11T20:21:59.370851+00:00",
+  "lock_record_assembled_at_utc": "2026-12-11T20:21:59Z",
+  "first_analyst_path": "published/forecast_locks/2026-12-11-cup-final-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "c6e343a77fd84993079769f98d253ffa39b811e8",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "current_snapshot_path": "published/accepted_candidates/2026-12-10-accepted-54a78b7ceaee.json",
+  "current_snapshot_sha256": "54a78b7ceaeedd0ae2ad160b1bd552eae255ecc9825aa90d870b2baeff075ddf",
+  "data_through_nba_date": "2026-12-10",
+  "raw_completed_games": 355,
+  "accepted_games": 352,
+  "excluded_games": 3,
+  "whole_game_exclusion_receipts": [
+    {
+      "date": "2026-10-30",
+      "espn_game_id": "401909277",
+      "mismatches": {
+        "CHA": {
+          "turnovers": {
+            "bsl": 12,
+            "espn": 13
+          }
+        }
+      },
+      "teams": [
+        "CHA",
+        "WAS"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "espn_game_id": "401910051",
+      "mismatches": {
+        "MEM": {
+          "turnovers": {
+            "bsl": 14,
+            "espn": 13
+          }
+        }
+      },
+      "teams": [
+        "LAL",
+        "MEM"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "espn_game_id": "401910079",
+      "mismatches": {
+        "DAL": {
+          "turnovers": {
+            "bsl": 13,
+            "espn": 12
+          }
+        }
+      },
+      "teams": [
+        "DAL",
+        "ORL"
+      ]
+    }
+  ],
+  "verified_team_count": 30,
+  "accepted_gp_sum": 704,
+  "independent_box_team_rows_checked": 710,
+  "core_fields_verified_per_team": 8,
+  "fallback_completed_games": 0,
+  "accepted_snapshot_workflow_run_id": 48867622837,
+  "production_pointer_advanced": false,
+  "model_execution": "Original frozen Python predict_html, neutral=True. Code, parameter and raw snapshot SHA-256 verified; all 8 self-tests passed. Scenario is analyst only.",
+  "schedule_source_urls": [
+    "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule?lid=x8qnl4yqrmyp",
+    "https://www.nba.com/game/sas-vs-bos-0062600001"
+  ],
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_03_15PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-11T20:15:00Z",
+  "history": {
+    "source_path": "published/historical_performance/2026-12-10-competition-split-v1.json",
+    "source_blob_sha": "eff7c30202f733c4737b6dbda40444859a0262e9",
+    "through_nba_local_date": "2026-12-10",
+    "cohort": "NBA_CUP",
+    "n": 45,
+    "stage_mix": "41 group, 2 quarterfinal, 2 semifinal, 0 championship"
+  },
+  "market_note": "Paired market quotes collected following model freeze in separate overlay.",
+  "games": [
+    {
+      "away": "SAS",
+      "home": "BOS",
+      "fixture_id": "0062600001",
+      "tipoff_utc": "2026-12-12T01:00:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "CHAMPIONSHIP",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule?lid=x8qnl4yqrmyp",
+      "cup_context_checked_at_utc": "2026-12-11T20:20:05Z",
+      "neutral_venue": true,
+      "analyst_lean": {
+        "team": "SAS",
+        "confidence": "LOW",
+        "assumption": "User-requested scenario: Victor Wembanyama and Dylan Harper both play meaningful minutes. Full health or absence of a minutes limit is not presumed. Both remained questionable in the official 15:15 ET report.",
+        "rationale": "Wembanyama çemberi korurken Fox ve Harper’ın hücumu sırayla yönetebilmesi Spurs’e avantaj veriyor. Wembanyama Memphis’e karşı 35 sayı, 14 ribaund ve 3 blok üretti. Bu sezon ilk Boston maçını da Spurs 21 farkla kazandı. Tek eşleşmeyi destekleyici kanıt olarak kullanıyorum.",
+        "counterargument": "Boston dört galibiyetle geliyor. Tatum Atlanta yarı finalinde 33 sayı attı ve dış şutla Spurs’ün çember savunmasını aşabilir. Keldon Johnson ve Luke Kornet kesin yok. Wembanyama’nın hareketi veya Harper’ın dakikası sınırlanırsa Spurs üstünlüğüm kaybolabilir.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_03_15PM.pdf",
+          "https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8",
+          "https://www.poundingtherock.com/spurs-game-previews/111774/game-preview-san-antonio-spurs-vs-boston-celtics",
+          "https://www.expressnews.com/sports/spurs/article/spurs-victor-wembanyama-dylan-harper-22574705.php"
+        ],
+        "reviewed_at_utc": "2026-12-11T20:20:05Z"
+      },
+      "injury_flags": [
+        "SAS Victor Wembanyama QUESTIONABLE",
+        "SAS Dylan Harper QUESTIONABLE",
+        "SAS Keldon Johnson OUT",
+        "SAS Luke Kornet OUT",
+        "SAS Tobias Harris OUT"
+      ],
+      "team_character": [
+        "SAS: 20–5 · iki Cup eleme galibiyeti",
+        "BOS: 16–8 · 4G"
+      ],
+      "cup_stakes_known_pretip": "Single-game championship at Hinkle Fieldhouse in Indianapolis",
+      "home_win_probability": 0.45648884963193537,
+      "predicted_winner": "SAS",
+      "win_probability": 0.5435111503680646,
+      "expected_home_margin": -1.3558492749977102,
+      "expected_full_game_total": 217.5706170697371,
+      "expected_home_points": 108.10738389736969,
+      "expected_away_points": 109.46323317236741,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          1,
+          2
+        ],
+        "all_agree": [
+          1,
+          1
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}
