@@ -1,0 +1,52 @@
+{
+  "schema_version": "nba-pre-model-independent-analyst-first-view-v1",
+  "status": "LOCKED_PREGAME_INDEPENDENT_ANALYST_SHADOW",
+  "nba_local_date": "2026-12-11",
+  "turkey_slate": "2026-12-11/2026-12-12",
+  "generated_at_utc": "2026-12-11T20:20:05Z",
+  "injury_report_issued_at_utc": "2026-12-11T20:15:00Z",
+  "shared_source_urls": [
+    "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule?lid=x8qnl4yqrmyp",
+    "https://www.nba.com/game/sas-vs-bos-0062600001",
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_03_15PM.pdf"
+  ],
+  "games": [
+    {
+      "away": "SAS",
+      "home": "BOS",
+      "fixture_id": "0062600001",
+      "tipoff_utc": "2026-12-12T01:00:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "CHAMPIONSHIP",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule?lid=x8qnl4yqrmyp",
+      "cup_context_checked_at_utc": "2026-12-11T20:20:05Z",
+      "neutral_venue": true,
+      "analyst_lean": {
+        "team": "SAS",
+        "confidence": "LOW",
+        "assumption": "User-requested scenario: Victor Wembanyama and Dylan Harper both play meaningful minutes. Full health or absence of a minutes limit is not presumed. Both remained questionable in the official 15:15 ET report.",
+        "rationale": "Wembanyama çemberi korurken Fox ve Harper’ın hücumu sırayla yönetebilmesi Spurs’e avantaj veriyor. Wembanyama Memphis’e karşı 35 sayı, 14 ribaund ve 3 blok üretti. Bu sezon ilk Boston maçını da Spurs 21 farkla kazandı. Tek eşleşmeyi destekleyici kanıt olarak kullanıyorum.",
+        "counterargument": "Boston dört galibiyetle geliyor. Tatum Atlanta yarı finalinde 33 sayı attı ve dış şutla Spurs’ün çember savunmasını aşabilir. Keldon Johnson ve Luke Kornet kesin yok. Wembanyama’nın hareketi veya Harper’ın dakikası sınırlanırsa Spurs üstünlüğüm kaybolabilir.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_03_15PM.pdf",
+          "https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8",
+          "https://www.poundingtherock.com/spurs-game-previews/111774/game-preview-san-antonio-spurs-vs-boston-celtics",
+          "https://www.expressnews.com/sports/spurs/article/spurs-victor-wembanyama-dylan-harper-22574705.php"
+        ],
+        "reviewed_at_utc": "2026-12-11T20:20:05Z"
+      },
+      "injury_flags": [
+        "SAS Victor Wembanyama QUESTIONABLE",
+        "SAS Dylan Harper QUESTIONABLE",
+        "SAS Keldon Johnson OUT",
+        "SAS Luke Kornet OUT",
+        "SAS Tobias Harris OUT"
+      ],
+      "team_character": [
+        "SAS: 20–5 · iki Cup eleme galibiyeti",
+        "BOS: 16–8 · 4G"
+      ]
+    }
+  ]
+}
