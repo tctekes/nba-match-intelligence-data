@@ -1,0 +1,168 @@
+{
+  "schema_version": "v1",
+  "status": "LOCKED_PREGAME_INDEPENDENT_ANALYST_SHADOW",
+  "generated_at_utc": "2026-12-12T18:47:08Z",
+  "turkey_slate": "12 Aralık 2026 gecesi → 13 Aralık sabahı",
+  "nba_slate_date": "2026-12-12",
+  "source_schedule_url": "https://www.nba.com/schedule",
+  "injury_report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-12T18:45:00Z",
+  "games": [
+    {
+      "game_id": "0022600341",
+      "away": "MIL",
+      "home": "MEM",
+      "tipoff_utc": "2026-12-12T22:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/schedule",
+      "analyst_lean": "MEM",
+      "confidence": "HIGH",
+      "rationale": "Milwaukee deplasmanda 1–10. Turner ve Kuzma OUT. Memphis’in %34,1 hücum ribaundu oranı ekstra pozisyon avantajı sağlıyor.",
+      "counterargument": "Memphis evinde 5–6. Boozer ve Ty Jerome OUT.",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45PM.pdf",
+        "https://scoreprob.com/basketball/nba/standings",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600342",
+      "away": "CHA",
+      "home": "WAS",
+      "tipoff_utc": "2026-12-13T00:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/schedule",
+      "analyst_lean": "WAS",
+      "confidence": "LOW",
+      "rationale": "Charlotte deplasmanda 1–9, Knueppel OUT. Washington’ın sezon top kaybı oranı daha düşük ve takım son iki maçını kazandı.",
+      "counterargument": "Washington son 10’da 116,8 savunma verimliliğinde. Ayton QUESTIONABLE ve Charlotte ikinci şans üretebiliyor.",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45PM.pdf",
+        "https://scoreprob.com/basketball/nba/standings",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600343",
+      "away": "ORL",
+      "home": "PHI",
+      "tipoff_utc": "2026-12-13T00:30:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/schedule",
+      "analyst_lean": "PHI",
+      "confidence": "MEDIUM",
+      "rationale": "Banchero OUT. Philadelphia’nın sezon top kaybı oranı %12,3, Orlando’nunki %16,6. Ev sahibinin temiz hücumla avantajı var.",
+      "counterargument": "Jaylen Brown OUT. Orlando son 10’da 100 pozisyon başına 111,4 sayı yedi. Philadelphia hücumu aynı dönemde 112,6 üretti.",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45PM.pdf",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600344",
+      "away": "GSW",
+      "home": "CLE",
+      "tipoff_utc": "2026-12-13T01:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/schedule",
+      "analyst_lean": "GSW",
+      "confidence": "LOW",
+      "rationale": "Curry dönüşünde altı üçlük isabeti buldu. Cleveland son 10’da 100 pozisyon başına 121,0 sayı yedi.",
+      "counterargument": "Butler ve Draymond Green OUT. Warriors’ın top kayıpları ve Cleveland’ın evdeki yaratıcıları seçimi kırılgan kılıyor.",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45PM.pdf",
+        "https://www.nba.com/warriors/news/gameday-preview-20261212",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600345",
+      "away": "NYK",
+      "home": "MIA",
+      "tipoff_utc": "2026-12-13T01:30:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/schedule",
+      "analyst_lean": "MIA",
+      "confidence": "MEDIUM",
+      "rationale": "Miami evinde 9–3, son 10’da 8–2 ve 120,2 hücum verimliliğinde. Antetokounmpo AVAILABLE.",
+      "counterargument": "New York rakiplerini %52,3 eFG’de tutuyor ve oyunu yavaşlatabiliyor. Anunoby QUESTIONABLE.",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45PM.pdf",
+        "https://scoreprob.com/basketball/nba/standings",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600346",
+      "away": "MIN",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-13T02:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/schedule",
+      "analyst_lean": "PHX",
+      "confidence": "LOW",
+      "rationale": "Edwards ve LaMelo Ball OUT. Booker ve Dejounte Murray ile Phoenix evinde daha istikrarlı bireysel şut yaratabilir.",
+      "counterargument": "Mark Williams OUT. Phoenix rakiplerine %36,7 hücum ribaundu oranı veriyor. Minnesota bu açığı kullanabilir.",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45PM.pdf",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600347",
+      "away": "DEN",
+      "home": "UTA",
+      "tipoff_utc": "2026-12-13T02:30:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/schedule",
+      "analyst_lean": "DEN",
+      "confidence": "MEDIUM",
+      "rationale": "Jaren Jackson Jr. OUT, Nurkic QUESTIONABLE. Jokic’in içerideki rolüne karşı Utah ön alanı eksik, Jazz’ın sezon top kaybı oranı %17,2.",
+      "counterargument": "Denver son 10’da 118,6 savunma verimliliğinde. Utah’ın evde oyun içinde kalabilmesi seçimin güvenini sınırlıyor.",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45PM.pdf",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600348",
+      "away": "ATL",
+      "home": "POR",
+      "tipoff_utc": "2026-12-13T03:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/schedule",
+      "analyst_lean": "ATL",
+      "confidence": "LOW",
+      "rationale": "Atlanta son 10’da 7–3 ve 105,8 savunma verimliliğinde. Topa baskısı, sezon top kaybı oranı %16,1 olan Portland’a ters gelebilir.",
+      "counterargument": "Portland %34,8 hücum ribaundu oranıyla kayıp pozisyonların bir kısmını geri alabiliyor. Atlanta’da McCollum ve Dort OUT.",
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45PM.pdf",
+        "https://craftednba.com/team-stats"
+      ]
+    }
+  ]
+}
