@@ -1,0 +1,618 @@
+{
+  "schema_version": "nba-historical-performance-competition-split-v1",
+  "status": "POSTGAME_DESCRIPTIVE_SHADOW_NOT_PRODUCTION",
+  "through_nba_local_date": "2026-12-11",
+  "model": "Frozen Model C v0.1",
+  "bin_columns": [
+    "MODEL",
+    "AGREE",
+    "AGREE_LOW",
+    "AGREE_MEDIUM",
+    "AGREE_HIGH"
+  ],
+  "cell_format": [
+    "correct",
+    "n"
+  ],
+  "bin_definition": "Lower inclusive, upper exclusive; final 95–100 bin includes 100. Use unrounded locked favourite probability; n=0 means unavailable, not 0% accuracy.",
+  "scope": "Only finalized games with existing pregame Model C locks and recorded retrospective; use final locked pretip analyst lean and confidence. OPPOSE and ABSTAIN excluded only from AGREE columns; MODEL includes all eligible Model C forecasts. Regular denotes non-Cup games, not the NBA official standings definition.",
+  "datasets": {
+    "REGULAR_NON_CUP": {
+      "dates": [
+        "2026-11-12",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-21",
+        "2026-11-23",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-10"
+      ],
+      "totals": [
+        [
+          75,
+          116
+        ],
+        [
+          51,
+          78
+        ],
+        [
+          19,
+          32
+        ],
+        [
+          29,
+          43
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "bins": {
+        "50": [
+          [
+            6,
+            7
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "55": [
+          [
+            12,
+            21
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "60": [
+          [
+            9,
+            16
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "65": [
+          [
+            13,
+            20
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "70": [
+          [
+            8,
+            10
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "75": [
+          [
+            7,
+            10
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "80": [
+          [
+            15,
+            21
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "85": [
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "90": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "95": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "NBA_CUP": {
+      "dates": [
+        "2026-11-13",
+        "2026-11-20",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-12-04",
+        "2026-12-08",
+        "2026-12-11"
+      ],
+      "totals": [
+        [
+          29,
+          46
+        ],
+        [
+          22,
+          28
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "bins": {
+        "50": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "55": [
+          [
+            2,
+            6
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "60": [
+          [
+            6,
+            9
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "65": [
+          [
+            5,
+            8
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "70": [
+          [
+            7,
+            12
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "75": [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "80": [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "85": [
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "90": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "95": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "pooled_reconciliation_only": [
+    [
+      104,
+      162
+    ],
+    [
+      73,
+      106
+    ],
+    [
+      31,
+      48
+    ],
+    [
+      39,
+      55
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "source_retrospectives": [
+    "2026-11-12-four-games-retro.md",
+    "2026-11-13-nine-games-retro.md",
+    "2026-11-13-cup-and-scope-addendum.md",
+    "2026-11-14-five-games-shadow-retro.json",
+    "2026-11-15-eight-games-shadow-retro.json",
+    "2026-11-16-eight-games-shadow-retro-v2.json",
+    "2026-11-18-12-games-shadow-retro.json",
+    "2026-11-19-four-games-shadow-retro.json",
+    "2026-11-20-nine-cup-games-shadow-retro-v1.json",
+    "2026-11-21-five-games-shadow-retro-v1.json",
+    "2026-11-23-ten-games-shadow-retro-v1.json",
+    "2026-11-24-three-cup-games-shadow-retro-v1.json",
+    "2026-11-25-nine-cup-games-shadow-retro-v1.json",
+    "2026-11-27-eleven-cup-games-shadow-retro-v1.json",
+    "2026-11-28-five-regular-games-shadow-retro-v1.json",
+    "2026-11-29-ten-regular-games-shadow-retro-v1.json",
+    "2026-11-30-seven-regular-games-shadow-retro-v1.json",
+    "2026-12-02-eleven-regular-games-shadow-retro-v1.json",
+    "2026-12-03-three-regular-games-shadow-retro-v1.json",
+    "2026-12-04-two-cup-quarterfinals-shadow-retro-v1.json",
+    "2026-12-06-seven-regular-games-shadow-retro-v1.json",
+    "2026-12-07-four-regular-games-shadow-retro-v1.json",
+    "2026-12-08-two-cup-semifinals-shadow-retro-v1.json",
+    "2026-12-10-thirteen-regular-games-shadow-retro-v1.json",
+    "2026-12-11-cup-final-shadow-retro-v1.json"
+  ],
+  "prior_pooled_audit": {
+    "path": "published/forecast_locks/2026-11-28-historical-performance-refinement-v1.json",
+    "prior_n": 97,
+    "all_bins_reconciled": true
+  },
+  "limitations": [
+    "12 Nov four clean-source pilot forecasts included consistently with prior table; exact calculation timestamp was not supplied.",
+    "12 and 13 Nov have no eligible locked analyst confidence/lean, so model-only.",
+    "17 Nov has no eligible Model C lock; no reconstructed forecasts. No Model C+retro pair for other omitted dates.",
+    "Small samples; descriptive conditional hit rates, not calibrated probabilities or evidence of analyst causal effect. No adjustment to frozen Model C.",
+    "Cup group-play games may also count toward official regular-season standings, but these research cohorts are disjoint.",
+    "REGULAR_NON_CUP AGREE_HIGH has three scored matches across two slates through December 10. The 70–75 cell has a single observation, and small samples are descriptive.",
+    "NBA_CUP includes 41 group-stage, 2 quarterfinal, 2 semifinal and 1 championship game with pretip locks and verified retros. Championship-specific history contains one observation."
+  ],
+  "usage": "Select only the matching competition cohort per fixture. Never pool as a substitute for missing/small cells. Report correct/n with all percentages. No retrospective reclassification of analyst opinions. Append updated dated split tables after new verified retrospectives; never edit prior forecast locks.",
+  "incremental_update": {
+    "date": "2026-12-11",
+    "regular_non_cup": 0,
+    "nba_cup": 1,
+    "cup_stage": "CHAMPIONSHIP",
+    "prior_split": "published/historical_performance/2026-12-10-competition-split-v1.json",
+    "retro": "published/retrospectives/2026-12-11-cup-final-shadow-retro-v1.json",
+    "retro_commit": "7087480dbe6ece394761bff0149be74c8918f0ef",
+    "model_correct": 0,
+    "agree_correct": 0,
+    "agree_n": 1
+  },
+  "created_at_utc": "2026-12-12T09:29:39Z"
+}
