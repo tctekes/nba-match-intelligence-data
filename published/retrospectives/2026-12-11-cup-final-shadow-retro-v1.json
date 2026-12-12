@@ -1,0 +1,299 @@
+{
+  "schema_version": "nba-locked-shadow-retro-v1",
+  "status": "POSTGAME_RETROSPECTIVE",
+  "nba_local_date": "2026-12-11",
+  "created_at_utc": "2026-12-12T09:28:49.011970+00:00",
+  "original_forecast": "published/forecast_locks/2026-12-11-cup-final-frozen-model-c-shadow-v1.json",
+  "original_forecast_commit": "019170d4cac28c040b473013576ba94d4e691f56",
+  "original_first_view": "published/forecast_locks/2026-12-11-cup-final-pre-model-independent-analyst-first-view-v1.json",
+  "original_first_view_commit": "c6e343a77fd84993079769f98d253ffa39b811e8",
+  "original_market_overlay": "published/forecast_locks/2026-12-11-cup-final-totals-overlay-v2.json",
+  "original_market_overlay_commit": "35602c3205531082bbbadfd1f5fd4fda4a64fa7c",
+  "original_forecast_sha256": "af0107ffd3830aeaec5d301907ca70e37ae672014061f567a02a1d6715d05172",
+  "original_snapshot_sha256": "54a78b7ceaeedd0ae2ad160b1bd552eae255ecc9825aa90d870b2baeff075ddf",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "locked_games": 1,
+    "verified_finals": 1,
+    "regular_non_cup": 0,
+    "cup": 1,
+    "overtime_games": 0,
+    "lock_commit_times_utc": [
+      "2026-12-11T20:20:05Z",
+      "2026-12-11T20:21:59Z",
+      "2026-12-11T20:22:48Z"
+    ]
+  },
+  "source_verification": {
+    "official_results": "https://www.nba.com/games?date=2026-12-11",
+    "independent_scoreboard": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211",
+    "independent_box_score": "https://www.espn.com/nba/boxscore/_/gameId/401909456",
+    "pretip_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_03_15PM.pdf",
+    "pretip_injury_report_utc": "2026-12-11T20:15:00Z",
+    "checks": "The NBA schedule feed and ESPN agree on the final, all quarters, and no overtime. All three commit timestamps and the locked injury report precede tipoff. Original forecast raw SHA-256 matches the market overlay. Exactly three pregame records exist for the date. Pregame scenario realized in the ESPN box score (Wembanyama 39 minutes and Harper 32). Full-game 213.5 selection graded with repository helper."
+  },
+  "metrics": {
+    "model_c": {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0,
+      "home_win_brier": 0.295404370574417,
+      "margin_mae": 11.355849274997711,
+      "total_mae": 39.5706170697371,
+      "signed_total_actual_minus_expected": -39.5706170697371
+    },
+    "analyst": {
+      "n": 1,
+      "model_correct": 0,
+      "analyst_selected": 1,
+      "analyst_correct": 0,
+      "coverage": 1,
+      "by_confidence": {
+        "LOW": {
+          "n": 1,
+          "analyst_correct": 0,
+          "analyst_selected": 1,
+          "model_correct": 0
+        },
+        "MEDIUM": {
+          "n": 0,
+          "analyst_correct": 0,
+          "analyst_selected": 0,
+          "model_correct": 0
+        },
+        "HIGH": {
+          "n": 0,
+          "analyst_correct": 0,
+          "analyst_selected": 0,
+          "model_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 1,
+          "model_correct": 0,
+          "analyst_selected": 1,
+          "analyst_correct": 0
+        },
+        "OPPOSE": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        },
+        "ABSTAIN": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "market": {
+      "n": 1,
+      "coverage": 1,
+      "win": 0,
+      "loss": 1,
+      "push": 0,
+      "raw_model_direction": {
+        "win": 0,
+        "loss": 1,
+        "push": 0
+      },
+      "by_confidence": {
+        "LOW": {
+          "win": 0,
+          "loss": 1,
+          "push": 0
+        },
+        "MEDIUM": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        },
+        "HIGH": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        }
+      }
+    }
+  },
+  "market_helper_summary": {
+    "selected_wins": 0,
+    "selected_losses": 1,
+    "selected_pushes": 0,
+    "unverified": 0,
+    "qualitative_confidence_bins": {
+      "LOW": {
+        "win": 0,
+        "loss": 1,
+        "push": 0,
+        "accuracy_excluding_push": 0
+      },
+      "MEDIUM": {
+        "win": 0,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": null
+      },
+      "HIGH": {
+        "win": 0,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": null
+      }
+    },
+    "selected_accuracy_excluding_push": 0,
+    "selection_coverage": 1
+  },
+  "games": [
+    {
+      "away": "SAS",
+      "home": "BOS",
+      "away_score": 84,
+      "home_score": 94,
+      "status": "FINAL",
+      "overtime_periods": 0,
+      "source_url": "https://www.nba.com/game/sas-vs-bos-0062600001/box-score",
+      "fixture": "SAS@BOS",
+      "fixture_id": "0062600001",
+      "espn_event_id": "401909456",
+      "tipoff_utc": "2026-12-12T01:00:00Z",
+      "is_nba_cup": true,
+      "cup_stage": "CHAMPIONSHIP",
+      "neutral_venue": true,
+      "final_status": "FINAL",
+      "quarter_scores": [
+        [
+          21,
+          19,
+          19,
+          25
+        ],
+        [
+          28,
+          25,
+          18,
+          23
+        ]
+      ],
+      "actual_winner": "BOS",
+      "actual_home_margin": 10,
+      "actual_full_game_total": 178,
+      "source_urls": [
+        "https://www.nba.com/game/sas-vs-bos-0062600001/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401909456"
+      ],
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_03_15PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-11T20:15:00Z",
+      "pretip_injury_flags": [
+        "SAS Victor Wembanyama QUESTIONABLE",
+        "SAS Dylan Harper QUESTIONABLE",
+        "SAS Keldon Johnson OUT",
+        "SAS Luke Kornet OUT",
+        "SAS Tobias Harris OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "SAS",
+        "win_probability": 0.5435111503680646,
+        "home_win_probability": 0.45648884963193537,
+        "probability_bin_lower_pct": 50,
+        "expected_home_margin": -1.3558492749977102,
+        "expected_full_game_total": 217.5706170697371,
+        "expected_away_points": 109.46323317236741,
+        "expected_home_points": 108.10738389736969,
+        "winner_correct": false,
+        "home_win_brier": 0.295404370574417,
+        "margin_absolute_error": 11.355849274997711,
+        "total_absolute_error": 39.5706170697371,
+        "signed_total_actual_minus_expected": -39.5706170697371
+      },
+      "analyst": {
+        "locked_lean": "SAS",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_assumption": "User-requested scenario: Victor Wembanyama and Dylan Harper both play meaningful minutes. Full health or absence of a minutes limit is not presumed. Both remained questionable in the official 15:15 ET report.",
+        "pretip_rationale": "Wembanyama çemberi korurken Fox ve Harper’ın hücumu sırayla yönetebilmesi Spurs’e avantaj veriyor. Wembanyama Memphis’e karşı 35 sayı, 14 ribaund ve 3 blok üretti. Bu sezon ilk Boston maçını da Spurs 21 farkla kazandı. Tek eşleşmeyi destekleyici kanıt olarak kullanıyorum.",
+        "pretip_counterargument": "Boston dört galibiyetle geliyor. Tatum Atlanta yarı finalinde 33 sayı attı ve dış şutla Spurs’ün çember savunmasını aşabilir. Keldon Johnson ve Luke Kornet kesin yok. Wembanyama’nın hareketi veya Harper’ın dakikası sınırlanırsa Spurs üstünlüğüm kaybolabilir.",
+        "condition_satisfied": true,
+        "condition_evidence": {
+          "Victor Wembanyama_minutes": 39,
+          "Dylan Harper_minutes": 32
+        }
+      },
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          1,
+          2
+        ],
+        "all_agree": [
+          1,
+          1
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          1
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "SAS",
+        "home": "BOS",
+        "tipoff_utc": "2026-12-12T01:00:00Z",
+        "is_nba_cup": true,
+        "cup_stage": "CHAMPIONSHIP",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule?lid=x8qnl4yqrmyp",
+        "model_predicted_winner": "SAS",
+        "model_winner_probability": 0.5435111503680646,
+        "model_expected_home_margin": -1.3558492749977102,
+        "model_expected_full_game_total": 217.5706170697371,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet (1xbet.mobi)",
+        "market_source_url": "https://1xbet.mobi/tr/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-11T20:22:48Z",
+        "market_line": 213.5,
+        "over_decimal": 1.94,
+        "under_decimal": 1.92,
+        "delta": 4.07061707,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Model toplamı 217,57 ile ana baremin 4,07 sayı üstünde. Wembanyama ve Harper anlamlı süre aldığında Spurs’ün yarı saha üretimi ve Boston’un dış şutu Üst’ü destekliyor. Boston’un yavaş temposu ve iki güçlü savunma riski artırıyor. Yarı final toplamları 200 ve 208’di. Kadro kullanım varsayımı düşük güvenin parçası.",
+        "analyst_reviewed_at_utc": "2026-12-11T20:22:48Z",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    }
+  ],
+  "review": [
+    {
+      "fixture": "SAS@BOS",
+      "finding": "Boston's 17–5 offensive rebounding edge and 5–12 turnover count accompanied 98 field goal attempts to San Antonio's 79. Tatum shot 0/7 from three but had 18 rebounds. George scored 22, including the fastbreak dunk and three concluding the decisive 11–1 response after San Antonio pulled within four. Boston's edge came with 34/98 shooting rather than a hot team shooting night.",
+      "sources": [
+        "https://www.espn.com/nba/boxscore/_/gameId/401909456",
+        "https://www.reuters.com/sports/celtics-defense-clamps-down-spurs-nba-cup-final-victory--flm-2026-12-12/"
+      ]
+    },
+    {
+      "fixture": "SAS@BOS",
+      "finding": "Wembanyama 30 points and 14 rebounds in 39 minutes, and Harper 11 points and seven assists in 32 minutes. Both played meaningful minutes, so the losing Spurs lean is scored. Fox left in the third with a reported right hamstring injury, a post-tip event. San Antonio's 84 points fell 25.46 short of its team projection, while Boston's 94 fell 14.11 short. The 178 final total was 39.57 below Model C and 35.5 below the locked line. The final and two semifinals produced 178, 208 and 200 respectively. Three games are descriptive and insufficient to calibrate a Cup adjustment.",
+      "sources": [
+        "https://www.espn.com/nba/boxscore/_/gameId/401909456",
+        "https://www.reuters.com/sports/celtics-defense-clamps-down-spurs-nba-cup-final-victory--flm-2026-12-12/",
+        "https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8"
+      ]
+    }
+  ],
+  "guardrails": {
+    "model_unchanged": true,
+    "original_forecast_unchanged": true,
+    "production_pointer_advanced": false,
+    "confidence_posthoc_relabeling": false
+  }
+}
