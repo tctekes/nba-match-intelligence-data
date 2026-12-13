@@ -1,0 +1,191 @@
+{
+  "schema_version": "v1",
+  "status": "LOCKED_PREGAME_INDEPENDENT_ANALYST_SHADOW",
+  "generated_at_utc": "2026-12-13T18:25:57Z",
+  "nba_slate_date": "2026-12-13",
+  "nba_local_date": "2026-12-13",
+  "turkey_slate": "13 Aralık 2026 gecesi → 14 Aralık sabahı",
+  "source_schedule_url": "https://www.nba.com/games?date=2026-12-13",
+  "injury_report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-13T18:15:00Z",
+  "games": [
+    {
+      "game_id": "0022600349",
+      "away": "BOS",
+      "home": "BKN",
+      "tipoff_utc": "2026-12-13T20:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-13",
+      "analyst_lean": "BOS",
+      "confidence": "MEDIUM",
+      "rationale": "Boston sezon boyunca rakiplerini %50,3 efektif şutta tutuyor ve rakip top kaybı oranı %16,9. Brooklyn’in %17,6 top kaybı bu baskıyla kötü eşleşiyor.",
+      "counterargument": "Brooklyn üç maçtır kazanıyor. Boston’da Pritchard OUT, George ve Queta QUESTIONABLE. Nets’te Murphy ve Poole AVAILABLE; bu statü dakika teyidi vermiyor.",
+      "injury_flags": [
+        "BOS Payton Pritchard OUT",
+        "BOS Paul George QUESTIONABLE",
+        "BOS Neemias Queta QUESTIONABLE",
+        "BKN Trey Murphy III AVAILABLE",
+        "BKN Jordan Poole AVAILABLE"
+      ],
+      "team_character": [
+        "5–5 · 4G",
+        "5–5 · 3G"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+        "https://craftednba.com/team-stats",
+        "https://scoreprob.com/basketball/nba/standings"
+      ]
+    },
+    {
+      "game_id": "0022600350",
+      "away": "TOR",
+      "home": "OKC",
+      "tipoff_utc": "2026-12-13T20:30:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-13",
+      "analyst_lean": "TOR",
+      "confidence": "LOW",
+      "rationale": "Toronto son 10 maçta 100 pozisyon başına 120,0 sayı üretti ve sezon hücum ribaundu oranı %35,0. Holmgren ve Jalen Williams yokken Toronto’nun ikinci şans üretimi bu maçı çevirebilir.",
+      "counterargument": "Kawhi Leonard OUT. OKC topu sezon boyu iyi koruyor (%12,6 top kaybı) ve son maçını kazandı. Toronto rakibe yüksek serbest atış oranı veriyor.",
+      "injury_flags": [
+        "TOR Kawhi Leonard OUT",
+        "OKC Chet Holmgren OUT",
+        "OKC Jalen Williams OUT",
+        "OKC Cason Wallace OUT"
+      ],
+      "team_character": [
+        "5–5 · 2G",
+        "3–7"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+        "https://craftednba.com/team-stats",
+        "https://scoreprob.com/basketball/nba/standings"
+      ]
+    },
+    {
+      "game_id": "0022600351",
+      "away": "DET",
+      "home": "IND",
+      "tipoff_utc": "2026-12-13T22:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-13",
+      "analyst_lean": "DET",
+      "confidence": "LOW",
+      "rationale": "Detroit deplasmanda 9–3. Son 10’da 105,9 savunma verimliliği ve sezonda %18,2 rakip top kaybı ile Indiana’nın rahat ilk aksiyonlarını bozabilir.",
+      "counterargument": "Cunningham ve Duren OUT. Haliburton QUESTIONABLE. Indiana’nın topu iyi koruması ve 100,8 sezon temposu Detroit’in eksik rotasyonuna baskı kurabilir.",
+      "injury_flags": [
+        "DET Cade Cunningham OUT",
+        "DET Jalen Duren OUT",
+        "DET Paul Reed OUT",
+        "IND Tyrese Haliburton QUESTIONABLE"
+      ],
+      "team_character": [
+        "6–4 · Deplasman 9–3",
+        "4–6"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+        "https://craftednba.com/team-stats",
+        "https://scoreprob.com/basketball/nba/standings"
+      ]
+    },
+    {
+      "game_id": "0022600352",
+      "away": "HOU",
+      "home": "CHI",
+      "tipoff_utc": "2026-12-13T23:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-13",
+      "analyst_lean": "HOU",
+      "confidence": "HIGH",
+      "rationale": "Houston yedi maçtır kazanıyor. %35,4 hücum ribaundu oranı, rakibine %35,0 veren Chicago’ya karşı öne çıkıyor. Houston son 10’da 123,5 hücum verimliliğinde.",
+      "counterargument": "Chicago son 10’da 6–4 ve savunması sezon ortalamasına göre toparlandı. Houston’ın deplasman kaydı 6–4. Chicago’da Norman Powell OUT.",
+      "injury_flags": [
+        "CHI Norman Powell OUT",
+        "CHI Caleb Wilson OUT"
+      ],
+      "team_character": [
+        "8–2 · 7G",
+        "6–4"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+        "https://craftednba.com/team-stats",
+        "https://scoreprob.com/basketball/nba/standings"
+      ]
+    },
+    {
+      "game_id": "0022600353",
+      "away": "LAC",
+      "home": "SAS",
+      "tipoff_utc": "2026-12-14T00:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-13",
+      "analyst_lean": "SAS",
+      "confidence": "MEDIUM",
+      "rationale": "Clippers deplasmanda 1–11 ve son 10’da 107,4 hücum verimliliğinde. San Antonio’nun %12,9 top kaybı oranı, bu zayıf hücuma geçiş fırsatı vermeden avantaj kurabilir.",
+      "counterargument": "Fox OUT, Wembanyama ve Harper QUESTIONABLE. Wembanyama oynamazsa Spurs’ün pota altı ve yaratıcı rotasyon avantajı küçülür.",
+      "injury_flags": [
+        "LAC Bradley Beal OUT",
+        "SAS De’Aaron Fox OUT",
+        "SAS Victor Wembanyama QUESTIONABLE",
+        "SAS Dylan Harper QUESTIONABLE",
+        "SAS Keldon Johnson OUT"
+      ],
+      "team_character": [
+        "1–9 · Deplasman 1–11",
+        "8–2 · Evinde 10–3"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+        "https://craftednba.com/team-stats",
+        "https://scoreprob.com/basketball/nba/standings"
+      ]
+    },
+    {
+      "game_id": "0022600354",
+      "away": "NOP",
+      "home": "SAC",
+      "tipoff_utc": "2026-12-14T02:00:00Z",
+      "neutral_venue": false,
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-13",
+      "analyst_lean": "NOP",
+      "confidence": "LOW",
+      "rationale": "Sacramento evinde 2–12 ve sezonda rakiplerine %56,3 efektif şut veriyor. New Orleans’ın yüksek serbest atış oranı, zor şutlarla yaşamak zorunda kalmadan sayı bulmasına yardım edebilir.",
+      "counterargument": "New Orleans da son 10’da 2–8, sezonda %51,0 efektif şutta. Mathurin ve Keegan Murray QUESTIONABLE. Sacramento son maçını kazandı.",
+      "injury_flags": [
+        "NOP Bennedict Mathurin QUESTIONABLE",
+        "SAC Keegan Murray QUESTIONABLE"
+      ],
+      "team_character": [
+        "2–8 · 3M",
+        "2–8 · Evinde 2–12"
+      ],
+      "source_urls": [
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+        "https://craftednba.com/team-stats",
+        "https://scoreprob.com/basketball/nba/standings"
+      ]
+    }
+  ]
+}
