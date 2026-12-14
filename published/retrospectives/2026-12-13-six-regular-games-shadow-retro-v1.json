@@ -1,0 +1,877 @@
+{
+  "schema_version": "nba-locked-shadow-retro-v1",
+  "status": "POSTGAME_RETROSPECTIVE",
+  "nba_local_date": "2026-12-13",
+  "created_at_utc": "2026-12-14T10:14:55.143967+00:00",
+  "original_forecast": "published/forecast_locks/2026-12-13-six-regular-season-frozen-model-c-shadow-v1.json",
+  "original_forecast_commit": "c661f8508db0c50470ac3f42d4770e53b2316de1",
+  "original_first_view": "published/forecast_locks/2026-12-13-pre-model-independent-analyst-first-view-v1.json",
+  "original_first_view_commit": "aebfef8b432598674399e719305e616646933c15",
+  "original_market_overlay": "published/forecast_locks/2026-12-13-six-regular-season-ou-market-overlay-v2.json",
+  "original_market_overlay_commit": "b28157866c2f9dec679f65a18205cf056006b56f",
+  "original_forecast_sha256": "e1fc920389de7c71373967e8b6d18de72cccfaddc86073c8fbacbf651763168b",
+  "original_snapshot_sha256": "6066991b99c57ce20c2e84b2b7cc45bc3d15436a3cab2f69bd24aec41251b3e0",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "locked_games": 6,
+    "verified_finals": 6,
+    "regular_non_cup": 6,
+    "cup": 0,
+    "overtime_games": 1,
+    "lock_commit_times_utc": [
+      "2026-12-13T18:25:57Z",
+      "2026-12-13T18:28:00Z",
+      "2026-12-13T18:28:46Z"
+    ]
+  },
+  "source_verification": {
+    "official_results": "https://www.nba.com/games?date=2026-12-13",
+    "independent_scoreboard": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213",
+    "pretip_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+    "pretip_injury_report_utc": "2026-12-13T18:15:00Z",
+    "checks": "All six official NBA fixture IDs, final scores and period lines agree with ESPN. One game finished in overtime; all period sums reconcile. Commit dates precede each tip and the independent analyst commit precedes model execution. Main lock directory had no later Dec 13 versions. The original forecast SHA-256 matches the overlay. The accepted candidate bytes match the archived SHA-256. O/U helper and independent grading agree."
+  },
+  "metrics": {
+    "model_c": {
+      "n": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666,
+      "home_win_brier": 0.24285216618543196,
+      "margin_mae": 9.993509220884942,
+      "total_mae": 5.541607528095312,
+      "signed_total_actual_minus_expected": -1.0009048043124078
+    },
+    "analyst": {
+      "n": 6,
+      "model_correct": 4,
+      "analyst_selected": 6,
+      "analyst_correct": 3,
+      "coverage": 1,
+      "by_confidence": {
+        "LOW": {
+          "n": 3,
+          "model_correct": 2,
+          "analyst_selected": 3,
+          "analyst_correct": 1
+        },
+        "MEDIUM": {
+          "n": 2,
+          "model_correct": 2,
+          "analyst_selected": 2,
+          "analyst_correct": 2
+        },
+        "HIGH": {
+          "n": 1,
+          "model_correct": 0,
+          "analyst_selected": 1,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 5,
+          "model_correct": 3,
+          "analyst_selected": 5,
+          "analyst_correct": 3
+        },
+        "OPPOSE": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 0
+        },
+        "ABSTAIN": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "market": {
+      "n": 6,
+      "coverage": 1,
+      "win": 3,
+      "loss": 3,
+      "push": 0,
+      "raw_model_direction": {
+        "win": 4,
+        "loss": 2,
+        "push": 0
+      },
+      "by_confidence": {
+        "LOW": {
+          "win": 3,
+          "loss": 2,
+          "push": 0
+        },
+        "MEDIUM": {
+          "win": 0,
+          "loss": 1,
+          "push": 0
+        },
+        "HIGH": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        }
+      },
+      "direction_overrides": {
+        "n": 3,
+        "chosen_wins": 1,
+        "raw_direction_wins": 2,
+        "fixtures": [
+          "DET@IND",
+          "LAC@SAS",
+          "NOP@SAC"
+        ]
+      }
+    }
+  },
+  "market_helper_summary": {
+    "selected_wins": 3,
+    "selected_losses": 3,
+    "selected_pushes": 0,
+    "unverified": 0,
+    "qualitative_confidence_bins": {
+      "LOW": {
+        "win": 3,
+        "loss": 2,
+        "push": 0,
+        "accuracy_excluding_push": 0.6
+      },
+      "MEDIUM": {
+        "win": 0,
+        "loss": 1,
+        "push": 0,
+        "accuracy_excluding_push": 0
+      },
+      "HIGH": {
+        "win": 0,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": null
+      }
+    },
+    "selected_accuracy_excluding_push": 0.5,
+    "selection_coverage": 1
+  },
+  "basketball_notes": [
+    {
+      "fixture": "HOU@CHI",
+      "finding": "En yüksek güvenli kazanan ve orta güvenli 226,5 Üst kaçtı. Houston hücum ribaundunda 11–7 ve boyalı alanda 72–58 üstün kaldı. Dış şutta Houston 5/29, Chicago 15/40. Chicago bench sayısı 52–20. Maç önü ribaund avantajı gerçekleşti, fakat şut ve rotasyon farkını dengeleyemedi.",
+      "source_urls": [
+        "https://www.cbssports.com/nba/gametracker/NBA_20261213_HOU@CHI/",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910101"
+      ]
+    },
+    {
+      "fixture": "DET@IND",
+      "finding": "Model Detroit +6,50 beklerken Indiana 14 farkla kazandı. Haliburton maç önünde OUT oldu, ama Jalen Duren’in yokluğunda Ivica Zubac 28 sayı ve 16 ribaund üretti. Indiana hücum ribaundlarını 16–10 aldı ve Aaron Nesmith 32 attı. Detroit savunması ve deplasman karnesi üzerine kurduğumuz argüman bu eşleşmedeki pota altı açığını karşılayamadı.",
+      "source_url": "https://www.nba.com/pacers/news/game-rewind-pacers-pistons-20261213"
+    },
+    {
+      "fixture": "LAC@SAS",
+      "finding": "Wembanyama oynadı ve 46 sayı, 15 ribaundla Spurs’ün 24 sayı geriden dönüşünü taşıdı. Model +14,23 bekledi, fark uzatma sonunda +5 oldu. Kazanan iki katmanda da doğru ve 222,5 Alt uzatma dahil 217 ile kazandı.",
+      "source_url": "https://www.cbssports.com/nba/news/victor-wembanyama-scores-46-spurs-rally-from-24-down-to-top-clippers/"
+    },
+    {
+      "fixture": "TOR@OKC",
+      "finding": "Toronto hücum ribaundlarını 17–8 aldı ve son çeyreğe 88–85 önde girdi; analistin işaret ettiği mekanizma gerçekleşti. Toronto 9/32 üçlükte kaldı, SGA 32 sayı attı ve OKC son çeyreği 31–22 alarak maçı çevirdi. Günün tek kazanan ayrışmasında Model C isabet etti.",
+      "source_urls": [
+        "https://www.cbssports.com/nba/gametracker/recap/NBA_20261213_TOR@OKC/",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910099"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "fixture": "BOS@BKN",
+      "fixture_id": "0022600349",
+      "away": "BOS",
+      "home": "BKN",
+      "tipoff_utc": "2026-12-13T20:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 115,
+      "home_score": 105,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          23,
+          24,
+          44,
+          24
+        ],
+        [
+          29,
+          26,
+          22,
+          28
+        ]
+      ],
+      "actual_winner": "BOS",
+      "actual_home_margin": -10,
+      "actual_full_game_total": 220,
+      "source_urls": [
+        "https://www.nba.com/game/bos-vs-bkn-0022600349/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910098"
+      ],
+      "espn_event_id": "401910098",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-13T18:15:00Z",
+      "pretip_injury_flags": [
+        "BOS Payton Pritchard OUT",
+        "BOS Paul George QUESTIONABLE",
+        "BOS Neemias Queta QUESTIONABLE",
+        "BKN Trey Murphy III AVAILABLE",
+        "BKN Jordan Poole AVAILABLE"
+      ],
+      "model_c": {
+        "predicted_winner": "BOS",
+        "win_probability": 0.815515011330134,
+        "home_win_probability": 0.18448498866986598,
+        "probability_bin_lower_pct": 80,
+        "expected_home_margin": -11.548972010531067,
+        "expected_full_game_total": 218.99656193891227,
+        "expected_away_points": 115.27276697472166,
+        "expected_home_points": 103.7237949641906,
+        "winner_correct": true,
+        "home_win_brier": 0.034034711044520584,
+        "margin_absolute_error": 1.5489720105310667,
+        "total_absolute_error": 1.003438061087735,
+        "signed_total_actual_minus_expected": 1.003438061087735
+      },
+      "analyst": {
+        "locked_lean": "BOS",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Boston sezon boyunca rakiplerini %50,3 efektif şutta tutuyor ve rakip top kaybı oranı %16,9. Brooklyn’in %17,6 top kaybı bu baskıyla kötü eşleşiyor.",
+        "pretip_counterargument": "Brooklyn üç maçtır kazanıyor. Boston’da Pritchard OUT, George ve Queta QUESTIONABLE. Nets’te Murphy ve Poole AVAILABLE; bu statü dakika teyidi vermiyor.",
+        "team_character": [
+          "BOS 5–5 · 4G",
+          "BKN 5–5 · 3G"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 80,
+        "model_hits": [
+          16,
+          22
+        ],
+        "all_agree": [
+          15,
+          21
+        ],
+        "matching_agreement_and_confidence": [
+          10,
+          15
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "BOS",
+        "home": "BKN",
+        "tipoff_utc": "2026-12-13T20:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-13",
+        "model_predicted_winner": "BOS",
+        "model_winner_probability": 0.815515011330134,
+        "model_expected_home_margin": -11.548972010531067,
+        "model_expected_full_game_total": 218.99656193891227,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-13T18:28:10Z",
+        "market_line": 212.5,
+        "over_decimal": 1.938,
+        "under_decimal": 1.922,
+        "delta": 6.49656194,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Brooklyn son 10’da 100 pozisyonda 119,2 sayı verdi. Model 212,5’in 6,50 sayı üstünde. Boston’un 96,7 temposu, savunması ve Pritchard’ın yokluğu güveni düşürüyor.",
+        "analyst_reviewed_at_utc": "2026-12-13T18:28:45Z",
+        "grade": "WIN",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "TOR@OKC",
+      "fixture_id": "0022600350",
+      "away": "TOR",
+      "home": "OKC",
+      "tipoff_utc": "2026-12-13T20:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 110,
+      "home_score": 116,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          26,
+          28,
+          34,
+          22
+        ],
+        [
+          27,
+          32,
+          26,
+          31
+        ]
+      ],
+      "actual_winner": "OKC",
+      "actual_home_margin": 6,
+      "actual_full_game_total": 226,
+      "source_urls": [
+        "https://www.nba.com/game/tor-vs-okc-0022600350/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910099"
+      ],
+      "espn_event_id": "401910099",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-13T18:15:00Z",
+      "pretip_injury_flags": [
+        "TOR Kawhi Leonard OUT",
+        "OKC Chet Holmgren OUT",
+        "OKC Jalen Williams OUT",
+        "OKC Cason Wallace OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "OKC",
+        "win_probability": 0.6503472968108251,
+        "home_win_probability": 0.6503472968108251,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 4.822131274069276,
+        "expected_full_game_total": 223.6921975990796,
+        "expected_away_points": 109.43503316250516,
+        "expected_home_points": 114.25716443657444,
+        "winner_correct": true,
+        "home_win_brier": 0.12225701284749721,
+        "margin_absolute_error": 1.1778687259307237,
+        "total_absolute_error": 2.3078024009203943,
+        "signed_total_actual_minus_expected": 2.3078024009203943
+      },
+      "analyst": {
+        "locked_lean": "TOR",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": false,
+        "pretip_rationale": "Toronto son 10 maçta 100 pozisyon başına 120,0 sayı üretti ve sezon hücum ribaundu oranı %35,0. Holmgren ve Jalen Williams yokken Toronto’nun ikinci şans üretimi bu maçı çevirebilir.",
+        "pretip_counterargument": "Kawhi Leonard OUT. OKC topu sezon boyu iyi koruyor (%12,6 top kaybı) ve son maçını kazandı. Toronto rakibe yüksek serbest atış oranı veriyor.",
+        "team_character": [
+          "TOR 5–5 · 2G",
+          "OKC 3–7"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          14,
+          21
+        ],
+        "all_agree": [
+          7,
+          12
+        ],
+        "matching_agreement_and_confidence": null,
+        "relationship": "OPPOSE"
+      },
+      "market": {
+        "away": "TOR",
+        "home": "OKC",
+        "tipoff_utc": "2026-12-13T20:30:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-13",
+        "model_predicted_winner": "OKC",
+        "model_winner_probability": 0.6503472968108251,
+        "model_expected_home_margin": 4.822131274069276,
+        "model_expected_full_game_total": 223.6921975990796,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-13T18:28:10Z",
+        "market_line": 223.5,
+        "over_decimal": 1.922,
+        "under_decimal": 1.938,
+        "delta": 0.1921976,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Toronto son 10’da 120,0 hücum verimliliğinde. Son 10 savunmaları Toronto’da 117,2 ve OKC’de 117,8. Kawhi ve Jalen Williams’ın yokluğu skoru aşağı çekebilir, model farkı sadece 0,19.",
+        "analyst_reviewed_at_utc": "2026-12-13T18:28:45Z",
+        "grade": "WIN",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "DET@IND",
+      "fixture_id": "0022600351",
+      "away": "DET",
+      "home": "IND",
+      "tipoff_utc": "2026-12-13T22:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 108,
+      "home_score": 122,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          24,
+          29,
+          28,
+          27
+        ],
+        [
+          23,
+          41,
+          29,
+          29
+        ]
+      ],
+      "actual_winner": "IND",
+      "actual_home_margin": 14,
+      "actual_full_game_total": 230,
+      "source_urls": [
+        "https://www.nba.com/game/det-vs-ind-0022600351/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910100"
+      ],
+      "espn_event_id": "401910100",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-13T18:15:00Z",
+      "pretip_injury_flags": [
+        "DET Cade Cunningham OUT",
+        "DET Jalen Duren OUT",
+        "DET Paul Reed OUT",
+        "IND Tyrese Haliburton QUESTIONABLE"
+      ],
+      "model_c": {
+        "predicted_winner": "DET",
+        "win_probability": 0.6977850397891926,
+        "home_win_probability": 0.3022149602108074,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": -6.502170795308195,
+        "expected_full_game_total": 219.71653062186786,
+        "expected_away_points": 113.10935070858802,
+        "expected_home_points": 106.60717991327984,
+        "winner_correct": false,
+        "home_win_brier": 0.4869039617536051,
+        "margin_absolute_error": 20.502170795308196,
+        "total_absolute_error": 10.28346937813214,
+        "signed_total_actual_minus_expected": 10.28346937813214
+      },
+      "analyst": {
+        "locked_lean": "DET",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Detroit deplasmanda 9–3. Son 10’da 105,9 savunma verimliliği ve sezonda %18,2 rakip top kaybı ile Indiana’nın rahat ilk aksiyonlarını bozabilir.",
+        "pretip_counterargument": "Cunningham ve Duren OUT. Haliburton QUESTIONABLE. Indiana’nın topu iyi koruması ve 100,8 sezon temposu Detroit’in eksik rotasyonuna baskı kurabilir.",
+        "team_character": [
+          "DET 6–4 · Deplasman 9–3",
+          "IND 4–6"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          14,
+          21
+        ],
+        "all_agree": [
+          7,
+          12
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          6
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "DET",
+        "home": "IND",
+        "tipoff_utc": "2026-12-13T22:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-13",
+        "model_predicted_winner": "DET",
+        "model_winner_probability": 0.6977850397891926,
+        "model_expected_home_margin": -6.502170795308195,
+        "model_expected_full_game_total": 219.71653062186786,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-13T18:28:10Z",
+        "market_line": 218.5,
+        "over_decimal": 1.955,
+        "under_decimal": 1.905,
+        "delta": 1.21653062,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Detroit’in son 10 savunması 105,9 ve Cunningham ile Duren OUT. Indiana’nın 100,8 temposu ve Haliburton’ın oynama ihtimali karşı risk. Model baremin 1,22 üstünde.",
+        "analyst_reviewed_at_utc": "2026-12-13T18:28:45Z",
+        "grade": "LOSS",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "HOU@CHI",
+      "fixture_id": "0022600352",
+      "away": "HOU",
+      "home": "CHI",
+      "tipoff_utc": "2026-12-13T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 107,
+      "home_score": 115,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          29,
+          24,
+          36,
+          18
+        ],
+        [
+          25,
+          30,
+          35,
+          25
+        ]
+      ],
+      "actual_winner": "CHI",
+      "actual_home_margin": 8,
+      "actual_full_game_total": 222,
+      "source_urls": [
+        "https://www.nba.com/game/hou-vs-chi-0022600352/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910101"
+      ],
+      "espn_event_id": "401910101",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-13T18:15:00Z",
+      "pretip_injury_flags": [
+        "CHI Norman Powell OUT",
+        "CHI Caleb Wilson OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "HOU",
+        "win_probability": 0.7946501733988336,
+        "home_win_probability": 0.20534982660116644,
+        "probability_bin_lower_pct": 75,
+        "expected_home_margin": -10.514987685268832,
+        "expected_full_game_total": 233.66561871115508,
+        "expected_away_points": 122.09030319821196,
+        "expected_home_points": 111.57531551294312,
+        "winner_correct": false,
+        "home_win_brier": 0.6314688980827963,
+        "margin_absolute_error": 18.51498768526883,
+        "total_absolute_error": 11.665618711155076,
+        "signed_total_actual_minus_expected": -11.665618711155076
+      },
+      "analyst": {
+        "locked_lean": "HOU",
+        "confidence": "HIGH",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Houston yedi maçtır kazanıyor. %35,4 hücum ribaundu oranı, rakibine %35,0 veren Chicago’ya karşı öne çıkıyor. Houston son 10’da 123,5 hücum verimliliğinde.",
+        "pretip_counterargument": "Chicago son 10’da 6–4 ve savunması sezon ortalamasına göre toparlandı. Houston’ın deplasman kaydı 6–4. Chicago’da Norman Powell OUT.",
+        "team_character": [
+          "HOU 8–2 · 7G",
+          "CHI 6–4"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 75,
+        "model_hits": [
+          7,
+          10
+        ],
+        "all_agree": [
+          6,
+          9
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          1
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "HOU",
+        "home": "CHI",
+        "tipoff_utc": "2026-12-13T23:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-13",
+        "model_predicted_winner": "HOU",
+        "model_winner_probability": 0.7946501733988336,
+        "model_expected_home_margin": -10.514987685268832,
+        "model_expected_full_game_total": 233.66561871115508,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-13T18:28:10Z",
+        "market_line": 226.5,
+        "over_decimal": 1.964,
+        "under_decimal": 1.897,
+        "delta": 7.16561871,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "MEDIUM",
+        "analyst_rationale": "Houston son 10’da 123,5 hücum verimliliğinde. Chicago’nun verdiği hücum ribaundları ve 101,2 temposu 226,5 üzerine alan açıyor. Houston daha yavaş oynuyor ve Chicago’nun savunması son 10’da toparlandı.",
+        "analyst_reviewed_at_utc": "2026-12-13T18:28:45Z",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "LAC@SAS",
+      "fixture_id": "0022600353",
+      "away": "LAC",
+      "home": "SAS",
+      "tipoff_utc": "2026-12-14T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 106,
+      "home_score": 111,
+      "overtime_periods": 1,
+      "quarter_scores": [
+        [
+          36,
+          26,
+          15,
+          20,
+          9
+        ],
+        [
+          15,
+          29,
+          26,
+          27,
+          14
+        ]
+      ],
+      "actual_winner": "SAS",
+      "actual_home_margin": 5,
+      "actual_full_game_total": 217,
+      "source_urls": [
+        "https://www.nba.com/game/lac-vs-sas-0022600353/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910102"
+      ],
+      "espn_event_id": "401910102",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-13T18:15:00Z",
+      "pretip_injury_flags": [
+        "LAC Bradley Beal OUT",
+        "SAS De’Aaron Fox OUT",
+        "SAS Victor Wembanyama QUESTIONABLE",
+        "SAS Dylan Harper QUESTIONABLE",
+        "SAS Keldon Johnson OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "SAS",
+        "win_probability": 0.8619382243148068,
+        "home_win_probability": 0.8619382243148068,
+        "probability_bin_lower_pct": 85,
+        "expected_home_margin": 14.231598964300115,
+        "expected_full_game_total": 224.96191828606808,
+        "expected_away_points": 105.36515966088399,
+        "expected_home_points": 119.5967586251841,
+        "winner_correct": true,
+        "home_win_brier": 0.0190610539053486,
+        "margin_absolute_error": 9.231598964300115,
+        "total_absolute_error": 7.961918286068084,
+        "signed_total_actual_minus_expected": -7.961918286068084
+      },
+      "analyst": {
+        "locked_lean": "SAS",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Clippers deplasmanda 1–11 ve son 10’da 107,4 hücum verimliliğinde. San Antonio’nun %12,9 top kaybı oranı, bu zayıf hücuma geçiş fırsatı vermeden avantaj kurabilir.",
+        "pretip_counterargument": "Fox OUT, Wembanyama ve Harper QUESTIONABLE. Wembanyama oynamazsa Spurs’ün pota altı ve yaratıcı rotasyon avantajı küçülür.",
+        "team_character": [
+          "LAC 1–9 · Deplasman 1–11",
+          "SAS 8–2 · Evinde 10–3"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 85,
+        "model_hits": [
+          5,
+          11
+        ],
+        "all_agree": [
+          5,
+          11
+        ],
+        "matching_agreement_and_confidence": [
+          3,
+          7
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "LAC",
+        "home": "SAS",
+        "tipoff_utc": "2026-12-14T00:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-13",
+        "model_predicted_winner": "SAS",
+        "model_winner_probability": 0.8619382243148068,
+        "model_expected_home_margin": 14.231598964300115,
+        "model_expected_full_game_total": 224.96191828606808,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-13T18:28:10Z",
+        "market_line": 222.5,
+        "over_decimal": 1.955,
+        "under_decimal": 1.905,
+        "delta": 2.46191829,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Clippers son 10’da 107,4 hücum verimliliğinde. Fox OUT ve Spurs’ün iki yaratıcısının statüsü belirsiz. Spurs evinde farkı büyütüp tek başına yüksek skora çıkabilir, model baremin 2,46 üstünde.",
+        "analyst_reviewed_at_utc": "2026-12-13T18:28:45Z",
+        "grade": "WIN",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "NOP@SAC",
+      "fixture_id": "0022600354",
+      "away": "NOP",
+      "home": "SAC",
+      "tipoff_utc": "2026-12-14T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 122,
+      "home_score": 110,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          27,
+          41,
+          24,
+          30
+        ],
+        [
+          27,
+          27,
+          24,
+          32
+        ]
+      ],
+      "actual_winner": "NOP",
+      "actual_home_margin": -12,
+      "actual_full_game_total": 232,
+      "source_urls": [
+        "https://www.nba.com/game/nop-vs-sac-0022600354/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910103"
+      ],
+      "espn_event_id": "401910103",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_15PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-13T18:15:00Z",
+      "pretip_injury_flags": [
+        "NOP Bennedict Mathurin QUESTIONABLE",
+        "SAC Keegan Murray QUESTIONABLE"
+      ],
+      "model_c": {
+        "predicted_winner": "NOP",
+        "win_probability": 0.5957879770728931,
+        "home_win_probability": 0.40421202292710684,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": -3.0145428560292835,
+        "expected_full_game_total": 231.97260166879155,
+        "expected_away_points": 117.49357226241042,
+        "expected_home_points": 114.47902940638113,
+        "winner_correct": true,
+        "home_win_brier": 0.16338735947882393,
+        "margin_absolute_error": 8.985457143970716,
+        "total_absolute_error": 0.02739833120844537,
+        "signed_total_actual_minus_expected": 0.02739833120844537
+      },
+      "analyst": {
+        "locked_lean": "NOP",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Sacramento evinde 2–12 ve sezonda rakiplerine %56,3 efektif şut veriyor. New Orleans’ın yüksek serbest atış oranı, zor şutlarla yaşamak zorunda kalmadan sayı bulmasına yardım edebilir.",
+        "pretip_counterargument": "New Orleans da son 10’da 2–8, sezonda %51,0 efektif şutta. Mathurin ve Keegan Murray QUESTIONABLE. Sacramento son maçını kazandı.",
+        "team_character": [
+          "NOP 2–8 · 3M",
+          "SAC 2–8 · Evinde 2–12"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          13,
+          23
+        ],
+        "all_agree": [
+          3,
+          7
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          6
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "NOP",
+        "home": "SAC",
+        "tipoff_utc": "2026-12-14T02:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-13",
+        "model_predicted_winner": "NOP",
+        "model_winner_probability": 0.5957879770728931,
+        "model_expected_home_margin": -3.0145428560292835,
+        "model_expected_full_game_total": 231.97260166879155,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "1xBet",
+        "market_source_url": "https://1xbet.mobi/en/line/basketball/13589-nba",
+        "market_captured_at_utc": "2026-12-13T18:28:10Z",
+        "market_line": 231.5,
+        "over_decimal": 1.93,
+        "under_decimal": 1.93,
+        "delta": 0.47260167,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "İki takımın sezon efektif şutu %52’nin altında. Sacramento son 10’da 106,0 hücum verimliliğinde. İki savunma da kolay isabet veriyor ve Pelicans serbest atışla toplamı yukarı taşıyabilir. Model farkı +0,47.",
+        "analyst_reviewed_at_utc": "2026-12-13T18:28:45Z",
+        "grade": "LOSS",
+        "raw_model_grade": "WIN"
+      }
+    }
+  ]
+}
