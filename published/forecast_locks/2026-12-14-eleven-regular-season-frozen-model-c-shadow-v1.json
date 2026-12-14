@@ -1,0 +1,711 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-14",
+  "generated_at_utc": "2026-12-14T20:13:54.709255+00:00",
+  "lock_record_assembled_at_utc": "2026-12-14T20:14:18Z",
+  "first_analyst_path": "published/forecast_locks/2026-12-14-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "b1969a52c44735a12bf229d2156d959f67bdeea9",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "current_snapshot_path": "published/accepted_candidates/2026-12-13-accepted-3be1424c386a.json",
+  "current_snapshot_sha256": "3be1424c386ad6d448d2bf94b03c9fb6fb8c1407dfb5f55d3e383f61d1879116",
+  "data_through_nba_date": "2026-12-13",
+  "raw_completed_games": 369,
+  "accepted_games": 366,
+  "excluded_games": 3,
+  "whole_game_exclusion_receipts": [
+    {
+      "date": "2026-10-30",
+      "espn_game_id": "401909277",
+      "mismatches": {
+        "CHA": {
+          "turnovers": {
+            "bsl": 12,
+            "espn": 13
+          }
+        }
+      },
+      "teams": [
+        "CHA",
+        "WAS"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "espn_game_id": "401910051",
+      "mismatches": {
+        "MEM": {
+          "turnovers": {
+            "bsl": 14,
+            "espn": 13
+          }
+        }
+      },
+      "teams": [
+        "LAL",
+        "MEM"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "espn_game_id": "401910079",
+      "mismatches": {
+        "DAL": {
+          "turnovers": {
+            "bsl": 13,
+            "espn": 12
+          }
+        }
+      },
+      "teams": [
+        "DAL",
+        "ORL"
+      ]
+    }
+  ],
+  "verified_team_count": 30,
+  "accepted_gp_sum": 732,
+  "independent_box_team_rows_checked": 738,
+  "core_fields_verified_per_team": 8,
+  "fallback_completed_games": 0,
+  "accepted_snapshot_workflow_run_id": 49233444784,
+  "accepted_snapshot_workflow_attempt": 2,
+  "production_pointer_advanced": false,
+  "model_execution": "Original frozen Python predict_html; raw candidate, code, parameters SHA-256 matched; eight self-tests passed; eleven fixtures before tip.",
+  "schedule_source_urls": [
+    "https://www.nba.com/games?date=2026-12-14",
+    "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
+  ],
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-14T20:00:00Z",
+  "injury_caveat": "Questionable and doubtful are not confirmed OUT. Later lineups and validated player replacement minutes are unavailable in this cut. NOP not yet submitted; no team-wide absence inferred.",
+  "history": {
+    "source_path": "published/historical_performance/2026-12-13-competition-split-v1.json",
+    "source_blob_sha": "15726ff85f9a912b0d92d6de1f88815380779180",
+    "through_nba_local_date": "2026-12-13",
+    "cohort": "REGULAR_NON_CUP",
+    "n": 130
+  },
+  "market_note": "Independent model and analyst views locked before collecting market; separate v2 overlay.",
+  "games": [
+    {
+      "fixture_id": "0022600355",
+      "away": "TOR",
+      "home": "CHA",
+      "tipoff_utc": "2026-12-15T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "TOR",
+        "confidence": "MEDIUM",
+        "rationale": "Toronto son 10’da 118,9 hücum verimliliğinde. %35,1 hücum ribaundu oranı, ilk şut düşmediğinde ekstra pozisyon üretiyor. Charlotte son 10’da 2–8.",
+        "counterargument": "Toronto önceki gece OKC’de oynadı. Barrett ve Leonard OUT. Charlotte da hücum ribaundunda güçlü ve Washington’da 23 sayıdan dönerek kazandı.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "TOR RJ Barrett OUT",
+        "TOR Kawhi Leonard OUT",
+        "CHA Kon Knueppel OUT"
+      ],
+      "team_character": [
+        "TOR 5–5",
+        "CHA 2–8"
+      ],
+      "home_win_probability": 0.4262454765990607,
+      "predicted_winner": "TOR",
+      "win_probability": 0.5737545234009394,
+      "expected_home_margin": -2.309296174925393,
+      "expected_full_game_total": 219.76547584431123,
+      "expected_home_points": 108.72808983469292,
+      "expected_away_points": 111.0373860096183,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          14,
+          24
+        ],
+        "all_agree": [
+          4,
+          8
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600356",
+      "away": "BKN",
+      "home": "DET",
+      "tipoff_utc": "2026-12-15T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "DET",
+        "confidence": "LOW",
+        "rationale": "Detroit sezon boyu rakiplerine %51,1 efektif şut veriyor. Brooklyn’in top kayıplarına karşı savunmadan kolay sayı bulabilir. Trey Murphy OUT.",
+        "counterargument": "Cunningham OUT, Duren DOUBTFUL. Indiana dün Detroit’in eksik pota altından 16 hücum ribaundu çıkardı. İki takım da arka arkaya oynuyor.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "BKN Trey Murphy III OUT",
+        "DET Cade Cunningham OUT",
+        "DET Jalen Duren DOUBTFUL",
+        "DET Paul Reed OUT"
+      ],
+      "team_character": [
+        "BKN 5–5",
+        "DET 5–5"
+      ],
+      "home_win_probability": 0.8466281864764418,
+      "predicted_winner": "DET",
+      "win_probability": 0.8466281864764418,
+      "expected_home_margin": 13.275155800641869,
+      "expected_full_game_total": 219.72342049474932,
+      "expected_home_points": 116.4992881476956,
+      "expected_away_points": 103.22413234705373,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 80,
+        "model_hits": [
+          17,
+          23
+        ],
+        "all_agree": [
+          16,
+          22
+        ],
+        "matching_agreement_and_confidence": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600357",
+      "away": "PHI",
+      "home": "ORL",
+      "tipoff_utc": "2026-12-15T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "PHI",
+        "confidence": "MEDIUM",
+        "rationale": "İki gün önce Philadelphia’yı 118–100 yenen Orlando’da o maçtan sonra Franz Wagner de OUT. Banchero’yla birlikte iki ana yaratıcının yokluğu Philadelphia’nın yarı saha savunmasını rahatlatıyor. Embiid PROBABLE.",
+        "counterargument": "Philadelphia üç maçtır kaybediyor ve Jaylen Brown OUT. Orlando rakibinden topu daha çok kaybetmesine rağmen ilk maçta dış şut ve hücum ribaunduyla üstün geldi.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings",
+          "https://www.nba.com/magic/news/orlando-magic-never-trail-in-dominant-road-win-over-philadelphia-76ers-20261212"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "PHI Jaylen Brown OUT",
+        "PHI Joel Embiid PROBABLE",
+        "ORL Paolo Banchero OUT",
+        "ORL Franz Wagner OUT"
+      ],
+      "team_character": [
+        "PHI 5–5 · 3M",
+        "ORL 6–4"
+      ],
+      "home_win_probability": 0.5482599121922059,
+      "predicted_winner": "ORL",
+      "win_probability": 0.5482599121922059,
+      "expected_home_margin": 1.504705782242144,
+      "expected_full_game_total": 220.4018225168687,
+      "expected_home_points": 110.95326414955542,
+      "expected_away_points": 109.44855836731327,
+      "model_analyst_relation": "DISAGREE",
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          6,
+          9
+        ],
+        "all_agree": [
+          3,
+          3
+        ],
+        "matching_agreement_and_confidence": null
+      }
+    },
+    {
+      "fixture_id": "0022600358",
+      "away": "WAS",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-15T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "BOS",
+        "confidence": "MEDIUM",
+        "rationale": "Boston’un son 10 savunması 105,7. Sezon boyunca rakiplerini %50,5 efektif şutta tutması Washington’ın yarı saha hücumuna ters geliyor.",
+        "counterargument": "Tatum, Pritchard ve Mitchell Robinson OUT. Boston arka arkaya oynuyor. Ana skor yaratıcıları eksikken fark açma beklentisi kırılgan.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "BOS Jayson Tatum OUT",
+        "BOS Payton Pritchard OUT",
+        "BOS Mitchell Robinson OUT",
+        "WAS Kyshawn George QUESTIONABLE"
+      ],
+      "team_character": [
+        "WAS 5–5",
+        "BOS 6–4 · 5G"
+      ],
+      "home_win_probability": 0.8978654839483837,
+      "predicted_winner": "BOS",
+      "win_probability": 0.8978654839483837,
+      "expected_home_margin": 16.891042748454066,
+      "expected_full_game_total": 219.9806660981849,
+      "expected_home_points": 118.43585442331948,
+      "expected_away_points": 101.54481167486543,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 85,
+        "model_hits": [
+          6,
+          12
+        ],
+        "all_agree": [
+          6,
+          12
+        ],
+        "matching_agreement_and_confidence": [
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600359",
+      "away": "MIA",
+      "home": "CHI",
+      "tipoff_utc": "2026-12-15T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "MIA",
+        "confidence": "MEDIUM",
+        "rationale": "Miami son 10’da 8–2 ve 117,8 hücum verimliliğinde. Sezon serbest atış üretimi güçlü ve Antetokounmpo AVAILABLE.",
+        "counterargument": "Chicago önceki gece Houston’ı dış şut ve bench üretimiyle yendi. Miami sezon genelinde %55,1 rakip efektif şut veriyor. Chicago dışarıdan sıcak kalırsa maç yakınlaşır.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "MIA Giannis Antetokounmpo AVAILABLE",
+        "CHI Caleb Wilson OUT"
+      ],
+      "team_character": [
+        "MIA 8–2 · 2G",
+        "CHI 6–4"
+      ],
+      "home_win_probability": 0.3472635381218269,
+      "predicted_winner": "MIA",
+      "win_probability": 0.652736461878173,
+      "expected_home_margin": -4.903903432854987,
+      "expected_full_game_total": 237.54732134553697,
+      "expected_home_points": 116.321708956341,
+      "expected_away_points": 121.22561238919597,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          15,
+          23
+        ],
+        "all_agree": [
+          7,
+          13
+        ],
+        "matching_agreement_and_confidence": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600360",
+      "away": "MIL",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-15T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "DAL",
+        "confidence": "MEDIUM",
+        "rationale": "Milwaukee deplasmanda 1–11. Turner, Kuzma ve Jaquez OUT. Dallas’ın %32,6 hücum ribaundu oranı eksik Milwaukee ön alanını zorlayabilir.",
+        "counterargument": "Irving DOUBTFUL ve Lively OUT. Dallas’ın yarı saha hücumu son 10’da 111,8, dolayısıyla Portland karşısındaki farkı otomatik taşımıyorum.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "MIL Myles Turner OUT",
+        "MIL Kyle Kuzma OUT",
+        "MIL Jaime Jaquez Jr. OUT",
+        "DAL Kyrie Irving DOUBTFUL",
+        "DAL Dereck Lively II OUT"
+      ],
+      "team_character": [
+        "MIL 4–6 · Deplasman 1–11",
+        "DAL 6–4"
+      ],
+      "home_win_probability": 0.7760170229004921,
+      "predicted_winner": "DAL",
+      "win_probability": 0.7760170229004921,
+      "expected_home_margin": 9.655701765894952,
+      "expected_full_game_total": 229.2872281180992,
+      "expected_home_points": 119.47146494199707,
+      "expected_away_points": 109.81576317610212,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 75,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600361",
+      "away": "GSW",
+      "home": "MEM",
+      "tipoff_utc": "2026-12-15T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "MEM",
+        "confidence": "LOW",
+        "rationale": "Memphis son 10’da 106,6 savunma verimliliğinde. %34,3 hücum ribaundu oranı, Curry’nin dış şutuna karşı ekstra pozisyon sağlayabilir.",
+        "counterargument": "Golden State üç maçtır kazanıyor. Memphis’in son 10 hücum verimliliği 109,4, Boozer ve Jerome OUT. Draymond Green QUESTIONABLE.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "GSW Jimmy Butler OUT",
+        "GSW Draymond Green QUESTIONABLE",
+        "MEM Cameron Boozer OUT",
+        "MEM Ty Jerome OUT"
+      ],
+      "team_character": [
+        "GSW 6–4 · 3G",
+        "MEM 5–5"
+      ],
+      "home_win_probability": 0.6615820335002736,
+      "predicted_winner": "MEM",
+      "win_probability": 0.6615820335002736,
+      "expected_home_margin": 5.208996175368027,
+      "expected_full_game_total": 225.14463658767326,
+      "expected_home_points": 115.17681638152064,
+      "expected_away_points": 109.96782020615262,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          15,
+          23
+        ],
+        "all_agree": [
+          7,
+          13
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600362",
+      "away": "NYK",
+      "home": "HOU",
+      "tipoff_utc": "2026-12-15T01:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "HOU",
+        "confidence": "MEDIUM",
+        "rationale": "Houston’ın son 10 hücumu 123,1 ve sezon hücum ribaundu oranı %35,1. Brunson QUESTIONABLE ve McBride OUT, Knicks’in topla yaratıcılığı riskte.",
+        "counterargument": "Şengün QUESTIONABLE. Houston arka arkaya oynuyor. Knicks %52,3 rakip efektif şut veriyor ve düşük tempoda maçı tutabilir.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "NYK Jalen Brunson QUESTIONABLE",
+        "NYK Miles McBride OUT",
+        "HOU Alperen Şengün QUESTIONABLE",
+        "HOU Fred VanVleet OUT"
+      ],
+      "team_character": [
+        "NYK 4–6",
+        "HOU 8–2 · Seri sona erdi"
+      ],
+      "home_win_probability": 0.6630724538225432,
+      "predicted_winner": "HOU",
+      "win_probability": 0.6630724538225432,
+      "expected_home_margin": 5.260779699794622,
+      "expected_full_game_total": 222.0855473323542,
+      "expected_home_points": 113.67316351607441,
+      "expected_away_points": 108.41238381627979,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          15,
+          23
+        ],
+        "all_agree": [
+          7,
+          13
+        ],
+        "matching_agreement_and_confidence": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600363",
+      "away": "ATL",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-15T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "PHX",
+        "confidence": "LOW",
+        "rationale": "Jalen Johnson ve McCollum OUT. Atlanta’nın yarı saha üretiminde açılan boşluk, Phoenix’e Booker üzerinden evde avantaj veriyor.",
+        "counterargument": "Atlanta son 10’da 7–3 ve 107,0 savunma verimliliğinde. Phoenix rakiplerine %36,7 hücum ribaundu veriyor, Mark Williams OUT.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "ATL Jalen Johnson OUT",
+        "ATL CJ McCollum OUT",
+        "ATL Luguentz Dort QUESTIONABLE",
+        "PHX Mark Williams OUT"
+      ],
+      "team_character": [
+        "ATL 7–3",
+        "PHX 3–7 · 3M"
+      ],
+      "home_win_probability": 0.4349245012148915,
+      "predicted_winner": "ATL",
+      "win_probability": 0.5650754987851085,
+      "expected_home_margin": -2.0342243736583754,
+      "expected_full_game_total": 225.8849150347734,
+      "expected_home_points": 111.92534533055752,
+      "expected_away_points": 113.95956970421588,
+      "model_analyst_relation": "DISAGREE",
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          14,
+          24
+        ],
+        "all_agree": [
+          4,
+          8
+        ],
+        "matching_agreement_and_confidence": null
+      }
+    },
+    {
+      "fixture_id": "0022600364",
+      "away": "MIN",
+      "home": "UTA",
+      "tipoff_utc": "2026-12-15T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "MIN",
+        "confidence": "MEDIUM",
+        "rationale": "Minnesota son 10’da 8–2 ve Utah’a göre daha verimli savunuyor. Phoenix’te 131 sayı üreten rotasyonuyla ikinci şans ve dış şut tehdidi var.",
+        "counterargument": "Edwards ve DiVincenzo OUT, LaMelo Ball ile Jaren Jackson Jr. QUESTIONABLE. Utah’a karşı Phoenix’teki yüksek şut isabetini baz almıyorum.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "MIN Anthony Edwards OUT",
+        "MIN Donte DiVincenzo OUT",
+        "MIN LaMelo Ball QUESTIONABLE",
+        "UTA Jaren Jackson Jr. QUESTIONABLE"
+      ],
+      "team_character": [
+        "MIN 8–2",
+        "UTA 4–6"
+      ],
+      "home_win_probability": 0.21246769555586525,
+      "predicted_winner": "MIN",
+      "win_probability": 0.7875323044441347,
+      "expected_home_margin": -10.180290879176521,
+      "expected_full_game_total": 225.07060042421594,
+      "expected_home_points": 107.44515477251971,
+      "expected_away_points": 117.62544565169623,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 75,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600365",
+      "away": "NOP",
+      "home": "LAL",
+      "tipoff_utc": "2026-12-15T03:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-14",
+      "cup_context_checked_at_utc": "2026-12-14T20:12:56Z",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "LAL",
+        "confidence": "LOW",
+        "rationale": "Lakers’ın %34 hücum ribaundu oranı, son 10’da 113,8 savunma verimliliğinde olan ve önceki gece Sacramento’da oynayan Pelicans’a karşı evde avantaj.",
+        "counterargument": "Dončić OUT ve New Orleans henüz kadro raporunu vermedi. Lakers rakiplerine %35,4 hücum ribaundu veriyor. New Orleans cezayı serbest atışla kesebiliyor.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://scoreprob.com/basketball/nba/standings"
+        ],
+        "reviewed_at_utc": "2026-12-14T20:12:56Z"
+      },
+      "injury_flags": [
+        "LAL Luka Dončić OUT"
+      ],
+      "team_character": [
+        "NOP 3–7",
+        "LAL 6–4"
+      ],
+      "home_win_probability": 0.7976671270681848,
+      "predicted_winner": "LAL",
+      "win_probability": 0.7976671270681848,
+      "expected_home_margin": 10.659443194494692,
+      "expected_full_game_total": 236.1997195622404,
+      "expected_home_points": 123.42958137836754,
+      "expected_away_points": 112.77013818387286,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 75,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          4
+        ]
+      }
+    }
+  ]
+}
