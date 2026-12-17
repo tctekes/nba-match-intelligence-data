@@ -1,0 +1,1448 @@
+{
+  "schema_version": "nba-locked-shadow-retro-v1",
+  "status": "POSTGAME_RETROSPECTIVE",
+  "nba_local_date": "2026-12-14",
+  "created_at_utc": "2026-12-17T13:10:56.841591Z",
+  "original_forecast": "published/forecast_locks/2026-12-14-eleven-regular-season-frozen-model-c-shadow-v1.json",
+  "original_forecast_commit": "bb650fb052154a94e1668400425a13f39e918ec1",
+  "original_first_view": "published/forecast_locks/2026-12-14-pre-model-independent-analyst-first-view-v1.json",
+  "original_first_view_commit": "b1969a52c44735a12bf229d2156d959f67bdeea9",
+  "original_market_overlay": "published/forecast_locks/2026-12-14-eleven-regular-season-ou-market-overlay-v2.json",
+  "original_market_overlay_commit": "24279fcff1b6583e2ee1773d4fed39a9418693ed",
+  "original_forecast_sha256": "8dfd8cb66a9fcbcd09242e8657ee49c06c060fb13cbcd5afd6483733a900f797",
+  "original_snapshot_path": "published/accepted_candidates/2026-12-13-accepted-3be1424c386a.json",
+  "original_snapshot_sha256": "3be1424c386ad6d448d2bf94b03c9fb6fb8c1407dfb5f55d3e383f61d1879116",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "locked_games": 11,
+    "verified_finals": 11,
+    "regular_non_cup": 11,
+    "cup": 0,
+    "overtime_games": 0,
+    "lock_commit_times_utc": [
+      "2026-12-14T20:12:56Z",
+      "2026-12-14T20:14:19Z",
+      "2026-12-14T20:15:50Z"
+    ]
+  },
+  "source_verification": {
+    "official_results": "https://www.nba.com/games?date=2026-12-14",
+    "independent_scoreboard": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214",
+    "pretip_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+    "pretip_injury_report_utc": "2026-12-14T20:00:00Z",
+    "checks": "NBA and ESPN agree on final score, each period, and OT count. The three GitHub locks precede scheduled and actual tip. Analyst first-view commit precedes frozen model generation. Original forecast and snapshot hashes match. Pregame historical context is the Dec 13 split for both nights. Existing O/U grading helper matches an independent calculation on stored pretip quotes.",
+    "schedule_timestamp_note": null
+  },
+  "metrics": {
+    "model_c": {
+      "n": 11,
+      "correct": 7,
+      "accuracy": 0.6363636363636364,
+      "home_win_brier": 0.21734706145630245,
+      "margin_mae": 10.868621837988846,
+      "total_mae": 12.457402667681924,
+      "signed_total_actual_minus_expected": 3.900786058272044
+    },
+    "analyst": {
+      "n": 11,
+      "model_correct": 7,
+      "analyst_selected": 11,
+      "analyst_correct": 7,
+      "coverage": 1,
+      "by_confidence": {
+        "LOW": {
+          "n": 4,
+          "model_correct": 2,
+          "analyst_selected": 4,
+          "analyst_correct": 3
+        },
+        "MEDIUM": {
+          "n": 7,
+          "model_correct": 5,
+          "analyst_selected": 7,
+          "analyst_correct": 4
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 9,
+          "model_correct": 6,
+          "analyst_selected": 9,
+          "analyst_correct": 6
+        },
+        "OPPOSE": {
+          "n": 2,
+          "model_correct": 1,
+          "analyst_selected": 2,
+          "analyst_correct": 1
+        },
+        "ABSTAIN": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "market": {
+      "n": 11,
+      "coverage": 1.0,
+      "win": 3,
+      "loss": 8,
+      "push": 0,
+      "raw_model_direction": {
+        "win": 8,
+        "loss": 3,
+        "push": 0
+      },
+      "by_confidence": {
+        "LOW": {
+          "win": 2,
+          "loss": 8,
+          "push": 0
+        },
+        "MEDIUM": {
+          "win": 1,
+          "loss": 0,
+          "push": 0
+        },
+        "HIGH": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        }
+      },
+      "direction_overrides": {
+        "n": 5,
+        "chosen_wins": 0,
+        "raw_direction_wins": 5,
+        "fixtures": [
+          "BKN@DET",
+          "PHI@ORL",
+          "WAS@BOS",
+          "GSW@MEM",
+          "ATL@PHX"
+        ]
+      }
+    }
+  },
+  "market_helper_summary": {
+    "selected_wins": 3,
+    "selected_losses": 8,
+    "selected_pushes": 0,
+    "unverified": 0,
+    "qualitative_confidence_bins": {
+      "LOW": {
+        "win": 2,
+        "loss": 8,
+        "push": 0,
+        "accuracy_excluding_push": 0.2
+      },
+      "MEDIUM": {
+        "win": 1,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": 1.0
+      },
+      "HIGH": {
+        "win": 0,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": null
+      }
+    },
+    "selected_accuracy_excluding_push": 0.2727272727272727,
+    "selection_coverage": 1.0
+  },
+  "basketball_notes": [
+    {
+      "fixture": "PHI@ORL",
+      "finding": "Model Orlando +1,50 bekledi, sonuç +32. Banchero ve Wagner eksikleri nedeniyle analist Philadelphia seçmişti. Orlando 19/41 üçlük attı ve hücum ribaundunu 16–9 aldı. Orlando 17, Philadelphia 14 top kaybı yaptı. Magic’in daha önce de gösterdiği şut ve ribaund üstünlüğü, analistin eksiklere verdiği ağırlıktan daha belirleyici çıktı.",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910106"
+    },
+    {
+      "fixture": "GSW@MEM",
+      "finding": "Memphis kazananı tuttu. Alt 225, uzatmasız 264 ile kaybetti. İki takım 88 üçlük denemesinde toplam 39 isabet buldu. Memphis’in 15 hücum ribaundu da maç önü analizinde belirtilen ekstra pozisyon riskini doğruladı. Model toplamı 225,14, bareme yalnızca 0,14 sayı uzaktaydı.",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910110"
+    },
+    {
+      "fixture": "BKN@DET",
+      "finding": "Detroit %84,66 model favorisiydi ve analist Detroit’i düşük güvenle seçti. Brooklyn hücum ribaundunu 13–7 aldı, 28 serbest atış soktu ve Detroit’i 20 top kaybına zorladı. Detroit boyalı alan sayısında 56–38 öndeydi, yine de 106–108 kaybetti. Cunningham OUT ve Duren DOUBTFUL bilgileri kilit sırasında vardı.",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910105"
+    }
+  ],
+  "games": [
+    {
+      "fixture": "TOR@CHA",
+      "fixture_id": "0022600355",
+      "away": "TOR",
+      "home": "CHA",
+      "tipoff_utc": "2026-12-15T00:00:00Z",
+      "actual_tipoff_utc": "2026-12-15T00:11:51Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 99,
+      "home_score": 110,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          28,
+          21,
+          29,
+          21
+        ],
+        [
+          23,
+          30,
+          29,
+          28
+        ]
+      ],
+      "actual_winner": "CHA",
+      "actual_home_margin": 11,
+      "actual_full_game_total": 209,
+      "source_urls": [
+        "https://www.nba.com/game/tor-vs-cha-0022600355/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910104"
+      ],
+      "espn_event_id": "401910104",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "TOR RJ Barrett OUT",
+        "TOR Kawhi Leonard OUT",
+        "CHA Kon Knueppel OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "TOR",
+        "win_probability": 0.5737545234009394,
+        "home_win_probability": 0.4262454765990607,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": -2.309296174925393,
+        "expected_full_game_total": 219.76547584431123,
+        "expected_away_points": 111.0373860096183,
+        "expected_home_points": 108.72808983469292,
+        "winner_correct": false,
+        "home_win_brier": 0.32919425312303907,
+        "margin_absolute_error": 13.309296174925393,
+        "total_absolute_error": 10.765475844311226,
+        "signed_total_actual_minus_expected": -10.765475844311226
+      },
+      "analyst": {
+        "locked_lean": "TOR",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Toronto son 10’da 118,9 hücum verimliliğinde. %35,1 hücum ribaundu oranı, ilk şut düşmediğinde ekstra pozisyon üretiyor. Charlotte son 10’da 2–8.",
+        "pretip_counterargument": "Toronto önceki gece OKC’de oynadı. Barrett ve Leonard OUT. Charlotte da hücum ribaundunda güçlü ve Washington’da 23 sayıdan dönerek kazandı.",
+        "team_character": [
+          "TOR 5–5",
+          "CHA 2–8"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          14,
+          24
+        ],
+        "all_agree": [
+          4,
+          8
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          1
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "TOR",
+        "home": "CHA",
+        "tipoff_utc": "2026-12-15T00:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "TOR",
+        "model_winner_probability": 0.5737545234009394,
+        "model_expected_home_margin": -2.309296174925393,
+        "model_expected_full_game_total": 219.76547584431123,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 211,
+        "over_decimal": 1.9615384615384617,
+        "under_decimal": 1.9090909090909092,
+        "delta": 8.76547584,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "İki takım da hücum ribaundlarıyla ekstra şut bulabiliyor ve model 211’in 8,77 sayı üzerinde. Toronto yaratıcı eksikleriyle arka arkaya oynuyor, Charlotte da düşük tempolu.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "BKN@DET",
+      "fixture_id": "0022600356",
+      "away": "BKN",
+      "home": "DET",
+      "tipoff_utc": "2026-12-15T00:00:00Z",
+      "actual_tipoff_utc": "2026-12-15T00:11:18Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 108,
+      "home_score": 106,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          22,
+          30,
+          25,
+          31
+        ],
+        [
+          28,
+          24,
+          29,
+          25
+        ]
+      ],
+      "actual_winner": "BKN",
+      "actual_home_margin": -2,
+      "actual_full_game_total": 214,
+      "source_urls": [
+        "https://www.nba.com/game/bkn-vs-det-0022600356/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910105"
+      ],
+      "espn_event_id": "401910105",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "BKN Trey Murphy III OUT",
+        "DET Cade Cunningham OUT",
+        "DET Jalen Duren DOUBTFUL",
+        "DET Paul Reed OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "DET",
+        "win_probability": 0.8466281864764418,
+        "home_win_probability": 0.8466281864764418,
+        "probability_bin_lower_pct": 80,
+        "expected_home_margin": 13.275155800641869,
+        "expected_full_game_total": 219.72342049474932,
+        "expected_away_points": 103.22413234705373,
+        "expected_home_points": 116.4992881476956,
+        "winner_correct": false,
+        "home_win_brier": 0.7167792861363886,
+        "margin_absolute_error": 15.275155800641869,
+        "total_absolute_error": 5.72342049474932,
+        "signed_total_actual_minus_expected": -5.72342049474932
+      },
+      "analyst": {
+        "locked_lean": "DET",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Detroit sezon boyu rakiplerine %51,1 efektif şut veriyor. Brooklyn’in top kayıplarına karşı savunmadan kolay sayı bulabilir. Trey Murphy OUT.",
+        "pretip_counterargument": "Cunningham OUT, Duren DOUBTFUL. Indiana dün Detroit’in eksik pota altından 16 hücum ribaundu çıkardı. İki takım da arka arkaya oynuyor.",
+        "team_character": [
+          "BKN 5–5",
+          "DET 5–5"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 80,
+        "model_hits": [
+          17,
+          23
+        ],
+        "all_agree": [
+          16,
+          22
+        ],
+        "matching_agreement_and_confidence": [
+          3,
+          4
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "BKN",
+        "home": "DET",
+        "tipoff_utc": "2026-12-15T00:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "DET",
+        "model_winner_probability": 0.8466281864764418,
+        "model_expected_home_margin": 13.275155800641869,
+        "model_expected_full_game_total": 219.72342049474932,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 213,
+        "over_decimal": 1.9523809523809523,
+        "under_decimal": 1.9174311926605505,
+        "delta": 6.72342049,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Cunningham ve Murphy yok, Duren’in oynaması düşük ihtimal. Detroit’in 97,3 temposu ikinci şansların sayıya dönüşmesini sınırlayabilir. Model 213’ün 6,72 sayı üstünde.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "LOSS",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "PHI@ORL",
+      "fixture_id": "0022600357",
+      "away": "PHI",
+      "home": "ORL",
+      "tipoff_utc": "2026-12-15T00:00:00Z",
+      "actual_tipoff_utc": "2026-12-15T00:11:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 101,
+      "home_score": 133,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          29,
+          23,
+          23,
+          26
+        ],
+        [
+          34,
+          34,
+          33,
+          32
+        ]
+      ],
+      "actual_winner": "ORL",
+      "actual_home_margin": 32,
+      "actual_full_game_total": 234,
+      "source_urls": [
+        "https://www.nba.com/game/phi-vs-orl-0022600357/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910106"
+      ],
+      "espn_event_id": "401910106",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "PHI Jaylen Brown OUT",
+        "PHI Joel Embiid PROBABLE",
+        "ORL Paolo Banchero OUT",
+        "ORL Franz Wagner OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "ORL",
+        "win_probability": 0.5482599121922059,
+        "home_win_probability": 0.5482599121922059,
+        "probability_bin_lower_pct": 50,
+        "expected_home_margin": 1.504705782242144,
+        "expected_full_game_total": 220.4018225168687,
+        "expected_away_points": 109.44855836731327,
+        "expected_home_points": 110.95326414955542,
+        "winner_correct": true,
+        "home_win_brier": 0.2040691069325935,
+        "margin_absolute_error": 30.495294217757856,
+        "total_absolute_error": 13.598177483131309,
+        "signed_total_actual_minus_expected": 13.598177483131309
+      },
+      "analyst": {
+        "locked_lean": "PHI",
+        "confidence": "MEDIUM",
+        "relationship": "OPPOSE",
+        "correct": false,
+        "pretip_rationale": "İki gün önce Philadelphia’yı 118–100 yenen Orlando’da o maçtan sonra Franz Wagner de OUT. Banchero’yla birlikte iki ana yaratıcının yokluğu Philadelphia’nın yarı saha savunmasını rahatlatıyor. Embiid PROBABLE.",
+        "pretip_counterargument": "Philadelphia üç maçtır kaybediyor ve Jaylen Brown OUT. Orlando rakibinden topu daha çok kaybetmesine rağmen ilk maçta dış şut ve hücum ribaunduyla üstün geldi.",
+        "team_character": [
+          "PHI 5–5 · 3M",
+          "ORL 6–4"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          6,
+          9
+        ],
+        "all_agree": [
+          3,
+          3
+        ],
+        "matching_agreement_and_confidence": null,
+        "relationship": "OPPOSE"
+      },
+      "market": {
+        "away": "PHI",
+        "home": "ORL",
+        "tipoff_utc": "2026-12-15T00:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "ORL",
+        "model_winner_probability": 0.5482599121922059,
+        "model_expected_home_margin": 1.504705782242144,
+        "model_expected_full_game_total": 220.4018225168687,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 211,
+        "over_decimal": 1.9523809523809523,
+        "under_decimal": 1.9174311926605505,
+        "delta": 9.40182252,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Wagner ve Banchero OUT. Philadelphia son 10’da 110,1 hücum verimliliğinde. Model 211’in 9,40 sayı üstünde ve barem zaten düşük, bu yüzden güven düşük.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "LOSS",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "WAS@BOS",
+      "fixture_id": "0022600358",
+      "away": "WAS",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-15T00:30:00Z",
+      "actual_tipoff_utc": "2026-12-15T00:43:29Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 103,
+      "home_score": 134,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          22,
+          25,
+          29,
+          27
+        ],
+        [
+          40,
+          31,
+          33,
+          30
+        ]
+      ],
+      "actual_winner": "BOS",
+      "actual_home_margin": 31,
+      "actual_full_game_total": 237,
+      "source_urls": [
+        "https://www.nba.com/game/was-vs-bos-0022600358/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910107"
+      ],
+      "espn_event_id": "401910107",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "BOS Jayson Tatum OUT",
+        "BOS Payton Pritchard OUT",
+        "BOS Mitchell Robinson OUT",
+        "WAS Kyshawn George QUESTIONABLE"
+      ],
+      "model_c": {
+        "predicted_winner": "BOS",
+        "win_probability": 0.8978654839483837,
+        "home_win_probability": 0.8978654839483837,
+        "probability_bin_lower_pct": 85,
+        "expected_home_margin": 16.891042748454066,
+        "expected_full_game_total": 219.9806660981849,
+        "expected_away_points": 101.54481167486543,
+        "expected_home_points": 118.43585442331948,
+        "winner_correct": true,
+        "home_win_brier": 0.010431459369097862,
+        "margin_absolute_error": 14.108957251545934,
+        "total_absolute_error": 17.019333901815088,
+        "signed_total_actual_minus_expected": 17.019333901815088
+      },
+      "analyst": {
+        "locked_lean": "BOS",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Boston’un son 10 savunması 105,7. Sezon boyunca rakiplerini %50,5 efektif şutta tutması Washington’ın yarı saha hücumuna ters geliyor.",
+        "pretip_counterargument": "Tatum, Pritchard ve Mitchell Robinson OUT. Boston arka arkaya oynuyor. Ana skor yaratıcıları eksikken fark açma beklentisi kırılgan.",
+        "team_character": [
+          "WAS 5–5",
+          "BOS 6–4 · 5G"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 85,
+        "model_hits": [
+          6,
+          12
+        ],
+        "all_agree": [
+          6,
+          12
+        ],
+        "matching_agreement_and_confidence": [
+          4,
+          8
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "WAS",
+        "home": "BOS",
+        "tipoff_utc": "2026-12-15T00:30:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "BOS",
+        "model_winner_probability": 0.8978654839483837,
+        "model_expected_home_margin": 16.891042748454066,
+        "model_expected_full_game_total": 219.9806660981849,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 212,
+        "over_decimal": 1.9174311926605505,
+        "under_decimal": 1.9523809523809523,
+        "delta": 7.9806661,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Boston 96,6 tempoda ve Tatum ile Pritchard yok. Boston’un savunması Washington’ı yarı sahada zorlayabilir. Model 212’nin 7,98 sayı üstünde ve Washington hızlı karşılık verebilir.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "LOSS",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "MIA@CHI",
+      "fixture_id": "0022600359",
+      "away": "MIA",
+      "home": "CHI",
+      "tipoff_utc": "2026-12-15T01:00:00Z",
+      "actual_tipoff_utc": "2026-12-15T01:10:24Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 125,
+      "home_score": 120,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          27,
+          47,
+          28,
+          23
+        ],
+        [
+          33,
+          24,
+          34,
+          29
+        ]
+      ],
+      "actual_winner": "MIA",
+      "actual_home_margin": -5,
+      "actual_full_game_total": 245,
+      "source_urls": [
+        "https://www.nba.com/game/mia-vs-chi-0022600359/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910108"
+      ],
+      "espn_event_id": "401910108",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "MIA Giannis Antetokounmpo AVAILABLE",
+        "CHI Caleb Wilson OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "MIA",
+        "win_probability": 0.652736461878173,
+        "home_win_probability": 0.3472635381218269,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": -4.903903432854987,
+        "expected_full_game_total": 237.54732134553697,
+        "expected_away_points": 121.22561238919597,
+        "expected_home_points": 116.321708956341,
+        "winner_correct": true,
+        "home_win_brier": 0.12059196490888954,
+        "margin_absolute_error": 0.09609656714501291,
+        "total_absolute_error": 7.452678654463028,
+        "signed_total_actual_minus_expected": 7.452678654463028
+      },
+      "analyst": {
+        "locked_lean": "MIA",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Miami son 10’da 8–2 ve 117,8 hücum verimliliğinde. Sezon serbest atış üretimi güçlü ve Antetokounmpo AVAILABLE.",
+        "pretip_counterargument": "Chicago önceki gece Houston’ı dış şut ve bench üretimiyle yendi. Miami sezon genelinde %55,1 rakip efektif şut veriyor. Chicago dışarıdan sıcak kalırsa maç yakınlaşır.",
+        "team_character": [
+          "MIA 8–2 · 2G",
+          "CHI 6–4"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          15,
+          23
+        ],
+        "all_agree": [
+          7,
+          13
+        ],
+        "matching_agreement_and_confidence": [
+          5,
+          6
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "MIA",
+        "home": "CHI",
+        "tipoff_utc": "2026-12-15T01:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "MIA",
+        "model_winner_probability": 0.652736461878173,
+        "model_expected_home_margin": -4.903903432854987,
+        "model_expected_full_game_total": 237.54732134553697,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 233,
+        "over_decimal": 1.925925925925926,
+        "under_decimal": 1.9523809523809523,
+        "delta": 4.54732135,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "MEDIUM",
+        "analyst_rationale": "İki takım da yaklaşık 101 tempoda. Miami’nin 117,8 son 10 hücumu ve Chicago’nun 34,8 rakip hücum ribaundu yüzdesi ek sayı ihtimalini artırıyor. 233 zaten yüksek ve Chicago arka arkaya oynuyor.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "WIN",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "MIL@DAL",
+      "fixture_id": "0022600360",
+      "away": "MIL",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-15T01:00:00Z",
+      "actual_tipoff_utc": "2026-12-15T01:10:28Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 104,
+      "home_score": 119,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          26,
+          26,
+          24,
+          28
+        ],
+        [
+          20,
+          28,
+          40,
+          31
+        ]
+      ],
+      "actual_winner": "DAL",
+      "actual_home_margin": 15,
+      "actual_full_game_total": 223,
+      "source_urls": [
+        "https://www.nba.com/game/mil-vs-dal-0022600360/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910109"
+      ],
+      "espn_event_id": "401910109",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "MIL Myles Turner OUT",
+        "MIL Kyle Kuzma OUT",
+        "MIL Jaime Jaquez Jr. OUT",
+        "DAL Kyrie Irving DOUBTFUL",
+        "DAL Dereck Lively II OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "DAL",
+        "win_probability": 0.7760170229004921,
+        "home_win_probability": 0.7760170229004921,
+        "probability_bin_lower_pct": 75,
+        "expected_home_margin": 9.655701765894952,
+        "expected_full_game_total": 229.2872281180992,
+        "expected_away_points": 109.81576317610212,
+        "expected_home_points": 119.47146494199707,
+        "winner_correct": true,
+        "home_win_brier": 0.05016837403035867,
+        "margin_absolute_error": 5.3442982341050485,
+        "total_absolute_error": 6.287228118099193,
+        "signed_total_actual_minus_expected": -6.287228118099193
+      },
+      "analyst": {
+        "locked_lean": "DAL",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Milwaukee deplasmanda 1–11. Turner, Kuzma ve Jaquez OUT. Dallas’ın %32,6 hücum ribaundu oranı eksik Milwaukee ön alanını zorlayabilir.",
+        "pretip_counterargument": "Irving DOUBTFUL ve Lively OUT. Dallas’ın yarı saha hücumu son 10’da 111,8, dolayısıyla Portland karşısındaki farkı otomatik taşımıyorum.",
+        "team_character": [
+          "MIL 4–6 · Deplasman 1–11",
+          "DAL 6–4"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 75,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          3,
+          4
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "MIL",
+        "home": "DAL",
+        "tipoff_utc": "2026-12-15T01:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "DAL",
+        "model_winner_probability": 0.7760170229004921,
+        "model_expected_home_margin": 9.655701765894952,
+        "model_expected_full_game_total": 229.2872281180992,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 231.5,
+        "over_decimal": 1.9345794392523366,
+        "under_decimal": 1.9523809523809523,
+        "delta": -2.21277188,
+        "raw_direction": "UNDER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Turner, Jaquez ve Kuzma OUT, Irving DOUBTFUL. Model 231,5’in 2,21 sayı altında. Dallas, Milwaukee’nin 120,2 sezon savunması karşısında tek başına yüksek skora çıkabilir.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "WIN",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "GSW@MEM",
+      "fixture_id": "0022600361",
+      "away": "GSW",
+      "home": "MEM",
+      "tipoff_utc": "2026-12-15T01:00:00Z",
+      "actual_tipoff_utc": "2026-12-15T01:10:59Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 129,
+      "home_score": 135,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          34,
+          29,
+          35,
+          31
+        ],
+        [
+          43,
+          24,
+          34,
+          34
+        ]
+      ],
+      "actual_winner": "MEM",
+      "actual_home_margin": 6,
+      "actual_full_game_total": 264,
+      "source_urls": [
+        "https://www.nba.com/game/gsw-vs-mem-0022600361/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910110"
+      ],
+      "espn_event_id": "401910110",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "GSW Jimmy Butler OUT",
+        "GSW Draymond Green QUESTIONABLE",
+        "MEM Cameron Boozer OUT",
+        "MEM Ty Jerome OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "MEM",
+        "win_probability": 0.6615820335002736,
+        "home_win_probability": 0.6615820335002736,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 5.208996175368027,
+        "expected_full_game_total": 225.14463658767326,
+        "expected_away_points": 109.96782020615262,
+        "expected_home_points": 115.17681638152064,
+        "winner_correct": true,
+        "home_win_brier": 0.11452672004980997,
+        "margin_absolute_error": 0.7910038246319733,
+        "total_absolute_error": 38.85536341232674,
+        "signed_total_actual_minus_expected": 38.85536341232674
+      },
+      "analyst": {
+        "locked_lean": "MEM",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Memphis son 10’da 106,6 savunma verimliliğinde. %34,3 hücum ribaundu oranı, Curry’nin dış şutuna karşı ekstra pozisyon sağlayabilir.",
+        "pretip_counterargument": "Golden State üç maçtır kazanıyor. Memphis’in son 10 hücum verimliliği 109,4, Boozer ve Jerome OUT. Draymond Green QUESTIONABLE.",
+        "team_character": [
+          "GSW 6–4 · 3G",
+          "MEM 5–5"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          15,
+          23
+        ],
+        "all_agree": [
+          7,
+          13
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          7
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "GSW",
+        "home": "MEM",
+        "tipoff_utc": "2026-12-15T01:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "MEM",
+        "model_winner_probability": 0.6615820335002736,
+        "model_expected_home_margin": 5.208996175368027,
+        "model_expected_full_game_total": 225.14463658767326,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 225,
+        "over_decimal": 1.9433962264150944,
+        "under_decimal": 1.925925925925926,
+        "delta": 0.14463659,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Memphis son 10’da 106,6 savunma verimliliğine sahip, hücumu da 109,4’te. Curry ve iki takımın hücum ribaundu üretimi ters risk, model çizgiye 0,14 yakın.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "LOSS",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "NYK@HOU",
+      "fixture_id": "0022600362",
+      "away": "NYK",
+      "home": "HOU",
+      "tipoff_utc": "2026-12-15T01:30:00Z",
+      "actual_tipoff_utc": "2026-12-15T01:41:05Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 113,
+      "home_score": 107,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          31,
+          24,
+          37,
+          21
+        ],
+        [
+          24,
+          32,
+          23,
+          28
+        ]
+      ],
+      "actual_winner": "NYK",
+      "actual_home_margin": -6,
+      "actual_full_game_total": 220,
+      "source_urls": [
+        "https://www.nba.com/game/nyk-vs-hou-0022600362/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910111"
+      ],
+      "espn_event_id": "401910111",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "NYK Jalen Brunson QUESTIONABLE",
+        "NYK Miles McBride OUT",
+        "HOU Alperen Şengün QUESTIONABLE",
+        "HOU Fred VanVleet OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "HOU",
+        "win_probability": 0.6630724538225432,
+        "home_win_probability": 0.6630724538225432,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": 5.260779699794622,
+        "expected_full_game_total": 222.0855473323542,
+        "expected_away_points": 108.41238381627979,
+        "expected_home_points": 113.67316351607441,
+        "winner_correct": false,
+        "home_win_brier": 0.4396650790182487,
+        "margin_absolute_error": 11.260779699794622,
+        "total_absolute_error": 2.0855473323541958,
+        "signed_total_actual_minus_expected": -2.0855473323541958
+      },
+      "analyst": {
+        "locked_lean": "HOU",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Houston’ın son 10 hücumu 123,1 ve sezon hücum ribaundu oranı %35,1. Brunson QUESTIONABLE ve McBride OUT, Knicks’in topla yaratıcılığı riskte.",
+        "pretip_counterargument": "Şengün QUESTIONABLE. Houston arka arkaya oynuyor. Knicks %52,3 rakip efektif şut veriyor ve düşük tempoda maçı tutabilir.",
+        "team_character": [
+          "NYK 4–6",
+          "HOU 8–2 · Seri sona erdi"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          15,
+          23
+        ],
+        "all_agree": [
+          7,
+          13
+        ],
+        "matching_agreement_and_confidence": [
+          5,
+          6
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "NYK",
+        "home": "HOU",
+        "tipoff_utc": "2026-12-15T01:30:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "HOU",
+        "model_winner_probability": 0.6630724538225432,
+        "model_expected_home_margin": 5.260779699794622,
+        "model_expected_full_game_total": 222.0855473323542,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 213.5,
+        "over_decimal": 1.900900900900901,
+        "under_decimal": 1.9345794392523366,
+        "delta": 8.58554733,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Model 213,5’in 8,59 üzerinde. Houston’ın son 10 hücumu 123,1 ve ribaund üretimi Knicks’i ikinci şanslarda zorlayabilir. Brunson ve Şengün belirsiz, New York yavaş oynuyor.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "WIN",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "ATL@PHX",
+      "fixture_id": "0022600363",
+      "away": "ATL",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-15T02:00:00Z",
+      "actual_tipoff_utc": "2026-12-15T02:10:29Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 106,
+      "home_score": 124,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          31,
+          27,
+          23,
+          25
+        ],
+        [
+          29,
+          35,
+          37,
+          23
+        ]
+      ],
+      "actual_winner": "PHX",
+      "actual_home_margin": 18,
+      "actual_full_game_total": 230,
+      "source_urls": [
+        "https://www.nba.com/game/atl-vs-phx-0022600363/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910112"
+      ],
+      "espn_event_id": "401910112",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "ATL Jalen Johnson OUT",
+        "ATL CJ McCollum OUT",
+        "ATL Luguentz Dort QUESTIONABLE",
+        "PHX Mark Williams OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "ATL",
+        "win_probability": 0.5650754987851085,
+        "home_win_probability": 0.4349245012148915,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": -2.0342243736583754,
+        "expected_full_game_total": 225.8849150347734,
+        "expected_away_points": 113.95956970421588,
+        "expected_home_points": 111.92534533055752,
+        "winner_correct": false,
+        "home_win_brier": 0.3193103193272392,
+        "margin_absolute_error": 20.034224373658375,
+        "total_absolute_error": 4.1150849652266,
+        "signed_total_actual_minus_expected": 4.1150849652266
+      },
+      "analyst": {
+        "locked_lean": "PHX",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": true,
+        "pretip_rationale": "Jalen Johnson ve McCollum OUT. Atlanta’nın yarı saha üretiminde açılan boşluk, Phoenix’e Booker üzerinden evde avantaj veriyor.",
+        "pretip_counterargument": "Atlanta son 10’da 7–3 ve 107,0 savunma verimliliğinde. Phoenix rakiplerine %36,7 hücum ribaundu veriyor, Mark Williams OUT.",
+        "team_character": [
+          "ATL 7–3",
+          "PHX 3–7 · 3M"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          14,
+          24
+        ],
+        "all_agree": [
+          4,
+          8
+        ],
+        "matching_agreement_and_confidence": null,
+        "relationship": "OPPOSE"
+      },
+      "market": {
+        "away": "ATL",
+        "home": "PHX",
+        "tipoff_utc": "2026-12-15T02:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "ATL",
+        "model_winner_probability": 0.5650754987851085,
+        "model_expected_home_margin": -2.0342243736583754,
+        "model_expected_full_game_total": 225.8849150347734,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 222.5,
+        "over_decimal": 1.9523809523809523,
+        "under_decimal": 1.9345794392523366,
+        "delta": 3.38491503,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Jalen Johnson ve McCollum OUT. Phoenix son 10’da 113,0 hücum verimliliğinde. Model çizginin 3,38 üstünde, Atlanta temposu ve Phoenix’in verdiği hücum ribaundları Alt’ın riski.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "LOSS",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "MIN@UTA",
+      "fixture_id": "0022600364",
+      "away": "MIN",
+      "home": "UTA",
+      "tipoff_utc": "2026-12-15T02:00:00Z",
+      "actual_tipoff_utc": "2026-12-15T02:11:16Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 119,
+      "home_score": 115,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          35,
+          26,
+          27,
+          31
+        ],
+        [
+          23,
+          19,
+          37,
+          36
+        ]
+      ],
+      "actual_winner": "MIN",
+      "actual_home_margin": -4,
+      "actual_full_game_total": 234,
+      "source_urls": [
+        "https://www.nba.com/game/min-vs-uta-0022600364/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910113"
+      ],
+      "espn_event_id": "401910113",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "MIN Anthony Edwards OUT",
+        "MIN Donte DiVincenzo OUT",
+        "MIN LaMelo Ball QUESTIONABLE",
+        "UTA Jaren Jackson Jr. QUESTIONABLE"
+      ],
+      "model_c": {
+        "predicted_winner": "MIN",
+        "win_probability": 0.7875323044441347,
+        "home_win_probability": 0.21246769555586525,
+        "probability_bin_lower_pct": 75,
+        "expected_home_margin": -10.180290879176521,
+        "expected_full_game_total": 225.07060042421594,
+        "expected_away_points": 117.62544565169623,
+        "expected_home_points": 107.44515477251971,
+        "winner_correct": true,
+        "home_win_brier": 0.04514252165481984,
+        "margin_absolute_error": 6.180290879176521,
+        "total_absolute_error": 8.92939957578406,
+        "signed_total_actual_minus_expected": 8.92939957578406
+      },
+      "analyst": {
+        "locked_lean": "MIN",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Minnesota son 10’da 8–2 ve Utah’a göre daha verimli savunuyor. Phoenix’te 131 sayı üreten rotasyonuyla ikinci şans ve dış şut tehdidi var.",
+        "pretip_counterargument": "Edwards ve DiVincenzo OUT, LaMelo Ball ile Jaren Jackson Jr. QUESTIONABLE. Utah’a karşı Phoenix’teki yüksek şut isabetini baz almıyorum.",
+        "team_character": [
+          "MIN 8–2",
+          "UTA 4–6"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 75,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          3,
+          4
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "MIN",
+        "home": "UTA",
+        "tipoff_utc": "2026-12-15T02:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "MIN",
+        "model_winner_probability": 0.7875323044441347,
+        "model_expected_home_margin": -10.180290879176521,
+        "model_expected_full_game_total": 225.07060042421594,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 226,
+        "over_decimal": 1.9345794392523366,
+        "under_decimal": 1.9174311926605505,
+        "delta": -0.92939958,
+        "raw_direction": "UNDER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Minnesota rakiplerine %50,3 efektif şut veriyor ve Edwards OUT. Utah’ın 100,4 temposu ve iki takımın ikinci şansları skoru büyütebilir. Model 226’nın 0,93 sayı altında.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "NOP@LAL",
+      "fixture_id": "0022600365",
+      "away": "NOP",
+      "home": "LAL",
+      "tipoff_utc": "2026-12-15T03:00:00Z",
+      "actual_tipoff_utc": "2026-12-15T03:10:39Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 103,
+      "home_score": 111,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          30,
+          25,
+          26,
+          22
+        ],
+        [
+          28,
+          29,
+          22,
+          32
+        ]
+      ],
+      "actual_winner": "LAL",
+      "actual_home_margin": 8,
+      "actual_full_game_total": 214,
+      "source_urls": [
+        "https://www.nba.com/game/nop-vs-lal-0022600365/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910114"
+      ],
+      "espn_event_id": "401910114",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-14T20:00:00Z",
+      "pretip_injury_flags": [
+        "LAL Luka Dončić OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "LAL",
+        "win_probability": 0.7976671270681848,
+        "home_win_probability": 0.7976671270681848,
+        "probability_bin_lower_pct": 75,
+        "expected_home_margin": 10.659443194494692,
+        "expected_full_game_total": 236.1997195622404,
+        "expected_away_points": 112.77013818387286,
+        "expected_home_points": 123.42958137836754,
+        "winner_correct": true,
+        "home_win_brier": 0.04093859146884209,
+        "margin_absolute_error": 2.659443194494692,
+        "total_absolute_error": 22.199719562240404,
+        "signed_total_actual_minus_expected": -22.199719562240404
+      },
+      "analyst": {
+        "locked_lean": "LAL",
+        "confidence": "LOW",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Lakers’ın %34 hücum ribaundu oranı, son 10’da 113,8 savunma verimliliğinde olan ve önceki gece Sacramento’da oynayan Pelicans’a karşı evde avantaj.",
+        "pretip_counterargument": "Dončić OUT ve New Orleans henüz kadro raporunu vermedi. Lakers rakiplerine %35,4 hücum ribaundu veriyor. New Orleans cezayı serbest atışla kesebiliyor.",
+        "team_character": [
+          "NOP 3–7",
+          "LAL 6–4"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 75,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          6,
+          10
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          4
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "NOP",
+        "home": "LAL",
+        "tipoff_utc": "2026-12-15T03:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-14",
+        "model_predicted_winner": "LAL",
+        "model_winner_probability": 0.7976671270681848,
+        "model_expected_home_margin": 10.659443194494692,
+        "model_expected_full_game_total": 236.1997195622404,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-14",
+        "market_captured_at_utc": "2026-12-14T20:15:12Z",
+        "market_line": 226.5,
+        "over_decimal": 1.9523809523809523,
+        "under_decimal": 1.9174311926605505,
+        "delta": 9.69971956,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Pelicans 100,9 tempoda ve yüksek serbest atış oranına sahip. Lakers hücum ribaunduyla ek sayı üretebilir, model 226,5’in 9,70 üstünde. Dončić OUT ve Pelicans arka arkaya oynuyor.",
+        "analyst_reviewed_at_utc": "2026-12-14T20:15:49Z",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    }
+  ]
+}
