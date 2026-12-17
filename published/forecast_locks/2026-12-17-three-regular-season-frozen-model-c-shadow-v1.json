@@ -1,0 +1,212 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-17",
+  "generated_at_utc": "2026-12-17T21:58:00.570345+00:00",
+  "lock_record_assembled_at_utc": "2026-12-17T21:58:27.181385+00:00",
+  "first_analyst_path": "published/forecast_locks/2026-12-17-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "4f962de143babea67a25120e8119fab4566cbbbc",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "accepted_gp_sum": 782,
+  "independent_box_team_rows_checked": 790,
+  "current_snapshot_path": "published/accepted_candidates/2026-12-16-accepted-78d196dae67d.json",
+  "current_snapshot_sha256": "78d196dae67d02abeb5502b59cd4f746e0c46d43bef427358b5616b6e1f78aed",
+  "data_through_nba_date": "2026-12-16",
+  "raw_completed_games": 395,
+  "accepted_games": 391,
+  "excluded_games": 4,
+  "fallback_completed_games": 13,
+  "production_pointer_advanced": false,
+  "source_verification_scope": "BSL uses full ESPN 8-field independent parity; fallback checks 7 full NBA Stats fields + player turnover component, ESPN live checks all 8; ESPN team-turnover component not independently reverified",
+  "verified_team_count": 30,
+  "core_fields_verified_per_team": 8,
+  "accepted_snapshot_workflow_run_id": 50160560171,
+  "accepted_snapshot_workflow_attempt": 1,
+  "historical_reference": {
+    "path": "published/historical_performance/2026-12-16-competition-split-v1.json",
+    "sha256": "0deb02a38933543e11ccb5fb699f79ce9512b8023ebeb6527f6c7db06791f799",
+    "through_nba_local_date": "2026-12-16"
+  },
+  "model_execution": "Original frozen Python predict_html. Snapshot, code, parameters SHA-256 matched. Eight self-tests passed. Three fixtures before tip.",
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-17T21:45:00Z",
+  "injury_caveat": "Questionable and doubtful differ from confirmed OUT. Replacement minutes and player DPM unverified.",
+  "market_note": "Independent analyst and model views before market capture. Market is scored via a separate v2 overlay.",
+  "games": [
+    {
+      "fixture_id": "0022600381",
+      "away": "POR",
+      "home": "IND",
+      "tipoff_utc": "2026-12-18T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-17",
+      "cup_context_checked_at_utc": "2026-12-17T21:57:31.617464+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "IND",
+        "confidence": "LOW",
+        "rationale": "Indiana son altı maçın beşini kazandı. Portland dört maçtır kaybediyor. Lillard ve Sharpe OUT, Holiday DOUBTFUL. Portland’ın Denver’a karşı yedekleri 7/24 saha içi isabetinde kaldı. Indiana’yı evinde az farkla öne alıyorum.",
+        "counterargument": "Haliburton OUT, McConnell QUESTIONABLE ve Indiana arka arkaya oynuyor. Denver karşısında Portland 15 hücum ribaundu aldı, Indiana ise Golden State’e 12 hücum ribaundu verdi. Portland ekstra şut bulursa bu fark kapanır.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+          "https://www.nba.com/games?date=2026-12-17",
+          "https://www.reuters.com/sports/basketball/injuries-loom-over-pacers-matchup-with-trail-blazers--flm-2026-12-17/",
+          "https://www.espn.com/nba/boxscore/_/gameId/401910116",
+          "https://www.espn.com/nba/boxscore/_/gameId/401910120"
+        ]
+      },
+      "injury_flags": [
+        "POR Damian Lillard OUT",
+        "POR Shaedon Sharpe OUT",
+        "POR Jrue Holiday DOUBTFUL",
+        "IND Tyrese Haliburton OUT",
+        "IND T.J. McConnell QUESTIONABLE"
+      ],
+      "team_character": [
+        "POR LOSING STREAK · 4M · Son 10 5–5 · Sezon 15–11",
+        "IND FORMDA · Son 6 5–1 · Son 10 6–4 · Sezon 11–15"
+      ],
+      "home_win_probability": 0.4426945419554973,
+      "predicted_winner": "POR",
+      "win_probability": 0.5573054580445027,
+      "expected_home_margin": -1.7890374370823947,
+      "expected_full_game_total": 225.21461734078062,
+      "expected_home_points": 111.71278995184912,
+      "expected_away_points": 113.5018273889315,
+      "model_analyst_relation": "DISAGREE",
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          16,
+          28
+        ],
+        "all_agree": [
+          6,
+          11
+        ],
+        "matching_agreement_and_confidence": null
+      }
+    },
+    {
+      "fixture_id": "0022600382",
+      "away": "DAL",
+      "home": "PHI",
+      "tipoff_utc": "2026-12-18T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-17",
+      "cup_context_checked_at_utc": "2026-12-17T21:57:31.617464+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "PHI",
+        "confidence": "MEDIUM",
+        "rationale": "Philadelphia iki gün dinlendi. Dallas Brooklyn deplasmanından arka arkaya maça geliyor ve Flagg orada 41 dakika oynadı. Dallas’ta Lively ve P.J. Washington OUT, Irving de yok. Embiid’in içeride temas ve serbest atış üretmesi için uygun bir eşleşme.",
+        "counterargument": "Philadelphia dört maçtır kaybediyor, Jaylen Brown QUESTIONABLE. Orlando’ya karşı ribaund 25–49. Dallas üç maçtır kazanıyor ve Flagg, Brooklyn’e 35 sayı ile 13 asist üretti. Philadelphia savunma ribaundunu toparlayamazsa dinlenme avantajı yeterli olmayabilir.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+          "https://www.nba.com/games?date=2026-12-17",
+          "https://www.nba.com/sixers/news/sixers-vs-mavericks-specter-edition-game-preview-injury-report-and-how-to-watch-12-17-2026",
+          "https://www.reuters.com/sports/basketball/lebron-says-so-itll-be-fine-slumping-76ers-welcome-mavericks--flm-2026-12-17/"
+        ]
+      },
+      "injury_flags": [
+        "DAL Kyrie Irving OUT",
+        "DAL Dereck Lively II OUT",
+        "DAL P.J. Washington OUT",
+        "PHI Jaylen Brown QUESTIONABLE",
+        "PHI Dean Wade QUESTIONABLE"
+      ],
+      "team_character": [
+        "DAL HOT STREAK · 3G · Son 10 7–3 · Sezon 15–10",
+        "PHI LOSING STREAK · 4M · Son 10 4–6 · Sezon 18–9"
+      ],
+      "home_win_probability": 0.543973690100154,
+      "predicted_winner": "PHI",
+      "win_probability": 0.543973690100154,
+      "expected_home_margin": 1.3703368842340289,
+      "expected_full_game_total": 225.0838627513959,
+      "expected_home_points": 113.22709981781497,
+      "expected_away_points": 111.85676293358094,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          3,
+          3
+        ],
+        "matching_agreement_and_confidence": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600383",
+      "away": "ATL",
+      "home": "DEN",
+      "tipoff_utc": "2026-12-18T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-17",
+      "cup_context_checked_at_utc": "2026-12-17T21:57:31.617464+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "DEN",
+        "confidence": "MEDIUM",
+        "rationale": "Johnson ve McCollum OUT. Johnson 21 maçta takımın ribaund ve asist lideri. Atlanta, Johnson’sız Phoenix maçında 16 top kaybetti. Denver evinde Jokic üzerinden yarı saha hücumunu daha düzenli kurabilir.",
+        "counterargument": "Aaron Gordon takasla ayrıldı, gelen Hachimura, Dunn ve Derrick Jones Jr. maç önü raporunda OUT. Atlanta, Johnson dokuz dakikada sakatlanınca da Portland deplasmanını kazanmıştı. Denver’ın yeni rotasyonunda savunma ve ribaund riski var.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+          "https://www.nba.com/games?date=2026-12-17",
+          "https://www.reuters.com/sports/hawks-f-jalen-johnson-ankle-be-re-evaluated-10-14-days--flm-2026-12-15/",
+          "https://www.nba.com/nuggets/news/nuggets-acquire-rui-hachimura-derrick-jones-jr-and-kris-dunn",
+          "https://www.espn.com/nba/boxscore/_/gameId/401910112"
+        ]
+      },
+      "injury_flags": [
+        "ATL Jalen Johnson OUT",
+        "ATL CJ McCollum OUT",
+        "DEN Kris Dunn OUT",
+        "DEN Rui Hachimura OUT",
+        "DEN Derrick Jones Jr. OUT"
+      ],
+      "team_character": [
+        "ATL Son 10 6–4 · Sezon 15–10 · Ana yaratıcı OUT",
+        "DEN 2G · Son 10 5–5 · Sezon 14–10 · Takas sonrası rotasyon"
+      ],
+      "home_win_probability": 0.534222227554711,
+      "predicted_winner": "DEN",
+      "win_probability": 0.534222227554711,
+      "expected_home_margin": 1.0653658550951512,
+      "expected_full_game_total": 231.57051428221936,
+      "expected_home_points": 116.31794006865725,
+      "expected_away_points": 115.25257421356211,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          3,
+          3
+        ],
+        "matching_agreement_and_confidence": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}
