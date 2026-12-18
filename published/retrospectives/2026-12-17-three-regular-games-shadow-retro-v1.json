@@ -1,0 +1,524 @@
+{
+  "schema_version": "nba-locked-shadow-retro-v1",
+  "status": "POSTGAME_RETROSPECTIVE",
+  "nba_local_date": "2026-12-17",
+  "created_at_utc": "2026-12-18T06:41:02.861985+00:00",
+  "original_forecast": "published/forecast_locks/2026-12-17-three-regular-season-frozen-model-c-shadow-v1.json",
+  "original_forecast_commit": "504d8983a7b30cf6234e9382af31674d1b0dd320",
+  "original_first_view": "published/forecast_locks/2026-12-17-pre-model-independent-analyst-first-view-v1.json",
+  "original_first_view_commit": "4f962de143babea67a25120e8119fab4566cbbbc",
+  "original_market_overlay": "published/forecast_locks/2026-12-17-three-regular-season-ou-market-overlay-v2.json",
+  "original_market_overlay_commit": "5d4495f5c79633d1fd6b8b4c32309e2e27c69060",
+  "original_forecast_sha256": "58d1d3abab99f36e37e9497ef8e9d62a5a7c3336b6c8d84d0c155ac52c583cda",
+  "original_snapshot_path": "published/accepted_candidates/2026-12-16-accepted-78d196dae67d.json",
+  "original_snapshot_sha256": "78d196dae67d02abeb5502b59cd4f746e0c46d43bef427358b5616b6e1f78aed",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "locked_games": 3,
+    "verified_finals": 3,
+    "regular_non_cup": 3,
+    "cup": 0,
+    "overtime_games": 0,
+    "lock_commit_times_utc": [
+      "2026-12-17T21:57:43Z",
+      "2026-12-17T21:58:30Z",
+      "2026-12-17T22:00:00Z"
+    ]
+  },
+  "source_verification": {
+    "official_results": "https://www.nba.com/games?date=2026-12-17",
+    "independent_scoreboard": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261217",
+    "pretip_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+    "pretip_injury_report_utc": "2026-12-17T21:45:00Z",
+    "checks": "All 3 official NBA fixture IDs, final scores, period lines and OT counts agree with ESPN. All three games ended in regulation. First-view commit precedes model generation, and forecast, overlay and injury report precede scheduled and actual tip. No later Dec 17 lock versions in main inventory. Original forecast, historical reference and accepted snapshot SHA-256 verified. Analyst and market values match frozen records, and O/U helper agrees with independent grading."
+  },
+  "metrics": {
+    "model_c": {
+      "n": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "home_win_brier": 0.22977728040385847,
+      "margin_mae": 5.301997177926243,
+      "total_mae": 9.575988603319056,
+      "signed_total_actual_minus_expected": -5.956331458131966
+    },
+    "analyst": {
+      "n": 3,
+      "model_correct": 2,
+      "analyst_selected": 3,
+      "analyst_correct": 1,
+      "coverage": 1,
+      "by_confidence": {
+        "LOW": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 0
+        },
+        "MEDIUM": {
+          "n": 2,
+          "model_correct": 1,
+          "analyst_selected": 2,
+          "analyst_correct": 1
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 2,
+          "model_correct": 1,
+          "analyst_selected": 2,
+          "analyst_correct": 1
+        },
+        "OPPOSE": {
+          "n": 1,
+          "model_correct": 1,
+          "analyst_selected": 1,
+          "analyst_correct": 0
+        },
+        "ABSTAIN": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "market": {
+      "n": 3,
+      "coverage": 1.0,
+      "win": 1,
+      "loss": 2,
+      "push": 0,
+      "raw_model_direction": {
+        "win": 1,
+        "loss": 2,
+        "push": 0
+      },
+      "by_confidence": {
+        "LOW": {
+          "win": 1,
+          "loss": 2,
+          "push": 0
+        },
+        "MEDIUM": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        },
+        "HIGH": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        }
+      },
+      "direction_overrides": {
+        "n": 0,
+        "chosen_wins": 0,
+        "raw_direction_wins": 0,
+        "fixtures": []
+      }
+    }
+  },
+  "market_helper_summary": {
+    "selected_wins": 1,
+    "selected_losses": 2,
+    "selected_pushes": 0,
+    "unverified": 0,
+    "qualitative_confidence_bins": {
+      "LOW": {
+        "win": 1,
+        "loss": 2,
+        "push": 0,
+        "accuracy_excluding_push": 0.3333333333333333
+      },
+      "MEDIUM": {
+        "win": 0,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": null
+      },
+      "HIGH": {
+        "win": 0,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": null
+      }
+    },
+    "selected_accuracy_excluding_push": 0.3333333333333333,
+    "selection_coverage": 1.0
+  },
+  "basketball_notes": [
+    {
+      "fixture": "POR@IND",
+      "finding": "Model Portland +1,79 bekledi, Portland +8 kazandı. Analistin Indiana lehine form argümanı yeterli olmadı. Portland ribaundda 46–35, hücum ribaundunda 12–10 ve üçlükte 16/45’e karşı 10/35 üstünlük sağladı. Buna rağmen Portland 19, Indiana 12 top kaybı yaptı. Haliburton yokluğu maç önünde biliniyordu. Toplam 208 ile Alt 227 tuttu; üç maçın en büyük toplam hatası 17,21.",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910130"
+    },
+    {
+      "fixture": "DAL@PHI",
+      "finding": "Model Philadelphia +1,37, gerçekleşen +3. Embiid 30, Maxey 31 sayı attı; Dallas ribaundda 53–31, hücum ribaundunda 19–7, boyalı alanda 56–42 üstün kaldı. Philadelphia top kaybında 8’e karşı 18 ve hızlı hücum sayısında 23–5 avantaj buldu. Maç önü ribaund riski gerçekleşti, fakat top güvenliği ve geçiş hücumu bunu dengeledi. 219 toplam ile Üst 224 kaçtı.",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910131"
+    },
+    {
+      "fixture": "ATL@DEN",
+      "finding": "Model Denver +1,07 bekledi, Atlanta +7 kazandı. Johnson ve McCollum yokluğu önceden biliniyordu. Atlanta hücum ribaundunu 18–8, hızlı hücum sayısını 28–14 aldı; Nickeil Alexander-Walker 32 attı. Denver’da Murray 33, Jokic 29 sayı üretmesine rağmen Denver 18 top kaybı yaptı. Takas sonrası rotasyon riski maç önünde kayda alınmıştı; gözlenen sonuç tek başına takasın etkisini izole etmiyor. 237 sayı ile Alt 234 kaçtı.",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910132"
+    }
+  ],
+  "games": [
+    {
+      "fixture": "POR@IND",
+      "fixture_id": "0022600381",
+      "away": "POR",
+      "home": "IND",
+      "tipoff_utc": "2026-12-18T00:00:00Z",
+      "actual_tipoff_utc": "2026-12-18T00:10:19Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 108,
+      "home_score": 100,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          27,
+          35,
+          21,
+          25
+        ],
+        [
+          16,
+          31,
+          25,
+          28
+        ]
+      ],
+      "actual_winner": "POR",
+      "actual_home_margin": -8,
+      "actual_full_game_total": 208,
+      "source_urls": [
+        "https://www.nba.com/game/por-vs-ind-0022600381/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910130"
+      ],
+      "espn_event_id": "401910130",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-17T21:45:00Z",
+      "pretip_injury_flags": [
+        "POR Damian Lillard OUT",
+        "POR Shaedon Sharpe OUT",
+        "POR Jrue Holiday DOUBTFUL",
+        "IND Tyrese Haliburton OUT",
+        "IND T.J. McConnell QUESTIONABLE"
+      ],
+      "model_c": {
+        "predicted_winner": "POR",
+        "win_probability": 0.5573054580445027,
+        "home_win_probability": 0.4426945419554973,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": -1.7890374370823947,
+        "expected_full_game_total": 225.21461734078062,
+        "expected_away_points": 113.5018273889315,
+        "expected_home_points": 111.71278995184912,
+        "winner_correct": true,
+        "home_win_brier": 0.19597845747718756,
+        "margin_absolute_error": 6.210962562917605,
+        "total_absolute_error": 17.21461734078062,
+        "signed_total_actual_minus_expected": -17.21461734078062
+      },
+      "analyst": {
+        "locked_lean": "IND",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": false,
+        "pretip_rationale": "Indiana son altı maçın beşini kazandı. Portland dört maçtır kaybediyor. Lillard ve Sharpe OUT, Holiday DOUBTFUL. Portland’ın Denver’a karşı yedekleri 7/24 saha içi isabetinde kaldı. Indiana’yı evinde az farkla öne alıyorum.",
+        "pretip_counterargument": "Haliburton OUT, McConnell QUESTIONABLE ve Indiana arka arkaya oynuyor. Denver karşısında Portland 15 hücum ribaundu aldı, Indiana ise Golden State’e 12 hücum ribaundu verdi. Portland ekstra şut bulursa bu fark kapanır.",
+        "team_character": [
+          "POR LOSING STREAK · 4M · Son 10 5–5 · Sezon 15–11",
+          "IND FORMDA · Son 6 5–1 · Son 10 6–4 · Sezon 11–15"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          16,
+          28
+        ],
+        "all_agree": [
+          6,
+          11
+        ],
+        "matching_agreement_and_confidence": null,
+        "relationship": "OPPOSE"
+      },
+      "market": {
+        "away": "POR",
+        "home": "IND",
+        "tipoff_utc": "2026-12-18T00:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-17",
+        "model_predicted_winner": "POR",
+        "model_winner_probability": 0.5573054580445027,
+        "model_expected_home_margin": -1.7890374370823947,
+        "model_expected_full_game_total": 225.21461734078062,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-17",
+        "market_captured_at_utc": "2026-12-17T21:58:48.802304+00:00",
+        "market_line": 227.0,
+        "over_decimal": 1.9433962264150944,
+        "under_decimal": 1.925925925925926,
+        "delta": -1.78538266,
+        "raw_direction": "UNDER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Haliburton OUT, McConnell QUESTIONABLE. Portland’da Lillard ve Sharpe OUT, Holiday DOUBTFUL. Portland’ın hücum ribaundları ekstra şut verebilir ve Indiana son maçta 129 attı. Model çizginin 1,79 sayı altında.",
+        "analyst_reviewed_at_utc": "2026-12-17T21:59:57.249830+00:00",
+        "grade": "WIN",
+        "raw_model_grade": "WIN"
+      }
+    },
+    {
+      "fixture": "DAL@PHI",
+      "fixture_id": "0022600382",
+      "away": "DAL",
+      "home": "PHI",
+      "tipoff_utc": "2026-12-18T00:00:00Z",
+      "actual_tipoff_utc": "2026-12-18T00:10:14Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 108,
+      "home_score": 111,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          27,
+          28,
+          30,
+          23
+        ],
+        [
+          25,
+          34,
+          29,
+          23
+        ]
+      ],
+      "actual_winner": "PHI",
+      "actual_home_margin": 3,
+      "actual_full_game_total": 219,
+      "source_urls": [
+        "https://www.nba.com/game/dal-vs-phi-0022600382/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910131"
+      ],
+      "espn_event_id": "401910131",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-17T21:45:00Z",
+      "pretip_injury_flags": [
+        "DAL Kyrie Irving OUT",
+        "DAL Dereck Lively II OUT",
+        "DAL P.J. Washington OUT",
+        "PHI Jaylen Brown QUESTIONABLE",
+        "PHI Dean Wade QUESTIONABLE"
+      ],
+      "model_c": {
+        "predicted_winner": "PHI",
+        "win_probability": 0.543973690100154,
+        "home_win_probability": 0.543973690100154,
+        "probability_bin_lower_pct": 50,
+        "expected_home_margin": 1.3703368842340289,
+        "expected_full_game_total": 225.0838627513959,
+        "expected_away_points": 111.85676293358094,
+        "expected_home_points": 113.22709981781497,
+        "winner_correct": true,
+        "home_win_brier": 0.20795999532087042,
+        "margin_absolute_error": 1.6296631157659711,
+        "total_absolute_error": 6.0838627513959125,
+        "signed_total_actual_minus_expected": -6.0838627513959125
+      },
+      "analyst": {
+        "locked_lean": "PHI",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": true,
+        "pretip_rationale": "Philadelphia iki gün dinlendi. Dallas Brooklyn deplasmanından arka arkaya maça geliyor ve Flagg orada 41 dakika oynadı. Dallas’ta Lively ve P.J. Washington OUT, Irving de yok. Embiid’in içeride temas ve serbest atış üretmesi için uygun bir eşleşme.",
+        "pretip_counterargument": "Philadelphia dört maçtır kaybediyor, Jaylen Brown QUESTIONABLE. Orlando’ya karşı ribaund 25–49. Dallas üç maçtır kazanıyor ve Flagg, Brooklyn’e 35 sayı ile 13 asist üretti. Philadelphia savunma ribaundunu toparlayamazsa dinlenme avantajı yeterli olmayabilir.",
+        "team_character": [
+          "DAL HOT STREAK · 3G · Son 10 7–3 · Sezon 15–10",
+          "PHI LOSING STREAK · 4M · Son 10 4–6 · Sezon 18–9"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          3,
+          3
+        ],
+        "matching_agreement_and_confidence": [
+          0,
+          0
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "DAL",
+        "home": "PHI",
+        "tipoff_utc": "2026-12-18T00:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-17",
+        "model_predicted_winner": "PHI",
+        "model_winner_probability": 0.543973690100154,
+        "model_expected_home_margin": 1.3703368842340289,
+        "model_expected_full_game_total": 225.0838627513959,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-17",
+        "market_captured_at_utc": "2026-12-17T21:58:48.802304+00:00",
+        "market_line": 224.0,
+        "over_decimal": 1.925925925925926,
+        "under_decimal": 1.9615384615384617,
+        "delta": 1.08386275,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Dallas son maçta boyalı alanda 54 sayı üretti. Flagg Brooklyn’de 20 serbest atış kullandı ve Dallas’ın uzun eksikleri Philadelphia için iç skor fırsatı yaratıyor. Dallas arka arkaya oynuyor, Philadelphia son dört maçta 101 sayıyı aşamadı. Model çizginin 1,08 sayı üzerinde.",
+        "analyst_reviewed_at_utc": "2026-12-17T21:59:57.249830+00:00",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "ATL@DEN",
+      "fixture_id": "0022600383",
+      "away": "ATL",
+      "home": "DEN",
+      "tipoff_utc": "2026-12-18T02:00:00Z",
+      "actual_tipoff_utc": "2026-12-18T02:10:44Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 122,
+      "home_score": 115,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          22,
+          34,
+          35,
+          31
+        ],
+        [
+          36,
+          30,
+          25,
+          24
+        ]
+      ],
+      "actual_winner": "ATL",
+      "actual_home_margin": -7,
+      "actual_full_game_total": 237,
+      "source_urls": [
+        "https://www.nba.com/game/atl-vs-den-0022600383/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910132"
+      ],
+      "espn_event_id": "401910132",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-17T21:45:00Z",
+      "pretip_injury_flags": [
+        "ATL Jalen Johnson OUT",
+        "ATL CJ McCollum OUT",
+        "DEN Kris Dunn OUT",
+        "DEN Rui Hachimura OUT",
+        "DEN Derrick Jones Jr. OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "DEN",
+        "win_probability": 0.534222227554711,
+        "home_win_probability": 0.534222227554711,
+        "probability_bin_lower_pct": 50,
+        "expected_home_margin": 1.0653658550951512,
+        "expected_full_game_total": 231.57051428221936,
+        "expected_away_points": 115.25257421356211,
+        "expected_home_points": 116.31794006865725,
+        "winner_correct": false,
+        "home_win_brier": 0.28539338841351747,
+        "margin_absolute_error": 8.065365855095152,
+        "total_absolute_error": 5.429485717780636,
+        "signed_total_actual_minus_expected": 5.429485717780636
+      },
+      "analyst": {
+        "locked_lean": "DEN",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Johnson ve McCollum OUT. Johnson 21 maçta takımın ribaund ve asist lideri. Atlanta, Johnson’sız Phoenix maçında 16 top kaybetti. Denver evinde Jokic üzerinden yarı saha hücumunu daha düzenli kurabilir.",
+        "pretip_counterargument": "Aaron Gordon takasla ayrıldı, gelen Hachimura, Dunn ve Derrick Jones Jr. maç önü raporunda OUT. Atlanta, Johnson dokuz dakikada sakatlanınca da Portland deplasmanını kazanmıştı. Denver’ın yeni rotasyonunda savunma ve ribaund riski var.",
+        "team_character": [
+          "ATL Son 10 6–4 · Sezon 15–10 · Ana yaratıcı OUT",
+          "DEN 2G · Son 10 5–5 · Sezon 14–10 · Takas sonrası rotasyon"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          7,
+          11
+        ],
+        "all_agree": [
+          3,
+          3
+        ],
+        "matching_agreement_and_confidence": [
+          0,
+          0
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "ATL",
+        "home": "DEN",
+        "tipoff_utc": "2026-12-18T02:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-17",
+        "model_predicted_winner": "DEN",
+        "model_winner_probability": 0.534222227554711,
+        "model_expected_home_margin": 1.0653658550951512,
+        "model_expected_full_game_total": 231.57051428221936,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-17",
+        "market_captured_at_utc": "2026-12-17T21:58:48.802304+00:00",
+        "market_line": 234.0,
+        "over_decimal": 1.9433962264150944,
+        "under_decimal": 1.9433962264150944,
+        "delta": -2.42948572,
+        "raw_direction": "UNDER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Johnson ve McCollum yok, Atlanta Phoenix’e 106 sayı attı. Denver’da üç yeni oyuncu da raporda yok. Atlanta temposu ve Denver’ın 113,95 sezon savunma verimliliği Üst riski yaratıyor. Model çizginin 2,43 sayı altında.",
+        "analyst_reviewed_at_utc": "2026-12-17T21:59:57.249830+00:00",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    }
+  ]
+}
