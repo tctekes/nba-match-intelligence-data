@@ -1,0 +1,269 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-19",
+  "generated_at_utc": "2026-12-19T21:28:56.612794+00:00",
+  "lock_record_assembled_at_utc": "2026-12-19T21:28:56.651174+00:00",
+  "first_analyst_path": "published/forecast_locks/2026-12-19-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "3591ec98c79c9b9db7473ca7b8d0965f0e01f94f",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "accepted_gp_sum": 814,
+  "independent_box_team_rows_checked": 820,
+  "current_snapshot_path": "published/accepted_candidates/2026-12-18-accepted-d5976d5f03a9.json",
+  "current_snapshot_sha256": "d5976d5f03a9053f82564b2f205bf5c1fa0be547fd06a756ba629a3713ad6edc",
+  "data_through_nba_date": "2026-12-18",
+  "raw_completed_games": 410,
+  "accepted_games": 407,
+  "excluded_games": 3,
+  "fallback_completed_games": 0,
+  "production_pointer_advanced": false,
+  "source_verification_scope": "BSL uses full ESPN 8-field independent parity; fallback checks 7 full NBA Stats fields + player turnover component, ESPN live checks all 8; ESPN team-turnover component not independently reverified",
+  "verified_team_count": 30,
+  "core_fields_verified_per_team": 8,
+  "accepted_snapshot_workflow_run_id": 50535174730,
+  "accepted_snapshot_workflow_attempt": 1,
+  "historical_reference": {
+    "path": "published/historical_performance/2026-12-18-competition-split-v1.json",
+    "sha256": "9dc47bf33a9438e4f19463f57548401dc61af77d2d0cea420cef597c6c95e98f",
+    "through_nba_local_date": "2026-12-18"
+  },
+  "model_execution": "Original frozen Python predict_html. Snapshot, code, parameters SHA-256 matched. Eight self-tests passed. Four fixtures before tip.",
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-19T21:15:00Z",
+  "injury_caveat": "Questionable and doubtful differ from confirmed OUT. Replacement minutes and player DPM unverified.",
+  "market_note": "Independent analyst and model views before market capture. Market is scored via a separate v2 overlay.",
+  "games": [
+    {
+      "fixture_id": "0022600396",
+      "away": "POR",
+      "home": "CHA",
+      "tipoff_utc": "2026-12-19T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-19",
+      "cup_context_checked_at_utc": "2026-12-19T21:28:40.041457+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "CHA",
+        "confidence": "LOW",
+        "rationale": "Charlotte dört maçtır kazanıyor, son beşte 99,6 sayı yedi. Portland son beş hücum ortalaması 103,2, Lillard ve Sharpe yok.",
+        "counterargument": "Charlotte dün oynadı, OKC’ye karşı 23/50 üçlük tekrarlanmayabilir. Portland deplasmanda 9–5 ve Holiday hazır.",
+        "source_urls": [
+          "https://www.nba.com/games?date=2026-12-19",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/por/schedule?season=2027&seasontype=2",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/cha/schedule?season=2027&seasontype=2",
+          "https://craftednba.com/team-stats"
+        ]
+      },
+      "injury_flags": [
+        "POR Damian Lillard OUT",
+        "POR Shaedon Sharpe OUT",
+        "POR Jrue Holiday AVAILABLE",
+        "CHA Kon Knueppel OUT",
+        "CHA Brandon Miller AVAILABLE"
+      ],
+      "team_character": [
+        "POR · Son 10 5–5 · Sezon 16–11 · Seri 1G · Ev 7–6 · Dep 9–5",
+        "CHA · Son 10 5–5 · Sezon 9–17 · Seri 4G · Ev 7–8 · Dep 2–9"
+      ],
+      "home_win_probability": 0.4460667025276728,
+      "predicted_winner": "POR",
+      "win_probability": 0.5539332974723272,
+      "expected_home_margin": -1.682909809650388,
+      "expected_full_game_total": 217.24061297427178,
+      "expected_home_points": 107.7788515823107,
+      "expected_away_points": 109.46176139196109,
+      "model_analyst_relation": "DISAGREE",
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          18,
+          30
+        ],
+        "all_agree": [
+          7,
+          12
+        ],
+        "matching_agreement_and_confidence": null
+      }
+    },
+    {
+      "fixture_id": "0022600397",
+      "away": "ORL",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-20T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-19",
+      "cup_context_checked_at_utc": "2026-12-19T21:28:40.041457+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "ATL",
+        "confidence": "LOW",
+        "rationale": "Atlanta dinlendi. Orlando arka arkaya deplasmanda, Banchero ve Wagner yok. Atlanta rakiplerini %17,2 top kaybına zorluyor (26 maç).",
+        "counterargument": "Atlanta Johnson ve McCollum olmadan oynuyor. Orlando dışarıda 12–4, son 10 savunma verimliliği 108,4.",
+        "source_urls": [
+          "https://www.nba.com/games?date=2026-12-19",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/orl/schedule?season=2027&seasontype=2",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/atl/schedule?season=2027&seasontype=2",
+          "https://craftednba.com/team-stats"
+        ]
+      },
+      "injury_flags": [
+        "ORL Paolo Banchero OUT",
+        "ORL Franz Wagner OUT",
+        "ORL Wendell Carter Jr. QUESTIONABLE",
+        "ATL Jalen Johnson OUT",
+        "ATL CJ McCollum OUT"
+      ],
+      "team_character": [
+        "ORL · Son 10 7–3 · Sezon 14–12 · Seri 1G · Ev 2–8 · Dep 12–4",
+        "ATL · Son 10 6–4 · Sezon 16–10 · Seri 1G · Ev 6–5 · Dep 10–5"
+      ],
+      "home_win_probability": 0.6265432448807035,
+      "predicted_winner": "ATL",
+      "win_probability": 0.6265432448807035,
+      "expected_home_margin": 4.020596215226656,
+      "expected_full_game_total": 221.2154449205677,
+      "expected_home_points": 112.61802056789718,
+      "expected_away_points": 108.59742435267053,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 60,
+        "model_hits": [
+          13,
+          25
+        ],
+        "all_agree": [
+          9,
+          15
+        ],
+        "matching_agreement_and_confidence": [
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600398",
+      "away": "CHI",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-20T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-19",
+      "cup_context_checked_at_utc": "2026-12-19T21:28:40.041457+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "DAL",
+        "confidence": "MEDIUM",
+        "rationale": "Dallas evinde 9–5 ve dinlendi. Dallas hücum ribaundu %33,7 (26 maç), Chicago rakibe %34,3 veriyor (27 maç). Bulls dün San Antonio’da oynadı.",
+        "counterargument": "Chicago son beşte 4–1 ve Spurs maçının son çeyreğini 36–26 aldı. Lively yok, Giddey probable.",
+        "source_urls": [
+          "https://www.nba.com/games?date=2026-12-19",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/chi/schedule?season=2027&seasontype=2",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/dal/schedule?season=2027&seasontype=2",
+          "https://craftednba.com/team-stats"
+        ]
+      },
+      "injury_flags": [
+        "DAL Dereck Lively II OUT",
+        "CHI Josh Giddey PROBABLE",
+        "CHI Norman Powell QUESTIONABLE",
+        "CHI Tre Jones QUESTIONABLE",
+        "CHI Jalen Smith DOUBTFUL"
+      ],
+      "team_character": [
+        "CHI · Son 10 7–3 · Sezon 12–15 · Seri 2G · Ev 6–9 · Dep 6–6",
+        "DAL · Son 10 6–4 · Sezon 15–11 · Seri 1M · Ev 9–5 · Dep 6–6"
+      ],
+      "home_win_probability": 0.6643588906801963,
+      "predicted_winner": "DAL",
+      "win_probability": 0.6643588906801963,
+      "expected_home_margin": 5.305566612518653,
+      "expected_full_game_total": 230.7396948349885,
+      "expected_home_points": 118.02263072375358,
+      "expected_away_points": 112.71706411123493,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          19,
+          28
+        ],
+        "all_agree": [
+          11,
+          18
+        ],
+        "matching_agreement_and_confidence": [
+          8,
+          10
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600399",
+      "away": "LAL",
+      "home": "DEN",
+      "tipoff_utc": "2026-12-20T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-19",
+      "cup_context_checked_at_utc": "2026-12-19T21:28:40.041457+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "DEN",
+        "confidence": "MEDIUM",
+        "rationale": "Dončić yok. Lakers Minnesota’dan arka arkaya ikinci deplasmanına geliyor. Denver top kaybı oranı %13,8 (25 maç), Lakers’ın baskısına karşı topu koruyabilir.",
+        "counterargument": "Lakers deplasmanda 12–3, Denver son beşte 120 sayı yedi. Denver’ın yeni rotasyonu belirsiz.",
+        "source_urls": [
+          "https://www.nba.com/games?date=2026-12-19",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/lal/schedule?season=2027&seasontype=2",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/den/schedule?season=2027&seasontype=2",
+          "https://craftednba.com/team-stats"
+        ]
+      },
+      "injury_flags": [
+        "LAL Luka Doncic OUT",
+        "LAL Quentin Grimes AVAILABLE",
+        "DEN Rui Hachimura AVAILABLE",
+        "DEN Kris Dunn AVAILABLE",
+        "DEN Derrick Jones Jr. AVAILABLE"
+      ],
+      "team_character": [
+        "LAL · Son 10 7–3 · Sezon 21–6 · Seri 3G · Ev 9–3 · Dep 12–3",
+        "DEN · Son 10 4–6 · Sezon 14–11 · Seri 1M · Ev 5–5 · Dep 9–6"
+      ],
+      "home_win_probability": 0.45865378210206575,
+      "predicted_winner": "LAL",
+      "win_probability": 0.5413462178979342,
+      "expected_home_margin": -1.2880703660563864,
+      "expected_full_game_total": 236.52607330177116,
+      "expected_home_points": 117.61900146785739,
+      "expected_away_points": 118.90707183391378,
+      "model_analyst_relation": "DISAGREE",
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          9,
+          14
+        ],
+        "all_agree": [
+          5,
+          6
+        ],
+        "matching_agreement_and_confidence": null
+      }
+    }
+  ]
+}
