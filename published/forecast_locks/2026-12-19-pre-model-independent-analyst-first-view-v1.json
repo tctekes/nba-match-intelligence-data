@@ -1,0 +1,145 @@
+{
+  "schema_version": "v1",
+  "status": "LOCKED_PREGAME_INDEPENDENT_ANALYST_SHADOW",
+  "generated_at_utc": "2026-12-19T21:28:40.041457+00:00",
+  "nba_slate_date": "2026-12-19",
+  "nba_local_date": "2026-12-19",
+  "turkey_slate": "20 Aralık 2026 sabahı",
+  "source_schedule_url": "https://www.nba.com/games?date=2026-12-19",
+  "injury_report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-19T21:15:00Z",
+  "games": [
+    {
+      "game_id": "0022600396",
+      "away": "POR",
+      "home": "CHA",
+      "tipoff_utc": "2026-12-19T23:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-19",
+      "analyst_lean": "CHA",
+      "confidence": "LOW",
+      "rationale": "Charlotte dört maçtır kazanıyor, son beşte 99,6 sayı yedi. Portland son beş hücum ortalaması 103,2, Lillard ve Sharpe yok.",
+      "counterargument": "Charlotte dün oynadı, OKC’ye karşı 23/50 üçlük tekrarlanmayabilir. Portland deplasmanda 9–5 ve Holiday hazır.",
+      "injury_flags": [
+        "POR Damian Lillard OUT",
+        "POR Shaedon Sharpe OUT",
+        "POR Jrue Holiday AVAILABLE",
+        "CHA Kon Knueppel OUT",
+        "CHA Brandon Miller AVAILABLE"
+      ],
+      "team_character": [
+        "POR · Son 10 5–5 · Sezon 16–11 · Seri 1G · Ev 7–6 · Dep 9–5",
+        "CHA · Son 10 5–5 · Sezon 9–17 · Seri 4G · Ev 7–8 · Dep 2–9"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-19",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/por/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/cha/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600397",
+      "away": "ORL",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-20T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-19",
+      "analyst_lean": "ATL",
+      "confidence": "LOW",
+      "rationale": "Atlanta dinlendi. Orlando arka arkaya deplasmanda, Banchero ve Wagner yok. Atlanta rakiplerini %17,2 top kaybına zorluyor (26 maç).",
+      "counterargument": "Atlanta Johnson ve McCollum olmadan oynuyor. Orlando dışarıda 12–4, son 10 savunma verimliliği 108,4.",
+      "injury_flags": [
+        "ORL Paolo Banchero OUT",
+        "ORL Franz Wagner OUT",
+        "ORL Wendell Carter Jr. QUESTIONABLE",
+        "ATL Jalen Johnson OUT",
+        "ATL CJ McCollum OUT"
+      ],
+      "team_character": [
+        "ORL · Son 10 7–3 · Sezon 14–12 · Seri 1G · Ev 2–8 · Dep 12–4",
+        "ATL · Son 10 6–4 · Sezon 16–10 · Seri 1G · Ev 6–5 · Dep 10–5"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-19",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/orl/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/atl/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600398",
+      "away": "CHI",
+      "home": "DAL",
+      "tipoff_utc": "2026-12-20T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-19",
+      "analyst_lean": "DAL",
+      "confidence": "MEDIUM",
+      "rationale": "Dallas evinde 9–5 ve dinlendi. Dallas hücum ribaundu %33,7 (26 maç), Chicago rakibe %34,3 veriyor (27 maç). Bulls dün San Antonio’da oynadı.",
+      "counterargument": "Chicago son beşte 4–1 ve Spurs maçının son çeyreğini 36–26 aldı. Lively yok, Giddey probable.",
+      "injury_flags": [
+        "DAL Dereck Lively II OUT",
+        "CHI Josh Giddey PROBABLE",
+        "CHI Norman Powell QUESTIONABLE",
+        "CHI Tre Jones QUESTIONABLE",
+        "CHI Jalen Smith DOUBTFUL"
+      ],
+      "team_character": [
+        "CHI · Son 10 7–3 · Sezon 12–15 · Seri 2G · Ev 6–9 · Dep 6–6",
+        "DAL · Son 10 6–4 · Sezon 15–11 · Seri 1M · Ev 9–5 · Dep 6–6"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-19",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/chi/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/dal/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600399",
+      "away": "LAL",
+      "home": "DEN",
+      "tipoff_utc": "2026-12-20T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-19",
+      "analyst_lean": "DEN",
+      "confidence": "MEDIUM",
+      "rationale": "Dončić yok. Lakers Minnesota’dan arka arkaya ikinci deplasmanına geliyor. Denver top kaybı oranı %13,8 (25 maç), Lakers’ın baskısına karşı topu koruyabilir.",
+      "counterargument": "Lakers deplasmanda 12–3, Denver son beşte 120 sayı yedi. Denver’ın yeni rotasyonu belirsiz.",
+      "injury_flags": [
+        "LAL Luka Doncic OUT",
+        "LAL Quentin Grimes AVAILABLE",
+        "DEN Rui Hachimura AVAILABLE",
+        "DEN Kris Dunn AVAILABLE",
+        "DEN Derrick Jones Jr. AVAILABLE"
+      ],
+      "team_character": [
+        "LAL · Son 10 7–3 · Sezon 21–6 · Seri 3G · Ev 9–3 · Dep 12–3",
+        "DEN · Son 10 4–6 · Sezon 14–11 · Seri 1M · Ev 5–5 · Dep 9–6"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-19",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/lal/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/den/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    }
+  ]
+}
