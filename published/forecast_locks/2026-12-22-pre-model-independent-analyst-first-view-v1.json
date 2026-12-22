@@ -1,0 +1,118 @@
+{
+  "schema_version": "v1",
+  "status": "LOCKED_PREGAME_INDEPENDENT_ANALYST_SHADOW",
+  "generated_at_utc": "2026-12-22T20:19:18.222113+00:00",
+  "nba_slate_date": "2026-12-22",
+  "nba_local_date": "2026-12-22",
+  "turkey_slate": "23 Aralık 2026 sabahı",
+  "source_schedule_url": "https://www.nba.com/games?date=2026-12-22",
+  "injury_report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-22T20:00:00Z",
+  "games": [
+    {
+      "game_id": "0022600420",
+      "away": "TOR",
+      "home": "WAS",
+      "tipoff_utc": "2026-12-23T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-22",
+      "analyst_lean": "TOR",
+      "confidence": "MEDIUM",
+      "rationale": "Toronto iki maç üst üste kazandı. Hücum ribaundu oranı %34,9 (28 maç), Washington rakibe %32,6 veriyor (29 maç); Washington son beş 103,4 sayı üretti.",
+      "counterargument": "Barnes ve Leonard OUT, Poeltl QUESTIONABLE. Toronto deplasmanda 5–8 ve Washington evinde 5–8; iç saha kolay değil.",
+      "injury_flags": [
+        "TOR Scottie Barnes OUT",
+        "TOR Kawhi Leonard OUT",
+        "TOR Jakob Poeltl QUESTIONABLE",
+        "WAS Tre Johnson QUESTIONABLE"
+      ],
+      "team_character": [
+        "TOR · Son 10 5–5 · Sezon 12–16 · Seri 2G · Ev 7–8 · Dep 5–8",
+        "WAS · Son 10 3–7 · Sezon 10–19 · Seri 1M · Ev 5–8 · Dep 5–11"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-22",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/wsh/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600421",
+      "away": "DET",
+      "home": "OKC",
+      "tipoff_utc": "2026-12-23T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-22",
+      "analyst_lean": "OKC",
+      "confidence": "MEDIUM",
+      "rationale": "OKC son beş 4–1, Detroit 1–4. Detroit Cunningham ve Duren OUT; OKC top kaybı oranı %12,5 (28 maç), Detroit rakibe %17,5 top kaybı yaptırıyor (28 maç). OKC top güvenliği baskıyı sınırlayabilir.",
+      "counterargument": "Holmgren, Williams, Caruso ve Wallace OUT; Detroit Boston deplasmanında 115–118 ile direnç gösterdi. Detroit’in rakip eFG %51,7.",
+      "injury_flags": [
+        "DET Cade Cunningham OUT",
+        "DET Jalen Duren OUT",
+        "DET John Collins QUESTIONABLE",
+        "OKC Chet Holmgren OUT",
+        "OKC Jalen Williams OUT",
+        "OKC Alex Caruso OUT",
+        "OKC Cason Wallace OUT",
+        "OKC Ajay Mitchell OUT",
+        "OKC Jaylin Williams QUESTIONABLE"
+      ],
+      "team_character": [
+        "DET · Son 10 4–6 · Sezon 16–12 · Seri 1M · Ev 7–7 · Dep 9–5",
+        "OKC · Son 10 5–5 · Sezon 15–13 · Seri 1G · Ev 8–4 · Dep 7–9"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-22",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/det/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/okc/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600422",
+      "away": "DAL",
+      "home": "GSW",
+      "tipoff_utc": "2026-12-23T03:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-22",
+      "analyst_lean": "DAL",
+      "confidence": "LOW",
+      "rationale": "Dallas son beş 4–1 ve ortalama 121,6 attı. GSW top kaybı %17,1 (28 maç), Dallas rakip top kaybı %16,5 (27 maç). Curry ile Green belirsiz; Dallas daha oturmuş hücum gösterebilir.",
+      "counterargument": "Warriors evinde 10–2; Curry ve Green oynarsa ev avantajı daha anlamlı. Dallas Irving, Lively ve Washington OUT, Marshall belirsiz.",
+      "injury_flags": [
+        "DAL Kyrie Irving OUT",
+        "DAL Dereck Lively II OUT",
+        "DAL P.J. Washington OUT",
+        "DAL Naji Marshall QUESTIONABLE",
+        "GSW Stephen Curry QUESTIONABLE",
+        "GSW Draymond Green QUESTIONABLE",
+        "GSW Jimmy Butler OUT",
+        "GSW Kristaps Porzingis OUT"
+      ],
+      "team_character": [
+        "DAL · Son 10 6–4 · Sezon 16–11 · Seri 1G · Ev 10–5 · Dep 6–6",
+        "GSW · Son 10 5–5 · Sezon 15–13 · Seri 1G · Ev 10–2 · Dep 5–11"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-22",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/dal/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    }
+  ]
+}
