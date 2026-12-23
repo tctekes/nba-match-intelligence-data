@@ -1,0 +1,148 @@
+{
+  "utc": "2026-12-23T22:22:58.345416+00:00",
+  "source": "https://www.nba.com/christmas/schedule",
+  "christmas": [
+    "SAS",
+    "NYK",
+    "MIA",
+    "BOS",
+    "PHI",
+    "LAL",
+    "OKC",
+    "MIN",
+    "DEN",
+    "GSW"
+  ],
+  "b2b": [
+    "TOR",
+    "WAS",
+    "DET",
+    "OKC",
+    "DAL",
+    "GSW"
+  ],
+  "plan": "Descriptive only. For 8 games with exactly one Christmas team compare its wins to sum of locked model probabilities, actual minus expected margin, split by B2B. Exclude DEN-LAL (both). No inference of effort or model adjustment.",
+  "games": [
+    {
+      "away": "CHA",
+      "home": "ORL",
+      "christmas": [],
+      "b2b": []
+    },
+    {
+      "away": "DET",
+      "home": "ATL",
+      "christmas": [],
+      "b2b": [
+        "DET"
+      ]
+    },
+    {
+      "away": "CLE",
+      "home": "WAS",
+      "christmas": [],
+      "b2b": [
+        "WAS"
+      ]
+    },
+    {
+      "away": "POR",
+      "home": "BOS",
+      "christmas": [
+        "BOS"
+      ],
+      "b2b": []
+    },
+    {
+      "away": "SAS",
+      "home": "BKN",
+      "christmas": [
+        "SAS"
+      ],
+      "b2b": []
+    },
+    {
+      "away": "CHI",
+      "home": "MIA",
+      "christmas": [
+        "MIA"
+      ],
+      "b2b": []
+    },
+    {
+      "away": "UTA",
+      "home": "NYK",
+      "christmas": [
+        "NYK"
+      ],
+      "b2b": []
+    },
+    {
+      "away": "HOU",
+      "home": "PHI",
+      "christmas": [
+        "PHI"
+      ],
+      "b2b": []
+    },
+    {
+      "away": "TOR",
+      "home": "MEM",
+      "christmas": [],
+      "b2b": [
+        "TOR"
+      ]
+    },
+    {
+      "away": "MIN",
+      "home": "MIL",
+      "christmas": [
+        "MIN"
+      ],
+      "b2b": []
+    },
+    {
+      "away": "OKC",
+      "home": "NOP",
+      "christmas": [
+        "OKC"
+      ],
+      "b2b": [
+        "OKC"
+      ]
+    },
+    {
+      "away": "IND",
+      "home": "PHX",
+      "christmas": [],
+      "b2b": []
+    },
+    {
+      "away": "DEN",
+      "home": "LAL",
+      "christmas": [
+        "DEN",
+        "LAL"
+      ],
+      "b2b": []
+    },
+    {
+      "away": "DAL",
+      "home": "SAC",
+      "christmas": [],
+      "b2b": [
+        "DAL"
+      ]
+    },
+    {
+      "away": "GSW",
+      "home": "LAC",
+      "christmas": [
+        "GSW"
+      ],
+      "b2b": [
+        "GSW"
+      ]
+    }
+  ]
+}
