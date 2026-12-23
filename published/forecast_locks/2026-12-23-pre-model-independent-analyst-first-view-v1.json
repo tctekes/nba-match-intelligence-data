@@ -1,0 +1,494 @@
+{
+  "schema_version": "v1",
+  "status": "LOCKED_PREGAME_INDEPENDENT_ANALYST_SHADOW",
+  "generated_at_utc": "2026-12-23T22:21:49.759777+00:00",
+  "nba_slate_date": "2026-12-23",
+  "nba_local_date": "2026-12-23",
+  "turkey_slate": "24 Aralık 2026 sabahı",
+  "source_schedule_url": "https://www.nba.com/games?date=2026-12-23",
+  "injury_report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+  "injury_report_issued_at_utc": "2026-12-23T22:15:00Z",
+  "games": [
+    {
+      "game_id": "0022600424",
+      "away": "CHA",
+      "home": "ORL",
+      "tipoff_utc": "2026-12-24T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "CHA",
+      "confidence": "LOW",
+      "rationale": "Charlotte hücum ribaundu %37,9, Orlando uzun rotasyonu dar.",
+      "counterargument": "Charlotte dışarıda 2–9, Diabaté yok.",
+      "injury_flags": [
+        "CHA Diabate OUT",
+        "CHA Knueppel OUT",
+        "ORL Banchero OUT",
+        "ORL Franz Wagner OUT",
+        "ORL Bitadze OUT"
+      ],
+      "team_character": [
+        "CHA · Son 10 6–4 · Sezon 10–18 · Seri 1G · Ev 8–9 · Dep 2–9",
+        "ORL · Son 10 7–3 · Sezon 15–13 · Seri 1G · Ev 3–8 · Dep 12–5"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/cha/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/orl/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600423",
+      "away": "DET",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-24T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "ATL",
+      "confidence": "LOW",
+      "rationale": "Detroit dün OKC’de oynadı, ana oyun kurucu ve pivot yok. Atlanta temposu 101.",
+      "counterargument": "Detroit dışarıda 10–5, Atlanta iki yaratıcı eksik.",
+      "injury_flags": [
+        "DET Cunningham OUT",
+        "DET Duren OUT",
+        "ATL Jalen Johnson OUT",
+        "ATL McCollum OUT"
+      ],
+      "team_character": [
+        "DET · Son 10 5–5 · Sezon 17–12 · Seri 1G · Ev 7–7 · Dep 10–5",
+        "ATL · Son 10 5–5 · Sezon 17–11 · Seri 1M · Ev 7–6 · Dep 10–5"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/det/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/atl/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600425",
+      "away": "CLE",
+      "home": "WAS",
+      "tipoff_utc": "2026-12-24T00:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "CLE",
+      "confidence": "LOW",
+      "rationale": "Cleveland iki galibiyetle geliyor, Washington dün oynadı.",
+      "counterargument": "Cleveland dışarıda 4–9, Davis oynarsa iç savunma güçlenebilir.",
+      "injury_flags": [
+        "CLE Tyson OUT",
+        "WAS Anthony Davis QUESTIONABLE"
+      ],
+      "team_character": [
+        "CLE · Son 10 4–6 · Sezon 13–17 · Seri 2G · Ev 9–8 · Dep 4–9",
+        "WAS · Son 10 4–6 · Sezon 11–19 · Seri 1G · Ev 6–8 · Dep 5–11"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/cle/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/wsh/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600426",
+      "away": "POR",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-24T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "BOS",
+      "confidence": "HIGH",
+      "rationale": "Boston 9 galibiyet serisinde, Portland üç dış skor seçeneğinden yoksun.",
+      "counterargument": "Portland dışarıda 10–6 ve hücum ribaundu %34,9.",
+      "injury_flags": [
+        "POR Lillard OUT",
+        "POR Morant OUT",
+        "POR Sharpe OUT",
+        "BOS Queta PROBABLE"
+      ],
+      "team_character": [
+        "POR · Son 10 4–6 · Sezon 17–12 · Seri 1M · Ev 7–6 · Dep 10–6",
+        "BOS · Son 10 9–1 · Sezon 21–8 · Seri 9G · Ev 11–2 · Dep 10–6"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/por/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/bos/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600427",
+      "away": "SAS",
+      "home": "BKN",
+      "tipoff_utc": "2026-12-24T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "SAS",
+      "confidence": "MEDIUM",
+      "rationale": "Spurs dışarıda 13–2, top kaybı %13,1. Brooklyn %17,7.",
+      "counterargument": "Fox yok ve Brooklyn son beşte 105,6 sayı yedi.",
+      "injury_flags": [
+        "SAS Fox OUT",
+        "SAS Keldon Johnson OUT",
+        "BKN Traore OUT"
+      ],
+      "team_character": [
+        "SAS · Son 10 8–2 · Sezon 25–6 · Seri 2G · Ev 12–4 · Dep 13–2",
+        "BKN · Son 10 6–4 · Sezon 11–18 · Seri 2G · Ev 4–10 · Dep 7–8"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/sa/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/bkn/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600428",
+      "away": "CHI",
+      "home": "MIA",
+      "tipoff_utc": "2026-12-24T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "MIA",
+      "confidence": "MEDIUM",
+      "rationale": "Miami evde 13–3, aynı sahada son maçı 128–122 kazandı.",
+      "counterargument": "Chicago o maçta 122 üretti, yüksek tempo iki tarafa da açık.",
+      "injury_flags": [
+        "MIA Andrew Wiggins AVAILABLE",
+        "CHI Jalen Smith OUT",
+        "CHI Patrick Williams QUESTIONABLE"
+      ],
+      "team_character": [
+        "CHI · Son 10 5–5 · Sezon 12–17 · Seri 2M · Ev 6–9 · Dep 6–8",
+        "MIA · Son 10 8–2 · Sezon 20–9 · Seri 3G · Ev 13–3 · Dep 7–6"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/chi/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/mia/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600429",
+      "away": "UTA",
+      "home": "NYK",
+      "tipoff_utc": "2026-12-24T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "NYK",
+      "confidence": "MEDIUM",
+      "rationale": "Utah son beşte 130 yedi. Knicks rakip efektif şut yüzdesi 52.",
+      "counterargument": "Brunson belirsiz, Knicks son 10 maçın yedisini kaybetti.",
+      "injury_flags": [
+        "NYK Brunson QUESTIONABLE",
+        "NYK McBride OUT",
+        "UTA Peterson OUT"
+      ],
+      "team_character": [
+        "UTA · Son 10 4–6 · Sezon 7–23 · Seri 5M · Ev 3–12 · Dep 4–11",
+        "NYK · Son 10 3–7 · Sezon 15–14 · Seri 2M · Ev 7–6 · Dep 8–8"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/utah/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/ny/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600430",
+      "away": "HOU",
+      "home": "PHI",
+      "tipoff_utc": "2026-12-24T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "HOU",
+      "confidence": "MEDIUM",
+      "rationale": "Houston hücum ribaundu %35,4. Embiid yok, Philadelphia son beşte 100,2 atıyor.",
+      "counterargument": "Philadelphia evde 11–5, Houston son beş 2–3.",
+      "injury_flags": [
+        "PHI Embiid OUT",
+        "PHI LeBron James OUT",
+        "HOU Jabari Smith Jr OUT",
+        "HOU Eason QUESTIONABLE"
+      ],
+      "team_character": [
+        "HOU · Son 10 7–3 · Sezon 21–8 · Seri 1M · Ev 14–2 · Dep 7–6",
+        "PHI · Son 10 4–6 · Sezon 19–10 · Seri 1M · Ev 11–5 · Dep 8–5"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/hou/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/phi/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600431",
+      "away": "TOR",
+      "home": "MEM",
+      "tipoff_utc": "2026-12-24T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "MEM",
+      "confidence": "MEDIUM",
+      "rationale": "Toronto dün oynadı, Memphis hücum ribaundu %35 ve Poeltl belirsiz.",
+      "counterargument": "Memphis evinde 8–8, kanat rotasyonu belirsiz.",
+      "injury_flags": [
+        "TOR Barnes OUT",
+        "TOR Leonard OUT",
+        "TOR Poeltl QUESTIONABLE",
+        "MEM Coward QUESTIONABLE",
+        "MEM Wells QUESTIONABLE"
+      ],
+      "team_character": [
+        "TOR · Son 10 4–6 · Sezon 12–17 · Seri 1M · Ev 7–8 · Dep 5–9",
+        "MEM · Son 10 5–5 · Sezon 20–11 · Seri 1G · Ev 8–8 · Dep 12–3"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/mem/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600432",
+      "away": "MIN",
+      "home": "MIL",
+      "tipoff_utc": "2026-12-24T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "MIN",
+      "confidence": "MEDIUM",
+      "rationale": "Minnesota dışarıda 10–3, Milwaukee sekiz maçtır kaybediyor ve Turner yok.",
+      "counterargument": "Edwards yok, Minnesota son beşte 121 yedi.",
+      "injury_flags": [
+        "MIN Edwards OUT",
+        "MIN DiVincenzo OUT",
+        "MIL Herro OUT",
+        "MIL Turner OUT"
+      ],
+      "team_character": [
+        "MIN · Son 10 6–4 · Sezon 20–10 · Seri 3M · Ev 10–7 · Dep 10–3",
+        "MIL · Son 10 2–8 · Sezon 5–26 · Seri 8M · Ev 4–12 · Dep 1–14"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/min/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/mil/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600433",
+      "away": "OKC",
+      "home": "NOP",
+      "tipoff_utc": "2026-12-24T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "OKC",
+      "confidence": "LOW",
+      "rationale": "Pelicans son beşte 102,8 üretti, Zion ve Mathurin yok.",
+      "counterargument": "OKC dün 20 top kaybetti, uzun rotasyonu ve çevre savunması eksik.",
+      "injury_flags": [
+        "OKC Holmgren OUT",
+        "OKC Jalen Williams OUT",
+        "OKC Jaylin Williams OUT",
+        "OKC Wallace OUT",
+        "OKC Caruso OUT",
+        "NOP Williamson OUT",
+        "NOP Mathurin OUT"
+      ],
+      "team_character": [
+        "OKC · Son 10 5–5 · Sezon 15–14 · Seri 1M · Ev 8–5 · Dep 7–9",
+        "NOP · Son 10 2–8 · Sezon 8–23 · Seri 5M · Ev 4–14 · Dep 4–9"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/okc/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/no/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600434",
+      "away": "IND",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-24T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "PHX",
+      "confidence": "MEDIUM",
+      "rationale": "Phoenix beş maçtır kazanıyor, Indiana oyun kurucu rotasyonu eksik.",
+      "counterargument": "Indiana son beşte 118,2 atıyor, Phoenix evinde 7–8.",
+      "injury_flags": [
+        "IND Haliburton OUT",
+        "IND McConnell QUESTIONABLE",
+        "PHX Brooks OUT",
+        "PHX Mark Williams OUT"
+      ],
+      "team_character": [
+        "IND · Son 10 6–4 · Sezon 12–17 · Seri 1M · Ev 6–8 · Dep 6–9",
+        "PHX · Son 10 6–4 · Sezon 15–14 · Seri 5G · Ev 7–8 · Dep 8–6"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/ind/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/phx/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600435",
+      "away": "DEN",
+      "home": "LAL",
+      "tipoff_utc": "2026-12-24T03:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "LAL",
+      "confidence": "MEDIUM",
+      "rationale": "Lakers evde 10–3 ve Denver’ı son buluşmada 114–106 geçti.",
+      "counterargument": "Denver dışarıda 10–6, son maçta Clippers’a 126 attı.",
+      "injury_flags": [
+        "LAL Grimes AVAILABLE",
+        "LAL Thiero QUESTIONABLE",
+        "DEN Brazile OUT"
+      ],
+      "team_character": [
+        "DEN · Son 10 4–6 · Sezon 15–12 · Seri 1G · Ev 5–6 · Dep 10–6",
+        "LAL · Son 10 8–2 · Sezon 23–6 · Seri 5G · Ev 10–3 · Dep 13–3"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/den/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/lal/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600436",
+      "away": "DAL",
+      "home": "SAC",
+      "tipoff_utc": "2026-12-24T03:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "DAL",
+      "confidence": "MEDIUM",
+      "rationale": "Dallas son beşte 121,4 atıyor, Kings evde 2–13 ve rakip eFG %55,7.",
+      "counterargument": "Dallas dün oynadı ve üç önemli eksiği var, Sabonis hazır.",
+      "injury_flags": [
+        "DAL Irving OUT",
+        "DAL Lively OUT",
+        "DAL PJ Washington OUT",
+        "SAC Keegan Murray OUT",
+        "SAC Sabonis AVAILABLE"
+      ],
+      "team_character": [
+        "DAL · Son 10 6–4 · Sezon 17–11 · Seri 2G · Ev 10–5 · Dep 7–6",
+        "SAC · Son 10 2–8 · Sezon 4–24 · Seri 2M · Ev 2–13 · Dep 2–11"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/dal/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/sac/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    },
+    {
+      "game_id": "0022600437",
+      "away": "GSW",
+      "home": "LAC",
+      "tipoff_utc": "2026-12-24T03:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "neutral_venue": false,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-23",
+      "analyst_lean": "GSW",
+      "confidence": "LOW",
+      "rationale": "Clippers son beşte 102 atıp 119 yedi, Warriors hücum ribaundu %34,1.",
+      "counterargument": "Warriors dün oynadı, dışarıda 5–11 ve Curry belirsiz.",
+      "injury_flags": [
+        "GSW Curry QUESTIONABLE",
+        "GSW Green QUESTIONABLE",
+        "GSW Butler OUT",
+        "GSW Melton OUT",
+        "LAC Beal OUT"
+      ],
+      "team_character": [
+        "GSW · Son 10 5–5 · Sezon 15–14 · Seri 1M · Ev 10–3 · Dep 5–11",
+        "LAC · Son 10 1–9 · Sezon 5–23 · Seri 8M · Ev 4–9 · Dep 1–14"
+      ],
+      "source_urls": [
+        "https://www.nba.com/games?date=2026-12-23",
+        "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule?season=2027&seasontype=2",
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/lac/schedule?season=2027&seasontype=2",
+        "https://craftednba.com/team-stats"
+      ]
+    }
+  ]
+}
