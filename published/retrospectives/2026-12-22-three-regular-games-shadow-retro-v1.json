@@ -1,0 +1,532 @@
+{
+  "schema_version": "nba-locked-shadow-retro-v1",
+  "status": "POSTGAME_RETROSPECTIVE",
+  "nba_local_date": "2026-12-22",
+  "created_at_utc": "2026-12-23T22:20:41.176291+00:00",
+  "original_forecast": "published/forecast_locks/2026-12-22-three-regular-season-frozen-model-c-shadow-v1.json",
+  "original_forecast_commit": "f353462c58064ece38130104bdf1bc5f14391ece",
+  "original_first_view": "published/forecast_locks/2026-12-22-pre-model-independent-analyst-first-view-v1.json",
+  "original_first_view_commit": "e1255b45ccd44f3f2e67b5386d53947ee3c46697",
+  "original_market_overlay": "published/forecast_locks/2026-12-22-three-regular-season-ou-market-overlay-v2.json",
+  "original_market_overlay_commit": "d8ab923df2d5f34fb24e0e1d0b88e8e6dfeb4fa0",
+  "original_forecast_sha256": "5dc05c5c2ad21b699a374a79681629b453e71a2b3dc6f4bdb8f89f13147db50f",
+  "original_snapshot_path": "published/accepted_candidates/2026-12-21-accepted-7f87b0413912.json",
+  "original_snapshot_sha256": "7f87b04139126f65e6d7bec121eca57671fcb77d684cf464e565e46fb5854863",
+  "model_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "params_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "scope": {
+    "locked_games": 3,
+    "verified_finals": 3,
+    "regular_non_cup": 3,
+    "cup": 0,
+    "overtime_games": 0,
+    "lock_commit_times_utc": [
+      "2026-12-22T20:19:24Z",
+      "2026-12-22T20:22:16Z",
+      "2026-12-22T20:22:44Z"
+    ]
+  },
+  "source_verification": {
+    "official_results": "https://www.nba.com/games?date=2026-12-22",
+    "independent_scoreboard": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261222",
+    "pretip_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf",
+    "pretip_injury_report_utc": "2026-12-22T20:00:00Z",
+    "checks": "All 3 official NBA fixture IDs, final scores, period lines and OT counts agree with ESPN. All three ended in regulation. First-view commit precedes model generation, and forecast, overlay and injury report precede scheduled and actual tip. No later Dec 22 lock versions in main inventory. Original forecast, historical reference and accepted snapshot SHA-256 verified. Analyst and market values match frozen records, and O/U helper agrees with independent grading."
+  },
+  "metrics": {
+    "model_c": {
+      "n": 3,
+      "correct": 0,
+      "accuracy": 0.0,
+      "home_win_brier": 0.364479725780882,
+      "margin_mae": 12.227565060556698,
+      "total_mae": 19.992183201157378,
+      "signed_total_actual_minus_expected": 10.359556728725911
+    },
+    "analyst": {
+      "n": 3,
+      "model_correct": 0,
+      "analyst_selected": 3,
+      "analyst_correct": 1,
+      "coverage": 1,
+      "by_confidence": {
+        "LOW": {
+          "n": 1,
+          "model_correct": 0,
+          "analyst_selected": 1,
+          "analyst_correct": 1
+        },
+        "MEDIUM": {
+          "n": 2,
+          "model_correct": 0,
+          "analyst_selected": 2,
+          "analyst_correct": 0
+        },
+        "HIGH": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      },
+      "by_relationship": {
+        "AGREE": {
+          "n": 2,
+          "model_correct": 0,
+          "analyst_selected": 2,
+          "analyst_correct": 0
+        },
+        "OPPOSE": {
+          "n": 1,
+          "model_correct": 0,
+          "analyst_selected": 1,
+          "analyst_correct": 1
+        },
+        "ABSTAIN": {
+          "n": 0,
+          "model_correct": 0,
+          "analyst_selected": 0,
+          "analyst_correct": 0
+        }
+      }
+    },
+    "market": {
+      "n": 3,
+      "coverage": 1.0,
+      "win": 2,
+      "loss": 1,
+      "push": 0,
+      "raw_model_direction": {
+        "win": 1,
+        "loss": 2,
+        "push": 0
+      },
+      "by_confidence": {
+        "LOW": {
+          "win": 2,
+          "loss": 1,
+          "push": 0
+        },
+        "MEDIUM": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        },
+        "HIGH": {
+          "win": 0,
+          "loss": 0,
+          "push": 0
+        }
+      },
+      "direction_overrides": {
+        "n": 1,
+        "chosen_wins": 1,
+        "raw_direction_wins": 0,
+        "fixtures": [
+          "TOR@WAS"
+        ]
+      }
+    }
+  },
+  "market_helper_summary": {
+    "selected_wins": 2,
+    "selected_losses": 1,
+    "selected_pushes": 0,
+    "unverified": 0,
+    "qualitative_confidence_bins": {
+      "LOW": {
+        "win": 2,
+        "loss": 1,
+        "push": 0,
+        "accuracy_excluding_push": 0.6666666666666666
+      },
+      "MEDIUM": {
+        "win": 0,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": null
+      },
+      "HIGH": {
+        "win": 0,
+        "loss": 0,
+        "push": 0,
+        "accuracy_excluding_push": null
+      }
+    },
+    "selected_accuracy_excluding_push": 0.6666666666666666,
+    "selection_coverage": 1.0
+  },
+  "basketball_notes": [
+    {
+      "fixture": "TOR@WAS",
+      "finding": "Toronto 15–7 hücum ribaundu avantajına rağmen boyalı alanda 38–56 geride kaldı.",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910169"
+    },
+    {
+      "fixture": "DET@OKC",
+      "finding": "Detroit 20/42, OKC 11/22 üçlük. OKC boyalı alanda 54–46 üstün ama 20 top kaybı yaptı.",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910170"
+    },
+    {
+      "fixture": "DAL@GSW",
+      "finding": "Dallas 18/41 üçlükle kazandı. Top kaybı beklentisi ters çıktı, Dallas 16, Warriors 10.",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910171"
+    }
+  ],
+  "games": [
+    {
+      "fixture": "TOR@WAS",
+      "fixture_id": "0022600420",
+      "away": "TOR",
+      "home": "WAS",
+      "tipoff_utc": "2026-12-23T00:00:00Z",
+      "actual_tipoff_utc": "2026-12-23T00:12:06Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 102,
+      "home_score": 109,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          21,
+          35,
+          27,
+          19
+        ],
+        [
+          29,
+          25,
+          24,
+          31
+        ]
+      ],
+      "actual_winner": "WAS",
+      "actual_home_margin": 7,
+      "actual_full_game_total": 211,
+      "source_urls": [
+        "https://www.nba.com/game/tor-vs-was-0022600420/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910169"
+      ],
+      "espn_event_id": "401910169",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-22T20:00:00Z",
+      "pretip_injury_flags": [
+        "TOR Scottie Barnes OUT",
+        "TOR Kawhi Leonard OUT",
+        "TOR Jakob Poeltl QUESTIONABLE",
+        "WAS Tre Johnson QUESTIONABLE"
+      ],
+      "model_c": {
+        "predicted_winner": "TOR",
+        "win_probability": 0.6914033945499705,
+        "home_win_probability": 0.3085966054500296,
+        "probability_bin_lower_pct": 65,
+        "expected_home_margin": -6.268401696195961,
+        "expected_full_game_total": 225.4489397086472,
+        "expected_away_points": 115.85867070242158,
+        "expected_home_points": 109.59026900622563,
+        "winner_correct": false,
+        "home_win_brier": 0.4780386539952221,
+        "margin_absolute_error": 13.268401696195962,
+        "total_absolute_error": 14.448939708647202,
+        "signed_total_actual_minus_expected": -14.448939708647202
+      },
+      "analyst": {
+        "locked_lean": "TOR",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "Toronto iki maç üst üste kazandı. Hücum ribaundu oranı %34,9 (28 maç), Washington rakibe %32,6 veriyor (29 maç); Washington son beş 103,4 sayı üretti.",
+        "pretip_counterargument": "Barnes ve Leonard OUT, Poeltl QUESTIONABLE. Toronto deplasmanda 5–8 ve Washington evinde 5–8; iç saha kolay değil.",
+        "team_character": [
+          "TOR · Son 10 5–5 · Sezon 12–16 · Seri 2G · Ev 7–8 · Dep 5–8",
+          "WAS · Son 10 3–7 · Sezon 10–19 · Seri 1M · Ev 5–8 · Dep 5–11"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 65,
+        "model_hits": [
+          20,
+          29
+        ],
+        "all_agree": [
+          12,
+          19
+        ],
+        "matching_agreement_and_confidence": [
+          9,
+          11
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "TOR",
+        "home": "WAS",
+        "tipoff_utc": "2026-12-23T00:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-22",
+        "model_predicted_winner": "TOR",
+        "model_winner_probability": 0.6914033945499705,
+        "model_expected_home_margin": -6.268401696195961,
+        "model_expected_full_game_total": 225.4489397086472,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-22",
+        "market_captured_at_utc": "2026-12-22T20:22:27.113939+00:00",
+        "market_line": 221.0,
+        "over_decimal": 1.9345794392523366,
+        "under_decimal": 1.9345794392523366,
+        "delta": 4.44893971,
+        "raw_direction": "OVER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Washington son beşte 103,4, Toronto 105 sayı üretti. Barnes ve Leonard OUT, Poeltl belirsiz. Model +4,45; Wizards zayıf savunması ve Toronto hücum ribaundları Üst riski.",
+        "analyst_reviewed_at_utc": "2026-12-22T20:22:40.744869+00:00",
+        "grade": "WIN",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "DET@OKC",
+      "fixture_id": "0022600421",
+      "away": "DET",
+      "home": "OKC",
+      "tipoff_utc": "2026-12-23T01:00:00Z",
+      "actual_tipoff_utc": "2026-12-23T01:12:38Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 127,
+      "home_score": 117,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          32,
+          37,
+          35,
+          23
+        ],
+        [
+          32,
+          28,
+          35,
+          22
+        ]
+      ],
+      "actual_winner": "DET",
+      "actual_home_margin": -10,
+      "actual_full_game_total": 244,
+      "source_urls": [
+        "https://www.nba.com/game/det-vs-okc-0022600421/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910170"
+      ],
+      "espn_event_id": "401910170",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-22T20:00:00Z",
+      "pretip_injury_flags": [
+        "DET Cade Cunningham OUT",
+        "DET Jalen Duren OUT",
+        "DET John Collins QUESTIONABLE",
+        "OKC Chet Holmgren OUT",
+        "OKC Jalen Williams OUT",
+        "OKC Alex Caruso OUT",
+        "OKC Cason Wallace OUT",
+        "OKC Ajay Mitchell OUT",
+        "OKC Jaylin Williams QUESTIONABLE"
+      ],
+      "model_c": {
+        "predicted_winner": "OKC",
+        "win_probability": 0.5569719109528561,
+        "home_win_probability": 0.5569719109528561,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": 1.7785328963256541,
+        "expected_full_game_total": 218.01373276719843,
+        "expected_away_points": 108.11759993543639,
+        "expected_home_points": 109.89613283176205,
+        "winner_correct": false,
+        "home_win_brier": 0.3102177095904763,
+        "margin_absolute_error": 11.778532896325654,
+        "total_absolute_error": 25.986267232801566,
+        "signed_total_actual_minus_expected": 25.986267232801566
+      },
+      "analyst": {
+        "locked_lean": "OKC",
+        "confidence": "MEDIUM",
+        "relationship": "AGREE",
+        "correct": false,
+        "pretip_rationale": "OKC son beş 4–1, Detroit 1–4. Detroit Cunningham ve Duren OUT; OKC top kaybı oranı %12,5 (28 maç), Detroit rakibe %17,5 top kaybı yaptırıyor (28 maç). OKC top güvenliği baskıyı sınırlayabilir.",
+        "pretip_counterargument": "Holmgren, Williams, Caruso ve Wallace OUT; Detroit Boston deplasmanında 115–118 ile direnç gösterdi. Detroit’in rakip eFG %51,7.",
+        "team_character": [
+          "DET · Son 10 4–6 · Sezon 16–12 · Seri 1M · Ev 7–7 · Dep 9–5",
+          "OKC · Son 10 5–5 · Sezon 15–13 · Seri 1G · Ev 8–4 · Dep 7–9"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          19,
+          31
+        ],
+        "all_agree": [
+          7,
+          12
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          2
+        ],
+        "relationship": "AGREE"
+      },
+      "market": {
+        "away": "DET",
+        "home": "OKC",
+        "tipoff_utc": "2026-12-23T01:00:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-22",
+        "model_predicted_winner": "OKC",
+        "model_winner_probability": 0.5569719109528561,
+        "model_expected_home_margin": 1.7785328963256541,
+        "model_expected_full_game_total": 218.01373276719843,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-22",
+        "market_captured_at_utc": "2026-12-22T20:22:27.113939+00:00",
+        "market_line": 219.0,
+        "over_decimal": 1.9433962264150944,
+        "under_decimal": 1.925925925925926,
+        "delta": -0.98626723,
+        "raw_direction": "UNDER",
+        "selected_direction": "UNDER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Cunningham ve Duren OUT, OKC de Holmgren ve Williams eksik. Detroit pace 97,1 ve model -0,99; OKC son beş 116,2 sayı attı, Üst riski.",
+        "analyst_reviewed_at_utc": "2026-12-22T20:22:40.744869+00:00",
+        "grade": "LOSS",
+        "raw_model_grade": "LOSS"
+      }
+    },
+    {
+      "fixture": "DAL@GSW",
+      "fixture_id": "0022600422",
+      "away": "DAL",
+      "home": "GSW",
+      "tipoff_utc": "2026-12-23T03:30:00Z",
+      "actual_tipoff_utc": "2026-12-23T03:46:04Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "final_status": "FINAL",
+      "away_score": 128,
+      "home_score": 118,
+      "overtime_periods": 0,
+      "quarter_scores": [
+        [
+          34,
+          32,
+          37,
+          25
+        ],
+        [
+          32,
+          26,
+          32,
+          28
+        ]
+      ],
+      "actual_winner": "DAL",
+      "actual_home_margin": -10,
+      "actual_full_game_total": 246,
+      "source_urls": [
+        "https://www.nba.com/game/dal-vs-gsw-0022600422/box-score",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910171"
+      ],
+      "espn_event_id": "401910171",
+      "pretip_injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf",
+      "pretip_injury_issued_at_utc": "2026-12-22T20:00:00Z",
+      "pretip_injury_flags": [
+        "DAL Kyrie Irving OUT",
+        "DAL Dereck Lively II OUT",
+        "DAL P.J. Washington OUT",
+        "DAL Naji Marshall QUESTIONABLE",
+        "GSW Stephen Curry QUESTIONABLE",
+        "GSW Draymond Green QUESTIONABLE",
+        "GSW Jimmy Butler OUT",
+        "GSW Kristaps Porzingis OUT"
+      ],
+      "model_c": {
+        "predicted_winner": "GSW",
+        "win_probability": 0.552433537864011,
+        "home_win_probability": 0.552433537864011,
+        "probability_bin_lower_pct": 55,
+        "expected_home_margin": 1.635760589148477,
+        "expected_full_game_total": 226.45865733797663,
+        "expected_away_points": 112.41144837441408,
+        "expected_home_points": 114.04720896356255,
+        "winner_correct": false,
+        "home_win_brier": 0.3051828137569476,
+        "margin_absolute_error": 11.635760589148477,
+        "total_absolute_error": 19.541342662023368,
+        "signed_total_actual_minus_expected": 19.541342662023368
+      },
+      "analyst": {
+        "locked_lean": "DAL",
+        "confidence": "LOW",
+        "relationship": "OPPOSE",
+        "correct": true,
+        "pretip_rationale": "Dallas son beş 4–1 ve ortalama 121,6 attı. GSW top kaybı %17,1 (28 maç), Dallas rakip top kaybı %16,5 (27 maç). Curry ile Green belirsiz; Dallas daha oturmuş hücum gösterebilir.",
+        "pretip_counterargument": "Warriors evinde 10–2; Curry ve Green oynarsa ev avantajı daha anlamlı. Dallas Irving, Lively ve Washington OUT, Marshall belirsiz.",
+        "team_character": [
+          "DAL · Son 10 6–4 · Sezon 16–11 · Seri 1G · Ev 10–5 · Dep 6–6",
+          "GSW · Son 10 5–5 · Sezon 15–13 · Seri 1G · Ev 10–2 · Dep 5–11"
+        ]
+      },
+      "historical_context": {
+        "bin_lower_pct": 55,
+        "model_hits": [
+          19,
+          31
+        ],
+        "all_agree": [
+          7,
+          12
+        ],
+        "matching_agreement_and_confidence": null,
+        "relationship": "OPPOSE"
+      },
+      "market": {
+        "away": "DAL",
+        "home": "GSW",
+        "tipoff_utc": "2026-12-23T03:30:00Z",
+        "is_nba_cup": false,
+        "cup_stage": "NONE",
+        "cup_group": null,
+        "cup_source_url": "https://www.nba.com/games?date=2026-12-22",
+        "model_predicted_winner": "GSW",
+        "model_winner_probability": 0.552433537864011,
+        "model_expected_home_margin": 1.635760589148477,
+        "model_expected_full_game_total": 226.45865733797663,
+        "market_status": "PRETIP_MAIN_LINE_QUOTED",
+        "market_kind": "FULL_GAME_INCLUDING_OT",
+        "bookmaker": "Pinnacle / DFStud",
+        "market_source_url": "https://dfstud.com/nba/lines/?day=2026-12-22",
+        "market_captured_at_utc": "2026-12-22T20:22:27.113939+00:00",
+        "market_line": 224.0,
+        "over_decimal": 1.9523809523809523,
+        "under_decimal": 1.9174311926605505,
+        "delta": 2.45865734,
+        "raw_direction": "OVER",
+        "selected_direction": "OVER",
+        "analyst_confidence": "LOW",
+        "analyst_rationale": "Dallas son beş 121,6 attı, GSW 117,2 yedi. Model +2,46; Curry ve Green belirsiz, Dallas Irving ve Washington OUT, Alt riski.",
+        "analyst_reviewed_at_utc": "2026-12-22T20:22:40.744869+00:00",
+        "grade": "WIN",
+        "raw_model_grade": "WIN"
+      }
+    }
+  ]
+}
