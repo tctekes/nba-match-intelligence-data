@@ -1,0 +1,113 @@
+{
+  "status": "POSTGAME_DESCRIPTIVE_ONLY",
+  "created_at_utc": "2026-12-25T15:33:40.225599+00:00",
+  "nba_local_date": "2026-12-23",
+  "predeclared_context_path": "published/context_notes/2026-12-23-christmas-comparison-v1.json",
+  "predeclared_context_commit": "0ee167a85aba307d08355d8f0fe55c29f0e01a7d",
+  "retro_path": "published/retrospectives/2026-12-23-fifteen-regular-games-shadow-retro-v1.json",
+  "all": {
+    "n": 8,
+    "wins": 4,
+    "model_expected_wins": 5.591395108202406,
+    "below_expected": 7,
+    "average_margin_residual": -13.7752998561443
+  },
+  "back_to_back": {
+    "n": 2,
+    "wins": 1,
+    "model_expected_wins": 1.3005875875795885,
+    "below_expected": 1,
+    "average_margin_residual": -2.4238126902570176
+  },
+  "not_back_to_back": {
+    "n": 6,
+    "wins": 3,
+    "model_expected_wins": 4.290807520622818,
+    "below_expected": 6,
+    "average_margin_residual": -17.559128911440062
+  },
+  "games": [
+    {
+      "fixture": "POR@BOS",
+      "team": "BOS",
+      "back_to_back": false,
+      "model_win_probability": 0.748194276877783,
+      "won": true,
+      "expected_margin": 8.462150756969843,
+      "actual_margin": 3,
+      "actual_minus_expected": -5.462150756969843
+    },
+    {
+      "fixture": "SAS@BKN",
+      "team": "SAS",
+      "back_to_back": false,
+      "model_win_probability": 0.8290082077306149,
+      "won": true,
+      "expected_margin": 12.26668018447527,
+      "actual_margin": 4,
+      "actual_minus_expected": -8.26668018447527
+    },
+    {
+      "fixture": "CHI@MIA",
+      "team": "MIA",
+      "back_to_back": false,
+      "model_win_probability": 0.7477652181001466,
+      "won": false,
+      "expected_margin": 8.444464230575601,
+      "actual_margin": -33,
+      "actual_minus_expected": -41.444464230575605
+    },
+    {
+      "fixture": "UTA@NYK",
+      "team": "NYK",
+      "back_to_back": false,
+      "model_win_probability": 0.8178293354455506,
+      "won": false,
+      "expected_margin": 11.669088809968834,
+      "actual_margin": -13,
+      "actual_minus_expected": -24.669088809968834
+    },
+    {
+      "fixture": "HOU@PHI",
+      "team": "PHI",
+      "back_to_back": false,
+      "model_win_probability": 0.3119868726976538,
+      "won": false,
+      "expected_margin": -6.145303270344306,
+      "actual_margin": -27,
+      "actual_minus_expected": -20.854696729655693
+    },
+    {
+      "fixture": "MIN@MIL",
+      "team": "MIN",
+      "back_to_back": false,
+      "model_win_probability": 0.8360236097710686,
+      "won": true,
+      "expected_margin": 12.657692756995129,
+      "actual_margin": 8,
+      "actual_minus_expected": -4.657692756995129
+    },
+    {
+      "fixture": "OKC@NOP",
+      "team": "OKC",
+      "back_to_back": true,
+      "model_win_probability": 0.7171914548543437,
+      "won": true,
+      "expected_margin": 7.231048130171955,
+      "actual_margin": 10,
+      "actual_minus_expected": 2.7689518698280446
+    },
+    {
+      "fixture": "GSW@LAC",
+      "team": "GSW",
+      "back_to_back": true,
+      "model_win_probability": 0.5833961327252448,
+      "won": false,
+      "expected_margin": 2.61657725034208,
+      "actual_margin": -5,
+      "actual_minus_expected": -7.61657725034208
+    }
+  ],
+  "excluded_both_christmas": "DEN@LAL",
+  "limitation": "Small selected observational sample. No causal inference about motivation, rest, tanking or coefficient change."
+}
