@@ -1,0 +1,333 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-25",
+  "generated_at_utc": "2026-12-25T15:33:03.206760+00:00",
+  "lock_record_assembled_at_utc": "2026-12-25T15:33:03.247014+00:00",
+  "first_analyst_path": "published/forecast_locks/2026-12-25-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "9fc1e818046b45d136b6090274403705eb417b3b",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "accepted_gp_sum": 892,
+  "independent_box_team_rows_checked": 904,
+  "current_snapshot_path": "published/accepted_candidates/2026-12-23-accepted-34b5d73576ea.json",
+  "current_snapshot_sha256": "34b5d73576ea214ea1374a90c91538cf46e03b6b00475de0a25b861bb7fd0e07",
+  "data_through_nba_date": "2026-12-23",
+  "raw_completed_games": 452,
+  "accepted_games": 446,
+  "excluded_games": 6,
+  "fallback_completed_games": 0,
+  "production_pointer_advanced": false,
+  "source_verification_scope": "BSL uses full ESPN 8-field independent parity; fallback checks 7 full NBA Stats fields + player turnover component, ESPN live checks all 8; ESPN team-turnover component not independently reverified",
+  "verified_team_count": 30,
+  "core_fields_verified_per_team": 8,
+  "accepted_snapshot_workflow_run_id": 51674884676,
+  "accepted_snapshot_workflow_attempt": 1,
+  "historical_reference": {
+    "path": "published/historical_performance/2026-12-23-competition-split-v1.json",
+    "sha256": "26819a188815179f04dcf257d6cfd27f7b5fca07c4f2e4844ebb87ee310001e7",
+    "through_nba_local_date": "2026-12-23"
+  },
+  "model_execution": "Original frozen Python predict_html. Snapshot, code, parameters SHA-256 matched. Eight self-tests passed. Five fixtures before tip.",
+  "injury_source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_15AM.pdf",
+  "injury_report_issued_at_utc": "2026-12-25T15:15:00Z",
+  "injury_caveat": "Questionable and doubtful differ from confirmed OUT. Replacement minutes and player DPM unverified.",
+  "market_note": "Independent analyst and model views before market capture. Market is scored via a separate v2 overlay.",
+  "games": [
+    {
+      "fixture_id": "0022600010",
+      "away": "SAS",
+      "home": "NYK",
+      "tipoff_utc": "2026-12-25T17:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-25",
+      "cup_context_checked_at_utc": "2026-12-25T15:32:52.391323+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "SAS",
+        "confidence": "MEDIUM",
+        "rationale": "Spurs 9–1 son 10, deplasman 14–2; sezon savunma 106.6/100, Knicks son 10 net -2.7. Wembanyama etrafındaki savunma ve daha tutarlı takım performansı.",
+        "counterargument": "Fox ve Keldon Johnson yok; Knicks evinde ve Brunson raporda yer almıyor, önceki maçın düşük temposu Spurs farkını sınırlayabilir.",
+        "source_urls": [
+          "https://www.nba.com/games?date=2026-12-25",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_15AM.pdf",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/sa/schedule?season=2027&seasontype=2",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/ny/schedule?season=2027&seasontype=2",
+          "https://craftednba.com/team-stats"
+        ]
+      },
+      "injury_flags": [
+        "SAS De'Aaron Fox OUT",
+        "SAS Keldon Johnson OUT",
+        "NYK Miles McBride OUT",
+        "NYK Landry Shamet OUT"
+      ],
+      "team_character": [
+        "SAS · Son 10 9–1 · Sezon 26–6 · Seri 3G · Ev 12–4 · Dep 14–2",
+        "NYK · Son 10 3–7 · Sezon 15–15 · Seri 3M · Ev 7–7 · Dep 8–8"
+      ],
+      "home_win_probability": 0.39158494704812835,
+      "predicted_winner": "SAS",
+      "win_probability": 0.6084150529518717,
+      "expected_home_margin": -3.4241240626935454,
+      "expected_full_game_total": 216.1779885447124,
+      "expected_home_points": 106.37693224100943,
+      "expected_away_points": 109.80105630370298,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 60,
+        "model_hits": [
+          16,
+          31
+        ],
+        "all_agree": [
+          12,
+          20
+        ],
+        "matching_agreement_and_confidence": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600011",
+      "away": "MIA",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-25T19:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-25",
+      "cup_context_checked_at_utc": "2026-12-25T15:32:52.391323+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "BOS",
+        "confidence": "HIGH",
+        "rationale": "Boston 10–0 son 10, evde 12–2; son 10 hücum 120.5 savunma 107.5. Miami rakip eFG 55.0, Boston hücum eFG 54.6; Boston'un şut verimi avantajlı.",
+        "counterargument": "Miami 7–3 son 10; hücum ribaundu %32.5 ve yüksek tempo ile ek pozisyon üretebilir. Boston Portland karşısında uzatmaya kaldı.",
+        "source_urls": [
+          "https://www.nba.com/games?date=2026-12-25",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_15AM.pdf",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/mia/schedule?season=2027&seasontype=2",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/bos/schedule?season=2027&seasontype=2",
+          "https://craftednba.com/team-stats"
+        ]
+      },
+      "injury_flags": [
+        "MIA Andrew Wiggins AVAILABLE",
+        "BOS Amari Williams OUT"
+      ],
+      "team_character": [
+        "MIA · Son 10 7–3 · Sezon 20–10 · Seri 1M · Ev 13–4 · Dep 7–6",
+        "BOS · Son 10 10–0 · Sezon 22–8 · Seri 10G · Ev 12–2 · Dep 10–6"
+      ],
+      "home_win_probability": 0.7567431114156961,
+      "predicted_winner": "BOS",
+      "win_probability": 0.7567431114156961,
+      "expected_home_margin": 8.818825979222161,
+      "expected_full_game_total": 226.82095528233978,
+      "expected_home_points": 117.81989063078098,
+      "expected_away_points": 109.0010646515588,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 75,
+        "model_hits": [
+          11,
+          16
+        ],
+        "all_agree": [
+          10,
+          15
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600012",
+      "away": "PHI",
+      "home": "LAL",
+      "tipoff_utc": "2026-12-25T22:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-25",
+      "cup_context_checked_at_utc": "2026-12-25T15:32:52.391323+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "LAL",
+        "confidence": "LOW",
+        "rationale": "Lakers 7–3 son 10, ev 10–4; Philadelphia son 10 net -13.7 ve Embiid yok. Lakers hücum ribaundu %33.3, PHI potasında ikinci şans fırsatı.",
+        "counterargument": "Doncic yok, Lakers birincil yaratıcı kaybı yaşıyor. Philadelphia LeBron probable, deplasmanda 8–5; Lakers üstünlüğü koşullu.",
+        "source_urls": [
+          "https://www.nba.com/games?date=2026-12-25",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_15AM.pdf",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/phi/schedule?season=2027&seasontype=2",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/lal/schedule?season=2027&seasontype=2",
+          "https://craftednba.com/team-stats"
+        ]
+      },
+      "injury_flags": [
+        "LAL Luka Doncic OUT",
+        "PHI Joel Embiid OUT",
+        "PHI LeBron James PROBABLE",
+        "PHI Adem Bona PROBABLE",
+        "LAL Quentin Grimes AVAILABLE"
+      ],
+      "team_character": [
+        "PHI · Son 10 3–7 · Sezon 19–11 · Seri 2M · Ev 11–6 · Dep 8–5",
+        "LAL · Son 10 7–3 · Sezon 23–7 · Seri 1M · Ev 10–4 · Dep 13–3"
+      ],
+      "home_win_probability": 0.7143729696653237,
+      "predicted_winner": "LAL",
+      "win_probability": 0.7143729696653237,
+      "expected_home_margin": 7.123392372241666,
+      "expected_full_game_total": 228.3246171800525,
+      "expected_home_points": 117.72400477614708,
+      "expected_away_points": 110.60061240390543,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 70,
+        "model_hits": [
+          13,
+          18
+        ],
+        "all_agree": [
+          11,
+          15
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600013",
+      "away": "OKC",
+      "home": "MIN",
+      "tipoff_utc": "2026-12-26T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-25",
+      "cup_context_checked_at_utc": "2026-12-25T15:32:52.391323+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "MIN",
+        "confidence": "LOW",
+        "rationale": "Minnesota 21–10, sezon savunması 108.0; OKC deplasman 8–9 ve Holmgren,Jalen Williams,Wallace eksikleri yaratıcı ve savunma derinliğini azaltıyor.",
+        "counterargument": "Minnesota Edwards OUT, DiVincenzo ve Kuminga belirsiz; OKC son 10 hücum 120.0, Minnesota 115.4, Shai çevresindeki hücum tehdit.",
+        "source_urls": [
+          "https://www.nba.com/games?date=2026-12-25",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_15AM.pdf",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/okc/schedule?season=2027&seasontype=2",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/min/schedule?season=2027&seasontype=2",
+          "https://craftednba.com/team-stats"
+        ]
+      },
+      "injury_flags": [
+        "OKC Chet Holmgren OUT",
+        "OKC Jalen Williams OUT",
+        "OKC Cason Wallace OUT",
+        "OKC Jaylin Williams OUT",
+        "MIN Anthony Edwards OUT",
+        "MIN Donte DiVincenzo QUESTIONABLE",
+        "MIN Jonathan Kuminga QUESTIONABLE"
+      ],
+      "team_character": [
+        "OKC · Son 10 6–4 · Sezon 16–14 · Seri 1G · Ev 8–5 · Dep 8–9",
+        "MIN · Son 10 6–4 · Sezon 21–10 · Seri 1G · Ev 10–7 · Dep 11–3"
+      ],
+      "home_win_probability": 0.6113931826897308,
+      "predicted_winner": "MIN",
+      "win_probability": 0.6113931826897308,
+      "expected_home_margin": 3.521390556293393,
+      "expected_full_game_total": 222.20387106597164,
+      "expected_home_points": 112.86263081113252,
+      "expected_away_points": 109.34124025483912,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 60,
+        "model_hits": [
+          16,
+          31
+        ],
+        "all_agree": [
+          12,
+          20
+        ],
+        "matching_agreement_and_confidence": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600014",
+      "away": "DEN",
+      "home": "GSW",
+      "tipoff_utc": "2026-12-26T03:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_context_source_url": "https://www.nba.com/games?date=2026-12-25",
+      "cup_context_checked_at_utc": "2026-12-25T15:32:52.391323+00:00",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "DEN",
+        "confidence": "LOW",
+        "rationale": "Denver son beş 119.8 atıp 109.0 yedi, deplasman 11–6. GSW son beş 1–4, Butler yok ve Curry belirsiz; Denver daha istikrarlı hücum profili.",
+        "counterargument": "Warriors evde 10–3, sezon boyunca ev ve deplasman ayrımı çok güçlü; Curry oynarsa ve Green probable dönüş yaparsa ev avantajı belirgin.",
+        "source_urls": [
+          "https://www.nba.com/games?date=2026-12-25",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_15AM.pdf",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/den/schedule?season=2027&seasontype=2",
+          "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule?season=2027&seasontype=2",
+          "https://craftednba.com/team-stats"
+        ]
+      },
+      "injury_flags": [
+        "DEN DeMar DeRozan OUT",
+        "GSW Jimmy Butler OUT",
+        "GSW Stephen Curry QUESTIONABLE",
+        "GSW Draymond Green PROBABLE",
+        "GSW Kristaps Porzingis OUT",
+        "GSW Moses Moody OUT"
+      ],
+      "team_character": [
+        "DEN · Son 10 5–5 · Sezon 16–12 · Seri 2G · Ev 5–6 · Dep 11–6",
+        "GSW · Son 10 4–6 · Sezon 15–15 · Seri 2M · Ev 10–3 · Dep 5–12"
+      ],
+      "home_win_probability": 0.48672386486702895,
+      "predicted_winner": "DEN",
+      "win_probability": 0.5132761351329711,
+      "expected_home_margin": -0.4127477405968194,
+      "expected_full_game_total": 232.3576916010097,
+      "expected_home_points": 115.97247193020644,
+      "expected_away_points": 116.38521967080325,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          10,
+          16
+        ],
+        "all_agree": [
+          5,
+          6
+        ],
+        "matching_agreement_and_confidence": [
+          4,
+          4
+        ]
+      }
+    }
+  ]
+}
