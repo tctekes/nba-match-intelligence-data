@@ -1,0 +1,237 @@
+{
+  "schema_version": "nba-locked-shadow-forecast-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-28",
+  "generated_at_utc": "2026-12-28T21:40:42.228391+00:00",
+  "first_analyst_path": "published/forecast_locks/2026-12-28-pre-model-independent-analyst-first-view-v1.json",
+  "first_analyst_commit": "fb7a53c134c992460f2900e05b234510e7ce82e5",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "current_snapshot_path": "published/accepted_candidates/2026-12-27-accepted-61e1e4d4fca5.json",
+  "current_snapshot_sha256": "61e1e4d4fca54ed3b46d40429f646ff9bd43f3a36e7de76d33abf9ff7d456336",
+  "data_through_nba_date": "2026-12-27",
+  "raw_completed_games": 477,
+  "accepted_games": 471,
+  "excluded_games": 6,
+  "fallback_completed_games": 0,
+  "accepted_gp_sum": 942,
+  "verified_team_count": 30,
+  "independent_box_team_rows_checked": 954,
+  "core_fields_verified_per_team": 8,
+  "accepted_snapshot_workflow_run_id": 52378294477,
+  "production_pointer_advanced": false,
+  "historical_reference": {
+    "path": "published/historical_performance/2026-12-23-competition-split-v1.json",
+    "sha256": "26819a188815179f04dcf257d6cfd27f7b5fca07c4f2e4844ebb87ee310001e7",
+    "through_nba_local_date": "2026-12-23"
+  },
+  "model_execution": "Original Python predict_html; source/code/parameter SHA verified; 8 checks passed; four pretip games",
+  "injury_caveat": "Official 2:30 PM ET report page 1 recovered; GSW team confirmation of Curry; MIN secondary source not fully official. Sources checked pretip. No DPM/rotation minutes verified.",
+  "market_note": "Model frozen before main full-game market lookup",
+  "games": [
+    {
+      "fixture_id": "0022600458",
+      "away": "NOP",
+      "home": "TOR",
+      "tipoff_utc": "2026-12-29T00:30:00Z",
+      "injury_flags": [
+        "TOR Scottie Barnes OUT",
+        "TOR Kawhi Leonard OUT",
+        "TOR Trayce Jackson-Davis OUT",
+        "TOR RJ Barrett AVAILABLE (team preview)"
+      ],
+      "team_character": [
+        "NOP 8–25 L10 1–9",
+        "TOR 12–19 L10 4–6"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "TOR",
+        "confidence": "LOW",
+        "rationale": "TOR home and last 10 4–6 against NOP 1–9; NOP season eFG 50.3 and last-10 ORtg 108.3.",
+        "counterargument": "Barnes and Leonard OUT, TOR last-10 net -6.4; NOP comparatively intact and free-throw pressure.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/pelicans/news/pelicans-vs-raptors-injury-report-game-preview-12-28-2026"
+        ]
+      },
+      "home_win_probability": 0.7038230537600548,
+      "predicted_winner": "TOR",
+      "win_probability": 0.7038230537600548,
+      "expected_home_margin": 6.7259418384356495,
+      "expected_full_game_total": 227.6235913666042,
+      "expected_home_points": 117.17476660251992,
+      "expected_away_points": 110.44882476408426,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 70,
+        "model_hits": [
+          13,
+          18
+        ],
+        "all_agree": [
+          11,
+          15
+        ],
+        "matching_agreement_and_confidence": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600459",
+      "away": "CLE",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-29T01:00:00Z",
+      "injury_flags": [
+        "CLE Jaylon Tyson OUT",
+        "CLE Nae'Qwan Tomlin OUT"
+      ],
+      "team_character": [
+        "CLE 15–17 L10 5–5",
+        "BOS 23–8 L10 10–0"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "BOS",
+        "confidence": "MEDIUM",
+        "rationale": "Boston 10–0 last 10, best season defense 105.9, recent net +15.1 vs CLE -2.3; rested at home vs CLE back-to-back.",
+        "counterargument": "Cleveland beat Washington by 19 yesterday; season eFG 55.3 and recent strong single-game offensive output.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_02_30PM.pdf#page=1",
+          "https://www.nba.com/games?date=2026-12-27"
+        ]
+      },
+      "home_win_probability": 0.802192253210642,
+      "predicted_winner": "BOS",
+      "win_probability": 0.802192253210642,
+      "expected_home_margin": 10.879159469082001,
+      "expected_full_game_total": 225.8332221848938,
+      "expected_home_points": 118.3561908269879,
+      "expected_away_points": 107.4770313579059,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 80,
+        "model_hits": [
+          19,
+          27
+        ],
+        "all_agree": [
+          18,
+          26
+        ],
+        "matching_agreement_and_confidence": [
+          13,
+          19
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600460",
+      "away": "GSW",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-29T02:00:00Z",
+      "injury_flags": [
+        "GSW Stephen Curry OUT (team confirmed)",
+        "PHX Dillon Brooks OUT",
+        "PHX Mark Williams OUT",
+        "PHX Koa Peat OUT",
+        "Other GSW absences secondary report only; full official report not verified"
+      ],
+      "team_character": [
+        "GSW 16–16 L10 4–6",
+        "PHX 15–16 L10 5–5"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "PHX",
+        "confidence": "MEDIUM",
+        "rationale": "Curry confirmed absent by Warriors; road back-to-back; Phoenix home with Booker scoring 31.1 in 9 games with Murray per GSW team preview.",
+        "counterargument": "PHX Brooks/Williams/Peat injury absences; opponent ORB% allowed 36.1 vs GSW ORB 34.5; Lendeborg 28/11 yesterday.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/warriors/news/gameday-preview-20261228"
+        ]
+      },
+      "home_win_probability": 0.5487657883228996,
+      "predicted_winner": "PHX",
+      "win_probability": 0.5487657883228996,
+      "expected_home_margin": 1.5205789271798626,
+      "expected_full_game_total": 225.8219370487777,
+      "expected_home_points": 113.67125798797878,
+      "expected_away_points": 112.15067906079892,
+      "model_analyst_relation": "AGREE",
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          10,
+          16
+        ],
+        "all_agree": [
+          5,
+          6
+        ],
+        "matching_agreement_and_confidence": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600461",
+      "away": "MIN",
+      "home": "DEN",
+      "tipoff_utc": "2026-12-29T03:30:00Z",
+      "injury_flags": [
+        "MIN Anthony Edwards OUT secondary report only; full official latest report unverified"
+      ],
+      "team_character": [
+        "MIN 21–12 L10 4–6",
+        "DEN 18–12 L10 7–3"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "DEN",
+        "confidence": "MEDIUM",
+        "rationale": "DEN last 10 7–3 net +8.7, MIN 4–6 net -1.6; both back-to-back, Denver at home and Minnesota traveling from GSW. Edwards OUT reported by secondary source, official later report not verified.",
+        "counterargument": "MIN better season net +6.2 vs DEN +2.0 and strong season defense, both played yesterday; roster update could alter lean.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/games?date=2026-12-27",
+          "https://beatth3books.com/nba-dec28.html?tab=dd"
+        ]
+      },
+      "home_win_probability": 0.4789887625257854,
+      "predicted_winner": "MIN",
+      "win_probability": 0.5210112374742146,
+      "expected_home_margin": -0.6534591029235055,
+      "expected_full_game_total": 228.8148812641529,
+      "expected_home_points": 114.08071108061469,
+      "expected_away_points": 114.7341701835382,
+      "model_analyst_relation": "OPPOSE",
+      "historical_context": {
+        "bin_lower_pct": 50,
+        "model_hits": [
+          10,
+          16
+        ],
+        "all_agree": [
+          5,
+          6
+        ],
+        "matching_agreement_and_confidence": null
+      }
+    }
+  ]
+}
