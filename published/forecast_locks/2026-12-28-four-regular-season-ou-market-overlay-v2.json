@@ -1,0 +1,193 @@
+{
+  "schema_version": "nba-ou-shadow-overlay-v2",
+  "status": "LOCKED_SHADOW_NOT_PRODUCTION",
+  "selection_rule_version": "nba-ou-reviewed-direction-v0.2",
+  "confidence_is_calibrated": false,
+  "nba_local_date": "2026-12-28",
+  "original_forecast_sha256": "a8055ba31fb5a797a69a351c7ec70ae38191080e8d1d4c0ffe4faddb6feb64cc",
+  "forecast_generated_at_utc": "2026-12-28T21:40:42.228391+00:00",
+  "model": "Frozen Model C v0.1",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "current_snapshot_sha256": "61e1e4d4fca54ed3b46d40429f646ff9bd43f3a36e7de76d33abf9ff7d456336",
+  "original_model_outputs_unchanged": true,
+  "games": [
+    {
+      "away": "NOP",
+      "home": "TOR",
+      "tipoff_utc": "2026-12-29T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_source_url": "https://www.nba.com/schedule/2026",
+      "model_predicted_winner": "TOR",
+      "model_winner_probability": 0.7038230537600548,
+      "model_expected_home_margin": 6.7259418384356495,
+      "model_expected_full_game_total": 227.6235913666042,
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "Pinnacle",
+      "market_source_url": "https://agentbets.ai/odds/pinnacle/nba/",
+      "market_captured_at_utc": "2026-12-28T21:42:49Z",
+      "market_line": 223.5,
+      "over_decimal": 2.02,
+      "under_decimal": 1.8695652173913042,
+      "delta": 4.12359137,
+      "raw_direction": "OVER",
+      "selected_direction": "UNDER",
+      "analyst_confidence": "LOW",
+      "analyst_rationale": "Barnes ve Leonard yok; iki takımın hücum verimi zayıf. Model üst yönünde ve NOP savunması karşı argümandır.",
+      "analyst_reviewed_at_utc": "2026-12-28T21:42:49Z"
+    },
+    {
+      "away": "CLE",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-29T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_source_url": "https://www.nba.com/schedule/2026",
+      "model_predicted_winner": "BOS",
+      "model_winner_probability": 0.802192253210642,
+      "model_expected_home_margin": 10.879159469082001,
+      "model_expected_full_game_total": 225.8332221848938,
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "Pinnacle",
+      "market_source_url": "https://agentbets.ai/odds/pinnacle/nba/",
+      "market_captured_at_utc": "2026-12-28T21:42:49Z",
+      "market_line": 222.5,
+      "over_decimal": 1.9345794392523366,
+      "under_decimal": 1.9523809523809523,
+      "delta": 3.33322218,
+      "raw_direction": "OVER",
+      "selected_direction": "OVER",
+      "analyst_confidence": "LOW",
+      "analyst_rationale": "Boston son 10 maçta güçlü hücum ve Cleveland savunması açık veriyor; Boston sezon savunması ve Cleveland back-to-back karşı argüman.",
+      "analyst_reviewed_at_utc": "2026-12-28T21:42:49Z"
+    },
+    {
+      "away": "GSW",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-29T02:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_source_url": "https://www.nba.com/schedule/2026",
+      "model_predicted_winner": "PHX",
+      "model_winner_probability": 0.5487657883228996,
+      "model_expected_home_margin": 1.5205789271798626,
+      "model_expected_full_game_total": 225.8219370487777,
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "Pinnacle",
+      "market_source_url": "https://agentbets.ai/odds/pinnacle/nba/",
+      "market_captured_at_utc": "2026-12-28T21:42:49Z",
+      "market_line": 219.5,
+      "over_decimal": 1.9174311926605505,
+      "under_decimal": 1.970873786407767,
+      "delta": 6.32193705,
+      "raw_direction": "OVER",
+      "selected_direction": "UNDER",
+      "analyst_confidence": "MEDIUM",
+      "analyst_rationale": "Curry, Butler, Green dahil yedi GSW oyuncusu OUT; Phoenix de üç eksik, GSW back-to-back. Model üst yönü, Booker üretimi ve hücum ribaundları karşı argüman.",
+      "analyst_reviewed_at_utc": "2026-12-28T21:42:49Z"
+    },
+    {
+      "away": "MIN",
+      "home": "DEN",
+      "tipoff_utc": "2026-12-29T03:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "cup_group": null,
+      "cup_source_url": "https://www.nba.com/schedule/2026",
+      "model_predicted_winner": "MIN",
+      "model_winner_probability": 0.5210112374742146,
+      "model_expected_home_margin": -0.6534591029235055,
+      "model_expected_full_game_total": 228.8148812641529,
+      "market_status": "PRETIP_MAIN_LINE_QUOTED",
+      "market_kind": "FULL_GAME_INCLUDING_OT",
+      "bookmaker": "Pinnacle",
+      "market_source_url": "https://agentbets.ai/odds/pinnacle/nba/",
+      "market_captured_at_utc": "2026-12-28T21:42:49Z",
+      "market_line": 229.5,
+      "over_decimal": 1.9174311926605505,
+      "under_decimal": 1.9615384615384617,
+      "delta": -0.68511874,
+      "raw_direction": "UNDER",
+      "selected_direction": "UNDER",
+      "analyst_confidence": "LOW",
+      "analyst_rationale": "Edwards OUT, iki takım back-to-back ve Denver son 10 savunması güçlü; Denver hücumu ve yorgunluğun savunmaya etkisi karşı argüman.",
+      "analyst_reviewed_at_utc": "2026-12-28T21:42:49Z"
+    }
+  ],
+  "market_capture_receipt": {
+    "source_url": "https://agentbets.ai/odds/pinnacle/nba/",
+    "source_as_of_utc": "2026-12-28T21:00:00Z",
+    "captured_at_utc": "2026-12-28T21:42:49Z",
+    "settlement_rules_url": "https://www.pinnacle.bet/en/future/betting-rules?page=7",
+    "quote_american": [
+      {
+        "away": "NOP",
+        "home": "TOR",
+        "line": 223.5,
+        "over": 102,
+        "under": -115
+      },
+      {
+        "away": "CLE",
+        "home": "BOS",
+        "line": 222.5,
+        "over": -107,
+        "under": -105
+      },
+      {
+        "away": "GSW",
+        "home": "PHX",
+        "line": 219.5,
+        "over": -109,
+        "under": -103
+      },
+      {
+        "away": "MIN",
+        "home": "DEN",
+        "line": 229.5,
+        "over": -109,
+        "under": -104
+      }
+    ],
+    "injury_context": {
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_30PM.pdf",
+      "report_time_utc": "2026-12-28T20:30:00Z",
+      "checked_at_utc": "2026-12-28T21:42:49Z",
+      "GSW_out": [
+        "Jimmy Butler",
+        "Stephen Curry",
+        "Draymond Green",
+        "Al Horford",
+        "De'Anthony Melton",
+        "Moses Moody",
+        "Kristaps Porzingis"
+      ],
+      "PHX_out": [
+        "Dillon Brooks",
+        "Koa Peat",
+        "Mark Williams"
+      ],
+      "MIN_out_confirmed": [
+        "Joan Beringer",
+        "Jaylen Clark",
+        "Anthony Edwards"
+      ],
+      "DEN_out_confirmed": [
+        "Trevon Brazile",
+        "DeMar DeRozan",
+        "Spencer Jones"
+      ],
+      "DEN_doubtful": [
+        "Rui Hachimura"
+      ],
+      "note": "Additional pretip injury evidence; no change to original independent winner lean or model."
+    }
+  }
+}
