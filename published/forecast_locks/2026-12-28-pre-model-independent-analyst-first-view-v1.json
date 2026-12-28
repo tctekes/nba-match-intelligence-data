@@ -1,0 +1,126 @@
+{
+  "schema_version": "nba-independent-analyst-first-view-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-28",
+  "created_at_utc": "2026-12-28T20:24:20Z",
+  "model_seen": false,
+  "main_game_total_market_seen": false,
+  "source_caveat": "Official 2:30 PM ET report page 1 recovered; GSW team confirmation of Curry; MIN secondary source not fully official. Sources checked pretip. No DPM/rotation minutes verified.",
+  "schedule_source": "https://www.nba.com/schedule/2026",
+  "games": [
+    {
+      "fixture_id": "0022600458",
+      "away": "NOP",
+      "home": "TOR",
+      "tipoff_utc": "2026-12-29T00:30:00Z",
+      "injury_flags": [
+        "TOR Scottie Barnes OUT",
+        "TOR Kawhi Leonard OUT",
+        "TOR Trayce Jackson-Davis OUT",
+        "TOR RJ Barrett AVAILABLE (team preview)"
+      ],
+      "team_character": [
+        "NOP 8–25 L10 1–9",
+        "TOR 12–19 L10 4–6"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "TOR",
+        "confidence": "LOW",
+        "rationale": "TOR home and last 10 4–6 against NOP 1–9; NOP season eFG 50.3 and last-10 ORtg 108.3.",
+        "counterargument": "Barnes and Leonard OUT, TOR last-10 net -6.4; NOP comparatively intact and free-throw pressure.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/pelicans/news/pelicans-vs-raptors-injury-report-game-preview-12-28-2026"
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600459",
+      "away": "CLE",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-29T01:00:00Z",
+      "injury_flags": [
+        "CLE Jaylon Tyson OUT",
+        "CLE Nae'Qwan Tomlin OUT"
+      ],
+      "team_character": [
+        "CLE 15–17 L10 5–5",
+        "BOS 23–8 L10 10–0"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "BOS",
+        "confidence": "MEDIUM",
+        "rationale": "Boston 10–0 last 10, best season defense 105.9, recent net +15.1 vs CLE -2.3; rested at home vs CLE back-to-back.",
+        "counterargument": "Cleveland beat Washington by 19 yesterday; season eFG 55.3 and recent strong single-game offensive output.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_02_30PM.pdf#page=1",
+          "https://www.nba.com/games?date=2026-12-27"
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600460",
+      "away": "GSW",
+      "home": "PHX",
+      "tipoff_utc": "2026-12-29T02:00:00Z",
+      "injury_flags": [
+        "GSW Stephen Curry OUT (team confirmed)",
+        "PHX Dillon Brooks OUT",
+        "PHX Mark Williams OUT",
+        "PHX Koa Peat OUT",
+        "Other GSW absences secondary report only; full official report not verified"
+      ],
+      "team_character": [
+        "GSW 16–16 L10 4–6",
+        "PHX 15–16 L10 5–5"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "PHX",
+        "confidence": "MEDIUM",
+        "rationale": "Curry confirmed absent by Warriors; road back-to-back; Phoenix home with Booker scoring 31.1 in 9 games with Murray per GSW team preview.",
+        "counterargument": "PHX Brooks/Williams/Peat injury absences; opponent ORB% allowed 36.1 vs GSW ORB 34.5; Lendeborg 28/11 yesterday.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/warriors/news/gameday-preview-20261228"
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600461",
+      "away": "MIN",
+      "home": "DEN",
+      "tipoff_utc": "2026-12-29T03:30:00Z",
+      "injury_flags": [
+        "MIN Anthony Edwards OUT secondary report only; full official latest report unverified"
+      ],
+      "team_character": [
+        "MIN 21–12 L10 4–6",
+        "DEN 18–12 L10 7–3"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "DEN",
+        "confidence": "MEDIUM",
+        "rationale": "DEN last 10 7–3 net +8.7, MIN 4–6 net -1.6; both back-to-back, Denver at home and Minnesota traveling from GSW. Edwards OUT reported by secondary source, official later report not verified.",
+        "counterargument": "MIN better season net +6.2 vs DEN +2.0 and strong season defense, both played yesterday; roster update could alter lean.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/games?date=2026-12-27",
+          "https://beatth3books.com/nba-dec28.html?tab=dd"
+        ]
+      }
+    }
+  ]
+}
