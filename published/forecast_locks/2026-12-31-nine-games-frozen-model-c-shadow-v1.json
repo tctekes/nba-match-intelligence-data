@@ -1,0 +1,363 @@
+{
+  "schema_version": "nba-model-c-pregame-shadow-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-31",
+  "model": "Frozen Model C v0.1",
+  "created_at_utc": "2026-12-31T10:55:39.922382+00:00",
+  "model_file_sha256": "b6efd52df74f540c3bda711cd37a372e1ae7cbdbda134579c4c43bc7ff1eafef",
+  "parameter_file_sha256": "259b0dcc561c2f0400b04d9b19aba59eef53973ba06075f5db97a73497d1c640",
+  "snapshot": {
+    "accepted_games": 488,
+    "bsl_completed_games": 490,
+    "data_through_nba_date": "2026-12-30",
+    "excluded_games": 8,
+    "fallback_completed_games": 6,
+    "generated_at_utc": "2026-12-31T10:54:00.532943+00:00",
+    "independent_eight_box_fields": "PASS_WITH_WHOLE_GAME_EXCLUSIONS",
+    "json_path": "published/accepted_candidates/2026-12-30-accepted-edc735efe4b3.json",
+    "json_sha256": "edc735efe4b32d82d8e6da64144197137e66a3b631998f0e2fb8f9c4e1ff6d8a",
+    "md_path": "published/accepted_candidates/2026-12-30-accepted-edc735efe4b3.md",
+    "production_pointer_advanced": false,
+    "raw_completed_games": 496,
+    "schema_version": "nba-model-c-accepted-candidate-index-v1",
+    "source_sha256": "d5c6e48a55a24f00ae117fa5b978eda60a9d076731b057ec66038f89aa690df9",
+    "source_verification_scope": "BSL vs ESPN or NBA PDF, 8 fields. ESPN vs NBA PDF includes total turnovers. Release-only route checks 7 NBA Stats fields + player turnovers and ESPN summary, team-turnover component not independently reverified.",
+    "status": "ACCEPTED_GAMES_EXPERIMENTAL_NOT_PRODUCTION"
+  },
+  "accepted_gp_sum": 976,
+  "independent_box_team_rows_checked": 992,
+  "analyst_first_view_commits": [
+    "f462396fc76d2d2246073c62696f1d84a45c8f33",
+    "faba3607d369c7b98abbcdce6f4388662f5e012e"
+  ],
+  "schedule_source": "https://www.nba.com/schedule?cal=December&region=32",
+  "market_status": "NO_VERIFIED_MARKET_AT_MODEL_FREEZE",
+  "games": [
+    {
+      "fixture_id": "0022600477",
+      "away": "SAS",
+      "home": "CHA",
+      "tipoff_utc": "2026-12-31T18:00:00Z",
+      "injury_flags": [
+        "SAS Fox, Keldon Johnson OUT",
+        "CHA Knueppel, Coby White OUT"
+      ],
+      "team_character": [
+        "SAS 29-6 L10 9-1 W6 away 16-2",
+        "CHA 14-18 L10 9-1"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "SAS",
+        "confidence": "LOW",
+        "rationale": "SAS road record and 102.9 L10 DRtg against a shorthanded Charlotte perimeter.",
+        "counterargument": "Charlotte L10 net +10.6 and season ORB 37.1%, Fox out.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://abcnews.com/amp/Sports/wireStory/san-antonio-plays-charlotte-6-game-win-streak-139254894",
+          "https://www.nba.com/game/0022600477"
+        ]
+      },
+      "model_c": {
+        "home_win_probability": 0.2710081811878839,
+        "favorite": "SAS",
+        "favorite_probability": 0.728991818812116,
+        "expected_margin_home_minus_away": -7.689049893395707,
+        "full_game_total_including_ot": 216.20817861588378
+      }
+    },
+    {
+      "fixture_id": "0022600478",
+      "away": "MIL",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-31T20:00:00Z",
+      "injury_flags": [
+        "MIL Turner, Kuzma, Rollins, Jaquez OUT",
+        "ATL Jalen Johnson, Aaron Wiggins, Gueye, Newell, Veesaar OUT"
+      ],
+      "team_character": [
+        "MIL 5-29 L10 0-10 road L8",
+        "ATL 19-13 L10 5-5"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "ATL",
+        "confidence": "MEDIUM",
+        "rationale": "Atlanta forces turnovers, Bucks L10 net -15.3 and Turner out.",
+        "counterargument": "Jalen Johnson absent and ATL L10 net -3.8.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://abcnews.com/Sports/wireStory/milwaukee-faces-atlanta-end-road-losing-streak-139254897",
+          "https://www.nba.com/game/0022600478"
+        ]
+      },
+      "model_c": {
+        "home_win_probability": 0.8420920385269383,
+        "favorite": "ATL",
+        "favorite_probability": 0.8420920385269383,
+        "expected_margin_home_minus_away": 13.006920660806042,
+        "full_game_total_including_ot": 226.47482401266606
+      }
+    },
+    {
+      "fixture_id": "0022600479",
+      "away": "LAC",
+      "home": "CLE",
+      "tipoff_utc": "2026-12-31T20:00:00Z",
+      "injury_flags": [
+        "LAC Beal OUT, Garland and Wagler QUESTIONABLE",
+        "CLE Jaylon Tyson OUT"
+      ],
+      "team_character": [
+        "LAC 6-26 L10 1-9 road 1-15",
+        "CLE 15-18 L10 5-5 home 10-8"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "CLE",
+        "confidence": "MEDIUM",
+        "rationale": "LAC L10 ORtg 107.1, missing Beal. Cleveland better shot efficiency and at home.",
+        "counterargument": "CLE L10 DRtg 118.1, Garland could play.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://abcnews.com/Sports/wireStory/los-angeles-takes-cleveland-aims-break-3-game-139254896",
+          "https://www.nba.com/game/0022600479"
+        ]
+      },
+      "model_c": {
+        "home_win_probability": 0.7091035838403169,
+        "favorite": "CLE",
+        "favorite_probability": 0.7091035838403169,
+        "expected_margin_home_minus_away": 6.92381429578554,
+        "full_game_total_including_ot": 231.51400040476236
+      }
+    },
+    {
+      "fixture_id": "0022600480",
+      "away": "ORL",
+      "home": "IND",
+      "tipoff_utc": "2026-12-31T20:00:00Z",
+      "injury_flags": [
+        "ORL Banchero, Franz Wagner, Isaac, Bitadze OUT",
+        "IND Haliburton OUT, McConnell QUESTIONABLE"
+      ],
+      "team_character": [
+        "ORL 17-15 L10 6-4",
+        "IND 15-18 L10 6-4"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "IND",
+        "confidence": "LOW",
+        "rationale": "Indiana at home with lower turnover rate and ORL missing two primary creators.",
+        "counterargument": "Haliburton out and McConnell uncertain, ORL L10 DRtg 109.0.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://abcnews.com/Sports/wireStory/orlando-faces-indiana-conference-matchup-139254891",
+          "https://www.nba.com/game/0022600480"
+        ]
+      },
+      "model_c": {
+        "home_win_probability": 0.5108026559766319,
+        "favorite": "IND",
+        "favorite_probability": 0.5108026559766319,
+        "expected_margin_home_minus_away": 0.33582195119087843,
+        "full_game_total_including_ot": 220.4406632467582
+      }
+    },
+    {
+      "fixture_id": "0022600481",
+      "away": "DEN",
+      "home": "MIN",
+      "tipoff_utc": "2026-12-31T21:00:00Z",
+      "injury_flags": [
+        "MIN Edwards, Kuminga, Clark, Hyland OUT",
+        "DEN Hachimura, Derrick Jones Jr., Spencer Jones OUT"
+      ],
+      "team_character": [
+        "DEN 18-13 L10 6-4",
+        "MIN 22-12 L10 4-6 home L4"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "MIN",
+        "confidence": "LOW",
+        "rationale": "MIN season defense and offensive rebounding, won 113-101 in Denver on Dec 28.",
+        "counterargument": "Edwards out, Denver L10 net +6.2, MIN lost four at home.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/game/0022600481",
+          "https://www.nba.com/game/0022600461",
+          "https://abcnews.com/Sports/wireStory/minnesota-hosts-denver-4-game-home-slide-139254895"
+        ]
+      },
+      "model_c": {
+        "home_win_probability": 0.6588899452142413,
+        "favorite": "MIN",
+        "favorite_probability": 0.6588899452142413,
+        "expected_margin_home_minus_away": 5.115742621928396,
+        "full_game_total_including_ot": 228.0649718354638
+      }
+    },
+    {
+      "fixture_id": "0022600482",
+      "away": "BKN",
+      "home": "SAC",
+      "tipoff_utc": "2026-12-31T23:00:00Z",
+      "injury_flags": [
+        "BKN Traore OUT",
+        "SAC Hunter and Keegan Murray QUESTIONABLE, Vincent OUT"
+      ],
+      "team_character": [
+        "BKN 12-21 L10 4-6 road 7-10",
+        "SAC 4-27 L10 2-8 home 2-16 L5"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "BKN",
+        "confidence": "LOW",
+        "rationale": "BKN L10 allowed 109.4 vs SAC 119.0, Kings home 2-16.",
+        "counterargument": "BKN L10 FG 41.6%, Kings could regain wing depth.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/game/0022600482",
+          "https://abcnews.com/amp/Sports/wireStory/sacramento-faces-brooklyn-stop-5-game-skid-139254890"
+        ]
+      },
+      "model_c": {
+        "home_win_probability": 0.39161788109775864,
+        "favorite": "BKN",
+        "favorite_probability": 0.6083821189022414,
+        "expected_margin_home_minus_away": -3.4230499158817898,
+        "full_game_total_including_ot": 224.5827443650288
+      }
+    },
+    {
+      "fixture_id": "0022600483",
+      "away": "LAL",
+      "home": "NOP",
+      "tipoff_utc": "2027-01-01T01:00:00Z",
+      "injury_flags": [
+        "LAL Carr PROBABLE",
+        "NOP NOT YET SUBMITTED"
+      ],
+      "team_character": [
+        "LAL 25-8 L10 7-3",
+        "NOP 8-27 L9 B2B"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "LAL",
+        "confidence": "MEDIUM",
+        "rationale": "Doncic back with 40 vs Houston. NOP coming back from Detroit on no rest after nine straight losses.",
+        "counterargument": "NOP free throw pressure, incomplete injury report.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/game/0022600483",
+          "https://www.reuters.com/sports/basketball/soaring-lakers-aim-extend-pelicans-9-game-losing-streak--flm-2026-12-31/",
+          "https://www.nba.com/pelicans/news/pistons-115-pelicans-97-derik-queen-15-10-6-postgame-wrap"
+        ]
+      },
+      "model_c": {
+        "home_win_probability": 0.27779023083664744,
+        "favorite": "LAL",
+        "favorite_probability": 0.7222097691633526,
+        "expected_margin_home_minus_away": -7.424353373757669,
+        "full_game_total_including_ot": 232.9736404553524
+      }
+    },
+    {
+      "fixture_id": "0022600484",
+      "away": "MIA",
+      "home": "OKC",
+      "tipoff_utc": "2027-01-01T01:00:00Z",
+      "injury_flags": [
+        "OKC Holmgren, Jalen Williams, Wallace, Mitchell, Sorber OUT"
+      ],
+      "team_character": [
+        "MIA 20-13 L10 5-5 L4",
+        "OKC 19-14 L10 8-2 W4"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "OKC",
+        "confidence": "MEDIUM",
+        "rationale": "OKC protects the ball and has more spacing in double-big lineups. Miami L10 defense 119.1.",
+        "counterargument": "Giannis rim pressure against a depleted Thunder defense.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/game/0022600484",
+          "https://www.reuters.com/sports/basketball/giannis-antetokounmpo-heat-look-snap-losing-streak-vs-thunder--flm-2026-12-31/"
+        ]
+      },
+      "model_c": {
+        "home_win_probability": 0.7068295071837764,
+        "favorite": "OKC",
+        "favorite_probability": 0.7068295071837764,
+        "expected_margin_home_minus_away": 6.838344557034829,
+        "full_game_total_including_ot": 230.56186622454672
+      }
+    },
+    {
+      "fixture_id": "0022600485",
+      "away": "NYK",
+      "home": "PHX",
+      "tipoff_utc": "2027-01-01T02:00:00Z",
+      "injury_flags": [
+        "NYK and PHX NOT YET SUBMITTED"
+      ],
+      "team_character": [
+        "NYK 17-16 L10 5-5 B2B travel",
+        "PHX 17-16 L10 7-3 B2B home"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "PHX",
+        "confidence": "LOW",
+        "rationale": "Phoenix stays home after Booker scored 36, NYK travel from Utah.",
+        "counterargument": "Knicks can exploit defensive rebounding issues, both rosters pending.",
+        "source_urls": [
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://craftednba.com/team-stats",
+          "https://www.nba.com/game/0022600485",
+          "https://www.nba.com/game/undefined-vs-undefined-0022600474?watch=",
+          "https://www.nba.com/watch/video/game-recap-knicks-115-jazz-111-dec-30?collection=2026-27-game-recaps&plsrc=nba",
+          "https://onetabsports.com/games/nba/new-york-knicks-at-phoenix-suns-2026-12-31/"
+        ]
+      },
+      "model_c": {
+        "home_win_probability": 0.42488182484405046,
+        "favorite": "NYK",
+        "favorite_probability": 0.5751181751559495,
+        "expected_margin_home_minus_away": -2.352642101594978,
+        "full_game_total_including_ot": 218.60128325964823
+      }
+    }
+  ]
+}
