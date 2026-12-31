@@ -1,0 +1,133 @@
+{
+  "schema_version": "nba-independent-analyst-first-view-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-31",
+  "created_at_utc": "2026-12-31T10:27:31Z",
+  "scope": "Only 4 games tipping before 2027-01-01 00:00 Europe/Istanbul",
+  "model_seen": false,
+  "main_game_total_market_seen": false,
+  "model_status": "NO_GO_STALE_SNAPSHOT",
+  "observed_snapshot_path": "published/accepted_candidates/2026-12-29-accepted-765f8440977e.json",
+  "observed_snapshot_sha256": "765f8440977eeb35d310936b734e747adca3c37f9bf9bbde7b19371dcc4233a2",
+  "required_through": "2026-12-30",
+  "source_caveat": "Early independent analyst only. No verified replacement minutes/DARKO. NBA 03:45 ET report. No Model C, historical bin or total selection.",
+  "schedule_source": "https://www.nba.com/schedule?cal=December&region=32",
+  "games": [
+    {
+      "fixture_id": "0022600477",
+      "away": "SAS",
+      "home": "CHA",
+      "tipoff_utc": "2026-12-31T18:00:00Z",
+      "injury_flags": [
+        "SAS Fox, Keldon Johnson OUT",
+        "CHA Knueppel, Coby White OUT"
+      ],
+      "team_character": [
+        "SAS 29-6 L10 9-1 W6 away 16-2",
+        "CHA 14-18 L10 9-1"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "SAS",
+        "confidence": "LOW",
+        "rationale": "SAS road record and 102.9 L10 DRtg against a shorthanded Charlotte perimeter.",
+        "counterargument": "Charlotte L10 net +10.6 and season ORB 37.1%, Fox out.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://abcnews.com/amp/Sports/wireStory/san-antonio-plays-charlotte-6-game-win-streak-139254894",
+          "https://www.nba.com/game/0022600477"
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600478",
+      "away": "MIL",
+      "home": "ATL",
+      "tipoff_utc": "2026-12-31T20:00:00Z",
+      "injury_flags": [
+        "MIL Turner, Kuzma, Rollins, Jaquez OUT",
+        "ATL Jalen Johnson, Aaron Wiggins, Gueye, Newell, Veesaar OUT"
+      ],
+      "team_character": [
+        "MIL 5-29 L10 0-10 road L8",
+        "ATL 19-13 L10 5-5"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "ATL",
+        "confidence": "MEDIUM",
+        "rationale": "Atlanta forces turnovers, Bucks L10 net -15.3 and Turner out.",
+        "counterargument": "Jalen Johnson absent and ATL L10 net -3.8.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://abcnews.com/Sports/wireStory/milwaukee-faces-atlanta-end-road-losing-streak-139254897",
+          "https://www.nba.com/game/0022600478"
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600479",
+      "away": "LAC",
+      "home": "CLE",
+      "tipoff_utc": "2026-12-31T20:00:00Z",
+      "injury_flags": [
+        "LAC Beal OUT, Garland and Wagler QUESTIONABLE",
+        "CLE Jaylon Tyson OUT"
+      ],
+      "team_character": [
+        "LAC 6-26 L10 1-9 road 1-15",
+        "CLE 15-18 L10 5-5 home 10-8"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "CLE",
+        "confidence": "MEDIUM",
+        "rationale": "LAC L10 ORtg 107.1, missing Beal. Cleveland better shot efficiency and at home.",
+        "counterargument": "CLE L10 DRtg 118.1, Garland could play.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://abcnews.com/Sports/wireStory/los-angeles-takes-cleveland-aims-break-3-game-139254896",
+          "https://www.nba.com/game/0022600479"
+        ]
+      }
+    },
+    {
+      "fixture_id": "0022600480",
+      "away": "ORL",
+      "home": "IND",
+      "tipoff_utc": "2026-12-31T20:00:00Z",
+      "injury_flags": [
+        "ORL Banchero, Franz Wagner, Isaac, Bitadze OUT",
+        "IND Haliburton OUT, McConnell QUESTIONABLE"
+      ],
+      "team_character": [
+        "ORL 17-15 L10 6-4",
+        "IND 15-18 L10 6-4"
+      ],
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "analyst_lean": {
+        "team": "IND",
+        "confidence": "LOW",
+        "rationale": "Indiana at home with lower turnover rate and ORL missing two primary creators.",
+        "counterargument": "Haliburton out and McConnell uncertain, ORL L10 DRtg 109.0.",
+        "source_urls": [
+          "https://craftednba.com/team-stats",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_45AM.pdf",
+          "https://abcnews.com/Sports/wireStory/orlando-faces-indiana-conference-matchup-139254891",
+          "https://www.nba.com/game/0022600480"
+        ]
+      }
+    }
+  ]
+}
