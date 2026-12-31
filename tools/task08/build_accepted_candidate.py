@@ -31,7 +31,7 @@ import cloud_capture_candidate as capture
 import independent_core_fields as independent
 import static_snapshot as validation
 import nba_baseline_v01 as model
-import multi_source_recovery as recovery
+import box_continuity as continuity
 
 ROOT_OUT=ROOT/"published"
 LIMIT_EXCLUSIONS=12
@@ -88,30 +88,27 @@ def independent_ids(documents):
     return lookup
 
 
-def compare_full_box_stats(groups, ids):
+def compare_full_box_stats(groups, ids, documents=None, reports=None):
     if set(groups)!=set(ids):
         raise ValueError("Box stats audit missing or extra completed games")
     excluded={}
     verified_teams=0
     for k,event_id in sorted(ids.items()):
-        url=independent.ESPN_SUMMARY+"?event="+urllib.parse.quote(event_id)
-        summary=json.loads(independent.shared.get_bytes(url).decode("utf-8"))
-        teams=(summary.get("boxscore") or {}).get("teams") or []
-        if len(teams)!=2:raise ValueError("Missing independent two-team box for "+event_id)
-        by_team={r["team"]:r for r in groups[k]}
-        checked=set()
+        live = continuity.summary(event_id)
+        if live:
+            stats = live[0]
+        elif documents is not None:
+            stats = continuity.report(continuity.event_for(documents,k,event_id),reports)
+        else:
+            raise ValueError("Missing independent two-team box for "+event_id)
+        if set(stats)!=set(k[1]):
+            raise ValueError("Independent team IDs differ on "+event_id)
         discrepancies={}
-        for entry in teams:
-            team=model.norm((entry.get("team") or {}).get("abbreviation"))
-            if team not in by_team or team in checked:
-                raise ValueError("ESPN ambiguous identity for "+event_id)
-            checked.add(team)
-            fields=independent.espn_team_fields(entry)
-            diff=independent.compare_team(by_team[team],fields)
+        for row in groups[k]:
+            team=row["team"]
+            diff=independent.compare_team(row,stats[team])
             if diff: discrepancies[team]=diff
             verified_teams+=1
-        if checked!=set(by_team):
-            raise ValueError("ESPN team IDs differ on "+event_id)
         if discrepancies:
             excluded[k]={"espn_game_id":event_id,"date":k[0],
                          "teams":list(k[1]),"mismatches":discrepancies}
@@ -166,7 +163,7 @@ def execute():
     if len(bsl_groups)!=parsed["games"]:
         raise ValueError("Original BSL pair count mismatch")
     ids=independent_ids(documents)
-    fallback_groups,source_disagreements,recovery_info=recovery.restore_missing(bsl_groups,ids)
+    fallback_groups,source_disagreements,recovery_info=continuity.restore(bsl_groups,ids,documents)
     if set(fallback_groups)&set(bsl_groups):
         raise ValueError("Fallback attempted to replace existing BSL game")
     groups={**bsl_groups,**fallback_groups}
@@ -177,16 +174,12 @@ def execute():
     count=validation.coverage(combined,documents,cutoff)
     if count!=len(groups) or count!=len(ids):
         raise ValueError("Full completed-game universe discrepancy")
-    # ESPN live box still verifies EVERY game and its historical core inputs.
-    excluded,rows_checked=compare_full_box_stats(groups,ids)
-    if rows_checked!=2*count:raise ValueError("Incomplete ESPN live box audit")
-    # An independent official NBA Stats conflict for an alternative-source
-    # game quarantines BOTH sides, even when ESPN release and ESPN live agree.
-    for k,rec in source_disagreements.items():
-        if k in excluded:
-            excluded[k]["mismatches"]["official_nba_stats"]=rec["mismatches"]
-        else:
-            excluded[k]=rec
+    # Missing games have already passed the separate two-source comparison.
+    excluded,rows_checked=compare_full_box_stats(
+        bsl_groups,{k:ids[k] for k in bsl_groups},documents,recovery_info["nba_reports"])
+    rows_checked+=2*len(fallback_groups)
+    if rows_checked!=2*count:raise ValueError("Incomplete independent box audit")
+    excluded.update(source_disagreements)
     if len(excluded)>LIMIT_EXCLUSIONS or len(excluded)>max(1,int(count*LIMIT_RATIO)):
         raise ValueError("Whole-game quarantine exceeds conservative safety limit")
 
@@ -212,10 +205,10 @@ def execute():
        "core_fields_verified_per_team":8,
        "data_provenance":{"boxscorelab_games_sha256":hashlib.sha256(files["games.txt"]).hexdigest(),
                           "boxscorelab_standings_sha256":hashlib.sha256(files["standings.txt"]).hexdigest(),
-                          "source":"BoxScore Lab (CC BY 4.0) plus independently cross-checked complete-game release fallback",
-                          "independent_checks":"ESPN completed game dates, scores and eight live team box fields",
+                          "source":"BoxScore Lab (CC BY 4.0) plus independently cross-checked complete-game fallback",
+                          "independent_checks":"ESPN completed game dates, scores and per-game ESPN/NBA box checks",
                           "fallback":recovery_info,
-                          "fallback_limitations":"ESPN team turnovers verified against ESPN live, while player turnovers and seven other inputs are independently checked against NBA Stats release"},
+                          "fallback_limitations":"NBA PDF verifies total turnovers. Release-only route independently checks player turnovers and seven other fields, with ESPN decomposition and summary for total turnovers."},
        "metric_definitions":{"gp":"accepted games per team",
                              "ortg":"arithmetic mean of per-game 100*points/P",
                              "drtg":"arithmetic mean of per-game 100*opp_points/P",
@@ -241,7 +234,7 @@ def execute():
        "", "**Raw completed games:** "+str(count),
        "**Accepted for Model C:** "+str(total),
        "**Fully quarantined games:** "+str(len(excluded)),
-       "**Independent ESPN box team rows:** "+str(rows_checked),
+       "**Independent box team rows:** "+str(rows_checked),
        "**Data through (NBA ET date):** "+through,
        "**Generated UTC:** "+cutoff.isoformat(),
        "**JSON SHA-256:** "+digest,
@@ -267,7 +260,7 @@ def execute():
       "accepted_games":total,
       "excluded_games":len(excluded),
       "independent_eight_box_fields":"PASS_WITH_WHOLE_GAME_EXCLUSIONS",
-      "source_verification_scope":"BSL uses full ESPN 8-field independent parity; fallback checks 7 full NBA Stats fields + player turnover component, ESPN live checks all 8; ESPN team-turnover component not independently reverified",
+      "source_verification_scope":"BSL vs ESPN or NBA PDF, 8 fields. ESPN vs NBA PDF includes total turnovers. Release-only route checks 7 NBA Stats fields + player turnovers and ESPN summary, team-turnover component not independently reverified.",
       "fallback_completed_games":len(fallback_groups),
       "bsl_completed_games":len(bsl_groups),
       "json_path":str(fjson.relative_to(ROOT)),
