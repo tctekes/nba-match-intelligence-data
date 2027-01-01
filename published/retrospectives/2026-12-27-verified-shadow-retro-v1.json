@@ -1,0 +1,414 @@
+{
+  "schema_version": "nba-shadow-retro-v1",
+  "status": "POSTGAME_DESCRIPTIVE_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-27",
+  "forecast_path": "published/forecast_locks/2026-12-27-twelve-regular-season-frozen-model-c-shadow-v1.json",
+  "forecast_commit": "82c2d0374e9ae83faa6dd73993b773cf9c72cef0",
+  "final_sources": [
+    "https://www.cbssports.com/nba/schedule/20261227/",
+    "NBA GenUI final schedule"
+  ],
+  "metrics": {
+    "n": 12,
+    "model_correct": 9,
+    "analyst_correct": 9,
+    "agree_correct": 8,
+    "agree_n": 10,
+    "brier": 0.1878991167968639,
+    "margin_mae": 9.997207251357262,
+    "total_mae": 12.463630475847149,
+    "ou": {
+      "win": 5,
+      "loss": 7,
+      "push": 0,
+      "n": 12
+    }
+  },
+  "games": [
+    {
+      "away": "OKC",
+      "home": "HOU",
+      "tipoff_utc": "2026-12-27T20:30:00Z",
+      "final_away": 119,
+      "final_home": 102,
+      "winner": "OKC",
+      "model": {
+        "favorite": "HOU",
+        "favorite_probability": 0.6706212782429348,
+        "home_win_probability": 0.6706212782429348,
+        "expected_margin_home_minus_away": 5.524822420180937,
+        "full_game_total_including_ot": 225.76049090019873
+      },
+      "analyst": "HOU",
+      "confidence": "HIGH",
+      "agree": true,
+      "model_correct": false,
+      "analyst_correct": false,
+      "bin": 65,
+      "brier": 0.4497328988321878,
+      "margin_abs_error": 22.524822420180936,
+      "total_abs_error": 4.760490900198732,
+      "ou": {
+        "line": 219.5,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "LOSS",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "CHA",
+      "home": "MIA",
+      "tipoff_utc": "2026-12-27T23:00:00Z",
+      "final_away": 129,
+      "final_home": 123,
+      "winner": "CHA",
+      "model": {
+        "favorite": "MIA",
+        "favorite_probability": 0.6077401306361724,
+        "home_win_probability": 0.6077401306361724,
+        "expected_margin_home_minus_away": 3.402117828456742,
+        "full_game_total_including_ot": 226.15565985996383
+      },
+      "analyst": "MIA",
+      "confidence": "LOW",
+      "agree": true,
+      "model_correct": false,
+      "analyst_correct": false,
+      "bin": 60,
+      "brier": 0.36934806638567186,
+      "margin_abs_error": 9.402117828456742,
+      "total_abs_error": 25.844340140036167,
+      "ou": {
+        "line": 216.5,
+        "direction": "OVER",
+        "confidence": "LOW",
+        "result": "WIN",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "WAS",
+      "home": "CLE",
+      "tipoff_utc": "2026-12-27T23:00:00Z",
+      "final_away": 104,
+      "final_home": 123,
+      "winner": "CLE",
+      "model": {
+        "favorite": "CLE",
+        "favorite_probability": 0.7587993002972817,
+        "home_win_probability": 0.7587993002972817,
+        "expected_margin_home_minus_away": 8.905872644169738,
+        "full_game_total_including_ot": 232.7265789808292
+      },
+      "analyst": "CLE",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 75,
+      "brier": 0.05817777753708089,
+      "margin_abs_error": 10.094127355830262,
+      "total_abs_error": 5.726578980829203,
+      "ou": {
+        "line": 228,
+        "direction": "OVER",
+        "confidence": "LOW",
+        "result": "LOSS",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "BKN",
+      "home": "NYK",
+      "tipoff_utc": "2026-12-27T23:00:00Z",
+      "final_away": 106,
+      "final_home": 115,
+      "winner": "NYK",
+      "model": {
+        "favorite": "NYK",
+        "favorite_probability": 0.7898703454340944,
+        "home_win_probability": 0.7898703454340944,
+        "expected_margin_home_minus_away": 10.28930864912724,
+        "full_game_total_including_ot": 216.82425005998013
+      },
+      "analyst": "NYK",
+      "confidence": "LOW",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 75,
+      "brier": 0.04415447172798681,
+      "margin_abs_error": 1.2893086491272392,
+      "total_abs_error": 4.17574994001987,
+      "ou": {
+        "line": 212,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "LOSS",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "MIL",
+      "home": "ORL",
+      "tipoff_utc": "2026-12-27T23:00:00Z",
+      "final_away": 92,
+      "final_home": 113,
+      "winner": "ORL",
+      "model": {
+        "favorite": "ORL",
+        "favorite_probability": 0.8117892861940208,
+        "home_win_probability": 0.8117892861940208,
+        "expected_margin_home_minus_away": 11.358026032512619,
+        "full_game_total_including_ot": 223.33505251023772
+      },
+      "analyst": "ORL",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 80,
+      "brier": 0.03542327279135621,
+      "margin_abs_error": 9.641973967487381,
+      "total_abs_error": 18.335052510237716,
+      "ou": {
+        "line": 222,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "WIN",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "UTA",
+      "home": "SAC",
+      "tipoff_utc": "2026-12-27T23:00:00Z",
+      "final_away": 122,
+      "final_home": 117,
+      "winner": "UTA",
+      "model": {
+        "favorite": "UTA",
+        "favorite_probability": 0.5655485938320817,
+        "home_win_probability": 0.4344514061679184,
+        "expected_margin_home_minus_away": -2.049184440942522,
+        "full_game_total_including_ot": 228.84541481698798
+      },
+      "analyst": "UTA",
+      "confidence": "LOW",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 55,
+      "brier": 0.1887480243212816,
+      "margin_abs_error": 2.950815559057478,
+      "total_abs_error": 10.154585183012017,
+      "ou": {
+        "line": 234.5,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "LOSS",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "POR",
+      "home": "DET",
+      "tipoff_utc": "2026-12-28T00:00:00Z",
+      "final_away": 97,
+      "final_home": 104,
+      "winner": "DET",
+      "model": {
+        "favorite": "DET",
+        "favorite_probability": 0.6418301202610986,
+        "home_win_probability": 0.6418301202610986,
+        "expected_margin_home_minus_away": 4.53267977427606,
+        "full_game_total_including_ot": 218.07583469570883
+      },
+      "analyst": "DET",
+      "confidence": "LOW",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 60,
+      "brier": 0.12828566275217906,
+      "margin_abs_error": 2.46732022572394,
+      "total_abs_error": 17.075834695708835,
+      "ou": {
+        "line": 218.5,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "WIN",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "ATL",
+      "home": "SAS",
+      "tipoff_utc": "2026-12-28T00:00:00Z",
+      "final_away": 96,
+      "final_home": 132,
+      "winner": "SAS",
+      "model": {
+        "favorite": "SAS",
+        "favorite_probability": 0.7471249314695056,
+        "home_win_probability": 0.7471249314695056,
+        "expected_margin_home_minus_away": 8.418107566419986,
+        "full_game_total_including_ot": 220.22282666976767
+      },
+      "analyst": "SAS",
+      "confidence": "LOW",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 70,
+      "brier": 0.06394580028430222,
+      "margin_abs_error": 27.581892433580016,
+      "total_abs_error": 7.77717333023233,
+      "ou": {
+        "line": 219,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "LOSS",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "IND",
+      "home": "DEN",
+      "tipoff_utc": "2026-12-28T01:00:00Z",
+      "final_away": 102,
+      "final_home": 125,
+      "winner": "DEN",
+      "model": {
+        "favorite": "DEN",
+        "favorite_probability": 0.6562863042979241,
+        "home_win_probability": 0.6562863042979241,
+        "expected_margin_home_minus_away": 5.0258899836453335,
+        "full_game_total_including_ot": 231.9131030581449
+      },
+      "analyst": "DEN",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 65,
+      "brier": 0.11813910461317921,
+      "margin_abs_error": 17.974110016354665,
+      "total_abs_error": 4.913103058144912,
+      "ou": {
+        "line": 233.5,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "WIN",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "MIN",
+      "home": "GSW",
+      "tipoff_utc": "2026-12-28T01:30:00Z",
+      "final_away": 104,
+      "final_home": 105,
+      "winner": "GSW",
+      "model": {
+        "favorite": "MIN",
+        "favorite_probability": 0.6261804369173332,
+        "home_win_probability": 0.3738195630826668,
+        "expected_margin_home_minus_away": -4.008549981741846,
+        "full_game_total_including_ot": 224.50859312510912
+      },
+      "analyst": "GSW",
+      "confidence": "LOW",
+      "agree": false,
+      "model_correct": false,
+      "analyst_correct": true,
+      "bin": 60,
+      "brier": 0.39210193957798223,
+      "margin_abs_error": 5.008549981741846,
+      "total_abs_error": 15.508593125109115,
+      "ou": {
+        "line": 230,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "WIN",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "PHI",
+      "home": "LAC",
+      "tipoff_utc": "2026-12-28T02:00:00Z",
+      "final_away": 119,
+      "final_home": 117,
+      "winner": "PHI",
+      "model": {
+        "favorite": "PHI",
+        "favorite_probability": 0.5657623317900037,
+        "home_win_probability": 0.4342376682099963,
+        "expected_margin_home_minus_away": -2.0559444342944655,
+        "full_game_total_including_ot": 223.37957002488562
+      },
+      "analyst": "PHI",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 55,
+      "brier": 0.18856235249245484,
+      "margin_abs_error": 0.055944434294465495,
+      "total_abs_error": 12.620429975114376,
+      "ou": {
+        "line": 222,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "LOSS",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "MEM",
+      "home": "LAL",
+      "tipoff_utc": "2026-12-28T02:00:00Z",
+      "final_away": 98,
+      "final_home": 110,
+      "winner": "LAL",
+      "model": {
+        "favorite": "LAL",
+        "favorite_probability": 0.5329132519042058,
+        "home_win_probability": 0.5329132519042058,
+        "expected_margin_home_minus_away": 1.0244958555478467,
+        "full_game_total_including_ot": 230.67163387152252
+      },
+      "analyst": "MEM",
+      "confidence": "LOW",
+      "agree": false,
+      "model_correct": true,
+      "analyst_correct": false,
+      "bin": 50,
+      "brier": 0.21817003024670392,
+      "margin_abs_error": 10.975504144452152,
+      "total_abs_error": 22.671633871522516,
+      "ou": {
+        "line": 222,
+        "direction": "OVER",
+        "confidence": "LOW",
+        "result": "LOSS",
+        "market_lock": "published/forecast_locks/2026-12-27-twelve-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    }
+  ],
+  "created_at_utc": "2027-01-01T21:31:28Z"
+}
