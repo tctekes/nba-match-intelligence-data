@@ -1,0 +1,188 @@
+{
+  "schema_version": "nba-independent-analyst-first-view-v1",
+  "status": "LOCKED_PREGAME_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2027-01-01",
+  "created_at_utc": "2027-01-01T21:30:16Z",
+  "model_seen": false,
+  "main_game_total_market_seen": false,
+  "source_caveat": "Partial injury report; no inference of availability from missing submission.",
+  "games": [
+    {
+      "away": "SAS",
+      "home": "WAS",
+      "tipoff_utc": "2027-01-01T22:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "team_character": [
+        "30–6 · L10 9–1 · W7 · road 17–2",
+        "12–22 · L10 3–7 · L2 · home 7–9"
+      ],
+      "injury_flags": [
+        "WAS Davis, George, Champagnie, Vukcevic OUT; Sarr QUESTIONABLE",
+        "SAS early report not submitted; Fox reported out by secondary source"
+      ],
+      "analyst_lean": {
+        "team": "SAS",
+        "confidence": "MEDIUM",
+        "rationale": "Spurs seven straight holding opponents below 105; Washington frontcourt availability impaired.",
+        "counterargument": "SAS back-to-back travel; Fox absence and rotation uncertainty.",
+        "source_urls": [
+          "https://theboard.30loops.com/nba/scores",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_30AM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_01_30PM.pdf#page=3",
+          "https://www.basketballhour.com/injury-report/",
+          "https://www.nba.com/schedule?cal=all",
+          "https://www.poundingtherock.com/spurs-game-previews/113043/game-preview-san-antonio-spurs-vs-washington-wizards"
+        ]
+      }
+    },
+    {
+      "away": "ORL",
+      "home": "DET",
+      "tipoff_utc": "2027-01-02T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "team_character": [
+        "18–15 · L10 6–4 · W1 · road 13–6",
+        "20–13 · L10 5–5 · W3 · home 9–7"
+      ],
+      "injury_flags": [
+        "DET Cunningham, Collins OUT",
+        "ORL Banchero, Wagner, Bitadze OUT per secondary report"
+      ],
+      "analyst_lean": {
+        "team": "DET",
+        "confidence": "LOW",
+        "rationale": "Detroit rested at home; ORL back-to-back and multiple creators absent.",
+        "counterargument": "Cunningham OUT, Orlando won by 25 yesterday and has strong road record.",
+        "source_urls": [
+          "https://theboard.30loops.com/nba/scores",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_30AM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_01_30PM.pdf#page=3",
+          "https://www.basketballhour.com/injury-report/",
+          "https://www.nba.com/schedule?cal=all"
+        ]
+      }
+    },
+    {
+      "away": "LAC",
+      "home": "TOR",
+      "tipoff_utc": "2027-01-02T00:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "team_character": [
+        "6–27 · L10 1–9 · L4 · road 1–16",
+        "14–19 · L10 4–6 · W2 · home 9–8"
+      ],
+      "injury_flags": [
+        "TOR Barnes, Leonard, Jackson-Davis OUT; Quickley, Poeltl QUESTIONABLE",
+        "LAC Beal, Miller OUT per secondary report"
+      ],
+      "analyst_lean": {
+        "team": "TOR",
+        "confidence": "MEDIUM",
+        "rationale": "Toronto rested and defensive advantage; Barrett averaged 30 over last three; Clippers traveled after Cleveland game.",
+        "counterargument": "Barnes and Leonard out; Garland capable of creating paint pressure.",
+        "source_urls": [
+          "https://theboard.30loops.com/nba/scores",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_30AM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_01_30PM.pdf#page=3",
+          "https://www.basketballhour.com/injury-report/",
+          "https://www.nba.com/schedule?cal=all",
+          "https://www.reuters.com/sports/basketball/raptors-opposing-clippers-try-again-first-3-game-winning-streak--flm-2027-01-01/"
+        ]
+      }
+    },
+    {
+      "away": "PHI",
+      "home": "MIL",
+      "tipoff_utc": "2027-01-02T01:00:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "team_character": [
+        "22–12 · L10 4–6 · L1 · road 11–6",
+        "5–30 · L10 0–10 · L12 · home 4–13"
+      ],
+      "injury_flags": [
+        "PHI Edgecombe, Caldwell-Pope QUESTIONABLE; Hukporti OUT",
+        "MIL Thursday absences Turner, Kuzma, Jaquez and Rollins; latest submission not verified"
+      ],
+      "analyst_lean": {
+        "team": "PHI",
+        "confidence": "MEDIUM",
+        "rationale": "Milwaukee's 12-game losing streak, negative season point differential and short rest; Philadelphia won both prior meetings.",
+        "counterargument": "PHI net rating -0.4 and MIL high three-point volume threaten upset.",
+        "source_urls": [
+          "https://theboard.30loops.com/nba/scores",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_30AM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_01_30PM.pdf#page=3",
+          "https://www.basketballhour.com/injury-report/",
+          "https://www.nba.com/schedule?cal=all",
+          "https://www.reuters.com/sports/basketball/76ers-hope-have-full-allotment-of-stars-face-lowly-bucks--flm-2027-01-01/"
+        ]
+      }
+    },
+    {
+      "away": "DAL",
+      "home": "HOU",
+      "tipoff_utc": "2027-01-02T01:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "team_character": [
+        "20–11 · L10 8–2 · W5 · road 8–6",
+        "22–11 · L10 4–6 · L3 · home 14–3"
+      ],
+      "injury_flags": [
+        "DAL Irving, Lively, Howard, Lawal OUT; Flagg, Gafford DOUBTFUL",
+        "HOU Eason QUESTIONABLE"
+      ],
+      "analyst_lean": {
+        "team": "HOU",
+        "confidence": "MEDIUM",
+        "rationale": "Houston home record + Dallas depleted creation/interior rotation with Irving out and Flagg/Gafford doubtful.",
+        "counterargument": "Dallas on five-game win streak; Houston three losses straight.",
+        "source_urls": [
+          "https://theboard.30loops.com/nba/scores",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_30AM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_01_30PM.pdf#page=3",
+          "https://www.basketballhour.com/injury-report/",
+          "https://www.nba.com/schedule?cal=all"
+        ]
+      }
+    },
+    {
+      "away": "BOS",
+      "home": "UTA",
+      "tipoff_utc": "2027-01-02T02:30:00Z",
+      "is_nba_cup": false,
+      "cup_stage": "NONE",
+      "neutral_venue": false,
+      "team_character": [
+        "25–8 · L10 10–0 · W13 · road 11–6",
+        "9–25 · L10 3–7 · L1 · home 3–14"
+      ],
+      "injury_flags": [
+        "BOS Tatum, Robinson QUESTIONABLE; Carter DOUBTFUL",
+        "UTA Bailey, Hayes, Nurkic, Peterson OUT"
+      ],
+      "analyst_lean": {
+        "team": "BOS",
+        "confidence": "MEDIUM",
+        "rationale": "Boston exceptional current form and Jazz frontcourt injuries; Utah poor home record.",
+        "counterargument": "Tatum and Robinson questionable for rest; Boston road and rotation risk.",
+        "source_urls": [
+          "https://theboard.30loops.com/nba/scores",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_30AM.pdf",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_01_30PM.pdf#page=3",
+          "https://www.basketballhour.com/injury-report/",
+          "https://www.nba.com/schedule?cal=all"
+        ]
+      }
+    }
+  ]
+}
