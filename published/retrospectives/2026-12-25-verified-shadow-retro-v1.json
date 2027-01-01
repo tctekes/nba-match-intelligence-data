@@ -1,0 +1,190 @@
+{
+  "schema_version": "nba-shadow-retro-v1",
+  "status": "POSTGAME_DESCRIPTIVE_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2026-12-25",
+  "forecast_path": "published/forecast_locks/2026-12-25-five-christmas-regular-season-frozen-model-c-shadow-v1.json",
+  "forecast_commit": "9335c3328cf3b625a4882f61802e4e008162b394",
+  "final_sources": [
+    "https://www.cbssports.com/nba/schedule/20261225/",
+    "NBA GenUI final schedule"
+  ],
+  "metrics": {
+    "n": 5,
+    "model_correct": 3,
+    "analyst_correct": 3,
+    "agree_correct": 3,
+    "agree_n": 5,
+    "brier": 0.26670863377148635,
+    "margin_mae": 17.167466654281927,
+    "total_mae": 10.847177862796201,
+    "ou": {
+      "win": 3,
+      "loss": 2,
+      "push": 0,
+      "n": 5
+    }
+  },
+  "games": [
+    {
+      "away": "SAS",
+      "home": "NYK",
+      "tipoff_utc": "2026-12-25T17:00:00Z",
+      "final_away": 93,
+      "final_home": 91,
+      "winner": "SAS",
+      "model": {
+        "favorite": "SAS",
+        "favorite_probability": 0.6084150529518717,
+        "home_win_probability": 0.39158494704812835,
+        "expected_margin_home_minus_away": -3.4241240626935454,
+        "full_game_total_including_ot": 216.1779885447124
+      },
+      "analyst": "SAS",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 60,
+      "brier": 0.1533387707546855,
+      "margin_abs_error": 1.4241240626935454,
+      "total_abs_error": 32.177988544712406,
+      "ou": {
+        "line": 212,
+        "direction": "OVER",
+        "confidence": "LOW",
+        "result": "LOSS",
+        "market_lock": "published/forecast_locks/2026-12-25-five-christmas-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "MIA",
+      "home": "BOS",
+      "tipoff_utc": "2026-12-25T19:30:00Z",
+      "final_away": 85,
+      "final_home": 131,
+      "winner": "BOS",
+      "model": {
+        "favorite": "BOS",
+        "favorite_probability": 0.7567431114156961,
+        "home_win_probability": 0.7567431114156961,
+        "expected_margin_home_minus_away": 8.818825979222161,
+        "full_game_total_including_ot": 226.82095528233978
+      },
+      "analyst": "BOS",
+      "confidence": "HIGH",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 75,
+      "brier": 0.05917391384371646,
+      "margin_abs_error": 37.18117402077784,
+      "total_abs_error": 10.820955282339781,
+      "ou": {
+        "line": 227,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "WIN",
+        "market_lock": "published/forecast_locks/2026-12-25-five-christmas-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "PHI",
+      "home": "LAL",
+      "tipoff_utc": "2026-12-25T22:00:00Z",
+      "final_away": 126,
+      "final_home": 104,
+      "winner": "PHI",
+      "model": {
+        "favorite": "LAL",
+        "favorite_probability": 0.7143729696653237,
+        "home_win_probability": 0.7143729696653237,
+        "expected_margin_home_minus_away": 7.123392372241666,
+        "full_game_total_including_ot": 228.3246171800525
+      },
+      "analyst": "LAL",
+      "confidence": "LOW",
+      "agree": true,
+      "model_correct": false,
+      "analyst_correct": false,
+      "bin": 70,
+      "brier": 0.5103287397884535,
+      "margin_abs_error": 29.123392372241668,
+      "total_abs_error": 1.6753828199474867,
+      "ou": {
+        "line": 220,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "LOSS",
+        "market_lock": "published/forecast_locks/2026-12-25-five-christmas-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "OKC",
+      "home": "MIN",
+      "tipoff_utc": "2026-12-26T01:00:00Z",
+      "final_away": 114,
+      "final_home": 107,
+      "winner": "OKC",
+      "model": {
+        "favorite": "MIN",
+        "favorite_probability": 0.6113931826897308,
+        "home_win_probability": 0.6113931826897308,
+        "expected_margin_home_minus_away": 3.521390556293393,
+        "full_game_total_including_ot": 222.20387106597164
+      },
+      "analyst": "MIN",
+      "confidence": "LOW",
+      "agree": true,
+      "model_correct": false,
+      "analyst_correct": false,
+      "bin": 60,
+      "brier": 0.37380162383947846,
+      "margin_abs_error": 10.521390556293394,
+      "total_abs_error": 1.20387106597164,
+      "ou": {
+        "line": 223.5,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "WIN",
+        "market_lock": "published/forecast_locks/2026-12-25-five-christmas-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    },
+    {
+      "away": "DEN",
+      "home": "GSW",
+      "tipoff_utc": "2026-12-26T03:30:00Z",
+      "final_away": 116,
+      "final_home": 108,
+      "winner": "DEN",
+      "model": {
+        "favorite": "DEN",
+        "favorite_probability": 0.5132761351329711,
+        "home_win_probability": 0.48672386486702895,
+        "expected_margin_home_minus_away": -0.4127477405968194,
+        "full_game_total_including_ot": 232.3576916010097
+      },
+      "analyst": "DEN",
+      "confidence": "LOW",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 50,
+      "brier": 0.23690012063109786,
+      "margin_abs_error": 7.587252259403181,
+      "total_abs_error": 8.35769160100969,
+      "ou": {
+        "line": 235,
+        "direction": "UNDER",
+        "confidence": "LOW",
+        "result": "WIN",
+        "market_lock": "published/forecast_locks/2026-12-25-five-christmas-regular-season-ou-market-overlay-v2.json"
+      },
+      "ot_status": "not separately verified; final scores including any OT used"
+    }
+  ],
+  "created_at_utc": "2027-01-01T21:31:28Z"
+}
