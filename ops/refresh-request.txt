@@ -65,3 +65,5 @@ Recovery request: 2026-12-27 daily SHADOW, index through December 25, target ful
 Recovery request: 2026-12-28 daily SHADOW, 23:23 TSİ. Both schedule windows elapsed; accepted index through Dec 26, twelve Dec 27 finals verified on official NBA schedule. One controlled refresh through completed NBA-local Dec 27; all existing validation, independent core-field checks, whole-game exclusions, raw SHA, 30 teams and GP parity. No frozen model, parameters, previous locks or production pointer changes; no second retry.
 
 Recovery request: 2026-12-31 13:36 TSİ. Explicit user request for one early manual refresh through fully closed NBA-local 2026-12-30 ahead of 21:00 TSİ games. Keep all source, parity, whole-game exclusion and freshness checks. No production pointer, model, parameter or prior lock changes.
+
+Recovery request: 2027-01-02 00:29 TSİ (NBA Jan 1). Target fully closed NBA-local 2026-12-31. Prior index ends Dec 30; scheduled windows elapsed. One controlled normal refresh, no model/parameter or production changes, all existing gates preserved.
