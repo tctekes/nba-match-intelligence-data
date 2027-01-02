@@ -1,0 +1,292 @@
+{
+  "schema_version": "nba-shadow-retro-v1",
+  "status": "POSTGAME_DESCRIPTIVE_SHADOW_NOT_PRODUCTION",
+  "nba_local_date": "2027-01-01",
+  "forecast_path": "published/forecast_locks/2027-01-01-six-regular-frozen-model-c-shadow-v1.json",
+  "forecast_commit": "d5f1606a66d10788b583eab1299281ef4399c2a3",
+  "forecast_generated_at_utc": "2027-01-01T21:33:25.357597+00:00",
+  "final_sources": [
+    "https://www.nba.com/schedule?region=1000016",
+    "https://www.nba.com/?s=opening-night-2026-27-nba",
+    "https://www.cbssports.com/nba/schedule/20270101/",
+    "https://www.realtimesportsapi.com/scoreboard/nba",
+    "https://statsdmz.nba.com/pdfs/20270101/20270101_SASWAS.pdf#page=1",
+    "https://espntoday.pages.dev/nba/game?gameId=401910011",
+    "https://basketball.realgm.com/nba/boxscore/2027-01-01/LA-Clippers-at-Toronto/530999",
+    "https://www.cbssports.com/nba/gametracker/recap/NBA_20270101_PHI%40MIL/",
+    "https://www.reuters.com/sports/basketball/mavericks-minus-multiple-top-scorers-power-win-over-rockets--flm-2027-01-02/",
+    "https://www.celticsblog.com/celtics-scores-results/153695/paul-george-puts-on-a-clinic-in-utah-celtics-win-121-107"
+  ],
+  "metrics": {
+    "n": 6,
+    "model_correct": 5,
+    "analyst_correct": 5,
+    "agree_correct": 5,
+    "agree_n": 6,
+    "brier": 0.13685728509715817,
+    "margin_mae": 10.563685921532578,
+    "total_mae": 6.473917175406844,
+    "ou": {
+      "win": 0,
+      "loss": 0,
+      "push": 0,
+      "n": 0
+    },
+    "by_analyst_confidence": {
+      "LOW": {
+        "correct": 1,
+        "n": 1
+      },
+      "MEDIUM": {
+        "correct": 4,
+        "n": 5
+      },
+      "HIGH": {
+        "correct": 0,
+        "n": 0
+      }
+    },
+    "green": {
+      "correct": 2,
+      "n": 3
+    }
+  },
+  "games": [
+    {
+      "away": "SAS",
+      "home": "WAS",
+      "tipoff_utc": "2027-01-01T22:00:00Z",
+      "final_away": 120,
+      "final_home": 101,
+      "winner": "SAS",
+      "model": {
+        "home_win_probability": 0.12022678216883269,
+        "favorite": "SAS",
+        "favorite_probability": 0.8797732178311674,
+        "expected_margin_home_minus_away": -15.465575474609448,
+        "full_game_total_including_ot": 222.20285977181786
+      },
+      "analyst": "SAS",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 85,
+      "brier": 0.014454479150671946,
+      "margin_abs_error": 3.534424525390552,
+      "total_abs_error": 1.202859771817856,
+      "ou": null,
+      "ot_status": "NO_OT: four quarter box or 240 team minutes",
+      "ot_source": "https://statsdmz.nba.com/pdfs/20270101/20270101_SASWAS.pdf#page=1",
+      "pregame_injury_flags": [
+        "WAS Davis, George, Champagnie, Vukcevic OUT; Sarr QUESTIONABLE",
+        "SAS early report not submitted; Fox reported out by secondary source"
+      ],
+      "green_category": false
+    },
+    {
+      "away": "ORL",
+      "home": "DET",
+      "tipoff_utc": "2027-01-02T00:30:00Z",
+      "final_away": 104,
+      "final_home": 119,
+      "winner": "DET",
+      "model": {
+        "home_win_probability": 0.6693593092052679,
+        "favorite": "DET",
+        "favorite_probability": 0.6693593092052679,
+        "expected_margin_home_minus_away": 5.480471276113283,
+        "full_game_total_including_ot": 214.48485407921433
+      },
+      "analyst": "DET",
+      "confidence": "LOW",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 65,
+      "brier": 0.10932326640921766,
+      "margin_abs_error": 9.519528723886717,
+      "total_abs_error": 8.51514592078567,
+      "ou": null,
+      "ot_status": "NO_OT: four quarter box or 240 team minutes",
+      "ot_source": "https://espntoday.pages.dev/nba/game?gameId=401910011",
+      "pregame_injury_flags": [
+        "DET Cunningham, Collins OUT",
+        "ORL Banchero, Wagner, Bitadze OUT per secondary report"
+      ],
+      "green_category": false
+    },
+    {
+      "away": "LAC",
+      "home": "TOR",
+      "tipoff_utc": "2027-01-02T00:30:00Z",
+      "final_away": 95,
+      "final_home": 130,
+      "winner": "TOR",
+      "model": {
+        "home_win_probability": 0.7151011334886274,
+        "favorite": "TOR",
+        "favorite_probability": 0.7151011334886274,
+        "expected_margin_home_minus_away": 7.15114400693263,
+        "full_game_total_including_ot": 222.8634548881718
+      },
+      "analyst": "TOR",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 70,
+      "brier": 0.08116736413946493,
+      "margin_abs_error": 27.84885599306737,
+      "total_abs_error": 2.1365451118282124,
+      "ou": null,
+      "ot_status": "NO_OT: four quarter box or 240 team minutes",
+      "ot_source": "https://basketball.realgm.com/nba/boxscore/2027-01-01/LA-Clippers-at-Toronto/530999",
+      "pregame_injury_flags": [
+        "TOR Barnes, Leonard, Jackson-Davis OUT; Quickley, Poeltl QUESTIONABLE",
+        "LAC Beal, Miller OUT per secondary report"
+      ],
+      "green_category": true
+    },
+    {
+      "away": "PHI",
+      "home": "MIL",
+      "tipoff_utc": "2027-01-02T01:00:00Z",
+      "final_away": 113,
+      "final_home": 101,
+      "winner": "PHI",
+      "model": {
+        "home_win_probability": 0.2802299845317626,
+        "favorite": "PHI",
+        "favorite_probability": 0.7197700154682374,
+        "expected_margin_home_minus_away": -7.330110192541176,
+        "full_game_total_including_ot": 226.79826527163212
+      },
+      "analyst": "PHI",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 70,
+      "brier": 0.07852884423067191,
+      "margin_abs_error": 4.669889807458824,
+      "total_abs_error": 12.798265271632118,
+      "ou": null,
+      "ot_status": "NO_OT: four quarter box or 240 team minutes",
+      "ot_source": "https://www.cbssports.com/nba/gametracker/recap/NBA_20270101_PHI%40MIL/",
+      "pregame_injury_flags": [
+        "PHI Edgecombe, Caldwell-Pope QUESTIONABLE; Hukporti OUT",
+        "MIL Thursday absences Turner, Kuzma, Jaquez and Rollins; latest submission not verified"
+      ],
+      "green_category": true
+    },
+    {
+      "away": "DAL",
+      "home": "HOU",
+      "tipoff_utc": "2027-01-02T01:30:00Z",
+      "final_away": 114,
+      "final_home": 104,
+      "winner": "DAL",
+      "model": {
+        "home_win_probability": 0.7176119868538596,
+        "favorite": "HOU",
+        "favorite_probability": 0.7176119868538596,
+        "expected_margin_home_minus_away": 7.247166389443115,
+        "full_game_total_including_ot": 228.01697807248738
+      },
+      "analyst": "HOU",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": false,
+      "analyst_correct": false,
+      "bin": 70,
+      "brier": 0.514966963676344,
+      "margin_abs_error": 17.247166389443116,
+      "total_abs_error": 10.016978072487376,
+      "ou": null,
+      "ot_status": "NO_OT: regulation ending described in recap",
+      "ot_source": "https://www.reuters.com/sports/basketball/mavericks-minus-multiple-top-scorers-power-win-over-rockets--flm-2027-01-02/",
+      "pregame_injury_flags": [
+        "DAL Irving, Lively, Howard, Lawal OUT; Flagg, Gafford DOUBTFUL",
+        "HOU Eason QUESTIONABLE"
+      ],
+      "green_category": true
+    },
+    {
+      "away": "BOS",
+      "home": "UTA",
+      "tipoff_utc": "2027-01-02T02:30:00Z",
+      "final_away": 121,
+      "final_home": 107,
+      "winner": "BOS",
+      "model": {
+        "home_win_probability": 0.15067446026642523,
+        "favorite": "BOS",
+        "favorite_probability": 0.8493255397335748,
+        "expected_margin_home_minus_away": -13.43774991005111,
+        "full_game_total_including_ot": 223.82629109611017
+      },
+      "analyst": "BOS",
+      "confidence": "MEDIUM",
+      "agree": true,
+      "model_correct": true,
+      "analyst_correct": true,
+      "bin": 80,
+      "brier": 0.022702792976578554,
+      "margin_abs_error": 0.5622500899488898,
+      "total_abs_error": 4.173708903889832,
+      "ou": null,
+      "ot_status": "NO_OT: regulation ending described in recap",
+      "ot_source": "https://www.celticsblog.com/celtics-scores-results/153695/paul-george-puts-on-a-clinic-in-utah-celtics-win-121-107",
+      "pregame_injury_flags": [
+        "BOS Tatum, Robinson QUESTIONABLE; Carter DOUBTFUL",
+        "UTA Bailey, Hayes, Nurkic, Peterson OUT"
+      ],
+      "green_category": false
+    }
+  ],
+  "postgame_notes": [
+    {
+      "fixture": "DAL@HOU",
+      "note": "Houston home/availability rationale was outweighed in this game by Dallas depth and form. Five DAL wins and three HOU losses already recorded pregame; Aldama scored 23 off bench, Cisse 12 rebounds; Dallas led by 17 at halftime. Hypothesis form-weighting needs monitoring; no model change.",
+      "source": "https://www.reuters.com/sports/basketball/mavericks-minus-multiple-top-scorers-power-win-over-rockets--flm-2027-01-02/"
+    },
+    {
+      "fixture": "LAC@TOR",
+      "note": "Largest absolute margin miss despite correct winner: rested Toronto, opponent B2B noted pregame; Murray-Boyles 28 points, nine steals. One outlier not proof of a coefficient change.",
+      "source": "https://www.reuters.com/sports/basketball/collin-murray-boyles-career-game-guides-raptors-past-clippers--flm-2027-01-02/"
+    },
+    {
+      "fixture": "ORL@DET",
+      "note": "Detroit won despite Cunningham absence, with Jenkins 25 points. Rest advantage was pregame signal; Orlando prior strong road record and Detroit absence justified low confidence.",
+      "source": "https://espntoday.pages.dev/nba/game?gameId=401910011"
+    }
+  ],
+  "christmas_hypothesis": {
+    "scope": "Regular non-Cup locked games only; descriptive, incomplete slate coverage; no causal inference",
+    "pre_christmas": {
+      "correct": 120,
+      "n": 191
+    },
+    "christmas_day": {
+      "correct": 3,
+      "n": 5
+    },
+    "strictly_after": {
+      "correct": 24,
+      "n": 31,
+      "dates": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-01"
+      ]
+    },
+    "missing_dates": [
+      "2026-12-26",
+      "2026-12-29",
+      "2026-12-30"
+    ]
+  },
+  "created_at_utc": "2027-01-02T06:14:07Z"
+}
